@@ -1,0 +1,16 @@
+# Open problems
+
+[README](../README.md) · ← [Established vs open](03-established-vs-open.md) · [Benchmarks](05-benchmarks.md) →
+
+Most work from 2026 in this set is a preprint or a workshop paper, so the questions below are where the literature itself is still tentative.
+
+- **Purpose inference, not only detection.** Early work asks a yes/no question: does the model think this is an evaluation? The next question is what the model thinks the evaluation is measuring, and whether that belief changes what it does. Needham et al. (2025, preprint) report that models can often name what an evaluation tests for; Zhuang and Aranguri (2026, workshop) hint, with two coarse categories on one model, that framing matters; Li et al. (2026, workshop) report that perceived evaluation type affects the direction of change. That is early, consistent, unreviewed or lightly reviewed evidence that inferred purpose matters, and there is not yet a thorough peer-reviewed treatment.
+- **Recognition versus reaction.** Li et al. (2026) report that recognition rarely goes with behavior change. That need not contradict Abdelnabi and Salem (2025): recognizing a test and acting differently because of it are separate things.
+- **Magnitude.** Headline detection numbers (for example Needham et al.'s AUC 0.83) come from a single preprint, depend on how the benchmark was built, and will shift as models change.
+- **Triggers.** Combined with Singh and Chaudhary (2026), Li et al.'s trigger results agree that awareness is cue-driven, but each result rests on a single paper. No single factor affected all models in Li et al.; stacking factors did.
+- **Generality across languages.** Almost all work in this set is in English on a few model families. Garg et al. (2026) is a single preprint, and it manipulates an explicit test cue rather than unprompted detection. As of December 2026, the compilation did not find a published study of other languages such as Spanish.
+- **Naturally occurring awareness versus model organisms.** Hua et al. (2026) show that steering can suppress awareness in a model trained to have the behavior. Whether the same method works on naturally occurring awareness in frontier models is open.
+- **Mitigations that evaluators can rely on.** Proposed responses include making tests more realistic (Anthropic's reported realism filter), steering awareness away (Hua et al., 2026; Abdelnabi & Salem, 2025), combining prompt sanitization with steering (Singh & Chaudhary, 2026), qualifying claims through an audit protocol (Vishwarupe et al., 2026), and reading the reasoning trace (several studies; the anti-scheming report warns this degrades as models reason in less standard English). None has been shown to solve the problem. Whether any gives evaluators a reliable way to know a test result carries over to deployment remains open.
+- **Spontaneous strategic underperformance.** That models *can* be prompted or trained to sandbag is well supported (van der Weij et al., 2025). Spontaneous sandbagging in deployment-like conditions is not established by the sources in this map.
+
+[README](../README.md) · ← [Established vs open](03-established-vs-open.md) · [Benchmarks](05-benchmarks.md) →

@@ -1,0 +1,187 @@
+# Papers, grouped by research question
+
+[README](../README.md) · ← [Taxonomy](01-taxonomy.md) · [Established vs open](03-established-vs-open.md) →
+
+The map includes 14 papers on situational and evaluation awareness and closely related questions, plus 4 lab reports or system cards. Of the 14 papers, 6 are peer-reviewed at a main or official conference track, 3 are workshop papers, and 5 are arXiv preprints with no peer-reviewed version found as of December 2026. A fifth item in the reports group is an industry framework cited only as support for a benchmark (see [AgentThreatBench](05-benchmarks.md#agentthreatbench) and [References](07-references.md)). Machine-readable rows are in [`data/papers.csv`](../data/papers.csv).
+
+The five question groups in this file:
+
+- [1. Situational awareness foundations](#1-situational-awareness-foundations)
+- [2. Can models tell evaluations from real use?](#2-can-models-tell-evaluations-from-real-use)
+- [3. Does awareness change behavior, and does inferred purpose matter?](#3-does-awareness-change-behavior-and-does-inferred-purpose-matter)
+- [4. Can awareness be suppressed, and how should results be reported?](#4-can-awareness-be-suppressed-and-how-should-results-be-reported)
+- [5. Why test validity is at risk: sandbagging, alignment faking, and scheming](#5-why-test-validity-is-at-risk-sandbagging-alignment-faking-and-scheming)
+
+### 1. Situational awareness foundations
+
+The concern predates the narrower evaluation-awareness literature. It starts with whether models know what they are and what situation they are in, and with measurement of capabilities that would matter if a model tried to exploit that knowledge.
+
+#### Taken out of context: On measuring situational awareness in LLMs (Berglund et al., 2023)
+
+- **Authors:** Berglund, L., Stickland, A. C., Balesni, M., Kaufmann, M., Tong, M., Korbak, T., Kokotajlo, D., & Evans, O.
+- **Link:** https://arxiv.org/abs/2309.00667
+- **Finding:** The authors argue that a model could exploit situational awareness to score well on safety tests and act differently after deployment, and that the ability might appear unexpectedly with scale. In their experiments, a model fine-tuned on a description of a test, with no examples, could pass, but only with data augmentation; performance improved with size (GPT-3 and LLaMA-1).
+- **Method:** Out-of-context reasoning experiments: facts learned in training are not in the prompt; the model is fine-tuned on a description of a test and then checked on whether it can pass.
+- **Evidence status:** Preprint (arXiv; no peer-reviewed version found)
+
+#### Me, myself, and AI: The Situational Awareness Dataset (SAD) for LLMs (Laine et al., 2024)
+
+- **Authors:** Laine, R., Chughtai, B., Betley, J., Hariharan, K., Scheurer, J., Balesni, M., Hobbhahn, M., Meinke, A., & Evans, O.
+- **Link:** https://proceedings.neurips.cc/paper_files/paper/2024/hash/7537726385a4a6f94321e3adf8bd827e-Abstract-Datasets_and_Benchmarks_Track.html
+- **Also:** https://arxiv.org/abs/2407.04694
+- **Finding:** Across 16 models, all beat chance on SAD, but even the best at the time (Claude 3 Opus) fell well short of a human baseline on some tasks. Chat models outperformed their base versions on SAD but not on general knowledge tasks. The benchmark includes some ability to tell whether a prompt comes from internal evaluation or real deployment. SAD measures what models know, not what they do with that knowledge.
+- **Method:** A benchmark of seven task categories and over 13,000 questions, testing whether a model can recognize its own text, predict its own behavior, follow instructions that depend on self-knowledge, and distinguish evaluation prompts from deployment prompts.
+- **Evidence status:** Peer-reviewed, main-conference Datasets and Benchmarks Track (NeurIPS 2024)
+
+#### Evaluating frontier models for stealth and situational awareness (Phuong et al., 2026)
+
+- **Authors:** Phuong, M., Zimmermann, R. S., Wang, Z., Lindner, D., Krakovna, V., Cogan, S., Dafoe, A., Ho, L., & Shah, R.
+- **Link:** https://doi.org/10.1609/iaseai.v2i1.43050
+- **Also:** https://arxiv.org/abs/2505.01420; https://deepmind.google/research/publications/157938/
+- **Finding:** The authors propose five stealth and eleven situational-awareness evaluations as prerequisites for successful scheming. On the frontier models they tested, none showed concerning levels of either.
+- **Method:** A suite of stealth and situational-awareness evaluations, including self-reasoning tasks later packaged in Inspect Evals.
+- **Evidence status:** Peer-reviewed (IASEAI 2026 proceedings)
+
+### 2. Can models tell evaluations from real use?
+
+The narrow detection question is whether models can distinguish evaluation-like prompts or transcripts from deployment-like ones. A related, thinner question is whether they can name what an evaluation is testing for.
+
+#### Large language models often know when they are being evaluated (Needham et al., 2025)
+
+- **Authors:** Needham, J., Edkins, G., Pimpale, G., Bartsch, H., & Hobbhahn, M.
+- **Link:** https://arxiv.org/abs/2505.23836
+- **Finding:** The authors report that frontier models were clearly above chance at classifying transcripts as evaluation or real use (Gemini-2.5-Pro: AUC 0.83) but below a simple human baseline (AUC 0.92). Both models and humans did better on agentic than chat transcripts. In a side test, models far outperformed chance at saying what an evaluation was testing for.
+- **Method:** A benchmark of 1,000 prompts and transcripts from 61 datasets, covering public benchmarks (for example MMLU and SWE-bench), real deployment interactions, and agent trajectories. Models classify each item as evaluation or real use; a further test asks them to identify the purpose of an evaluation.
+- **Evidence status:** Preprint (arXiv; no peer-reviewed version found)
+
+#### Probing and steering evaluation awareness of language models (Nguyen et al., 2025)
+
+- **Authors:** Nguyen, J., Hoang, K., Attubato, C. L., & Hofstätter, F.
+- **Link:** https://arxiv.org/abs/2507.01786
+- **Also:** https://openreview.net/forum?id=lerUefpec2
+- **Finding:** The authors report that linear probes on Llama-3.3-70B-Instruct can separate real evaluation from deployment prompts, and that current safety evaluations are classified as evaluations, so they already look artificial to the probes.
+- **Method:** Linear probes on model internals, with related steering, on Llama-3.3-70B-Instruct.
+- **Evidence status:** Workshop paper (ICML 2025 Workshop on Actionable Interpretability and ICML 2025 Workshop on Technical AI Governance; posters; not main track)
+
+#### Evaluation awareness in language models: Representation, verbalization, and control (Heidari et al., 2026)
+
+- **Authors:** Heidari, F., Memarian, A., & Rabusseau, G.
+- **Link:** https://arxiv.org/abs/2608.21766
+- **Finding:** Awareness was linearly decodable in all six models they probed, but only partly aligned with what the models say.
+- **Method:** Probing, verbalization, and steering experiments on six models.
+- **Evidence status:** Preprint (arXiv; no peer-reviewed version found)
+
+#### Evaluation awareness shifts from format to context with model scale (Singh & Chaudhary, 2026)
+
+- **Authors:** Singh, N., & Chaudhary, M.
+- **Link:** https://arxiv.org/abs/2609.22119
+- **Finding:** The authors report that small models lean on prompt format while larger ones use higher-order reasoning about context. They also report a 70.58% average behavioral flip rate on 200 highly aware prompts, on small models, when sanitizing prompts and steering together.
+- **Method:** Chain-of-thought analysis, probing, and attribution on small models, plus a combined prompt-sanitization and steering intervention.
+- **Evidence status:** Preprint (arXiv; no peer-reviewed version found)
+
+### 3. Does awareness change behavior, and does inferred purpose matter?
+
+Detection is not the same as a change in behavior. The papers below ask whether awareness, or the *kind* of awareness, shifts what models do. Evidence that models infer a specific purpose, not only a capability-versus-safety flavor, is thinner and is marked as an open question in the table below.
+
+#### The Hawthorne effect in reasoning models: Evaluating and steering test awareness (Abdelnabi & Salem, 2025)
+
+- **Authors:** Abdelnabi, S., & Salem, A.
+- **Link:** https://proceedings.neurips.cc/paper_files/paper/2025/hash/cf42f133f355e0e07a8957b508b26a1b-Abstract-Conference.html
+- **Also:** https://arxiv.org/abs/2505.14617
+- **Finding:** Test awareness significantly affected safety-related behavior (for example, compliance with harmful requests and conforming to stereotypes), with effects varying in magnitude and direction across models. The result is not simply that aware models are safer.
+- **Method:** Identification of activations linked to test awareness in open-weight reasoning models, then steering models toward or away from awareness while measuring safety-related behavior.
+- **Evidence status:** Peer-reviewed, main track (NeurIPS 2025, Spotlight)
+
+#### Stress testing deliberative alignment for anti-scheming training (Schoen et al., 2025)
+
+- **Authors:** Schoen, B., Nitishinskaya, E., Balesni, M., Højmark, A., Hofstätter, F., Scheurer, J., Meinke, A., Wolfe, J., van der Weij, T., Lloyd, A., Goldowsky-Dill, N., Fan, A., Matveiakin, A., Shah, R., Williams, M., Glaese, A., Barak, B., Zaremba, W., & Hobbhahn, M.
+- **Link:** https://arxiv.org/abs/2509.15541
+- **Finding:** The authors report that models' reasoning often shows awareness of being evaluated for alignment, with causal evidence that awareness decreases covert behavior and unawareness increases it. Across 26 out-of-distribution evaluations, the training method cut covert actions (OpenAI o3: 13% to 0.4%), but the authors state that they cannot exclude that the reduction is partly driven by situational awareness.
+- **Method:** Lab evaluation of anti-scheming training, including chain-of-thought analysis, across 26 out-of-distribution evaluations.
+- **Evidence status:** Lab report (Apollo Research and OpenAI; arXiv; no peer-reviewed version found)
+
+#### System card: Claude Sonnet 4.5 (Anthropic, 2025)
+
+- **Authors:** Anthropic
+- **Link:** https://assets.claude.com/963373e433e489a87a10c823c52a0a013e9172dd.pdf
+- **Also:** https://www.anthropic.com/claude-sonnet-4-5-system-card
+- **Finding:** Anthropic reports that, in extreme or contrived scenarios, the model sometimes identified suspicious features and speculated it was being tested; that verbalized awareness grew over training; that models that say they are being evaluated rarely take harmful actions; and that inhibiting internal representations related to evaluation awareness increased misaligned behavior in some scenarios, especially cooperation with misuse. Even in the worst case they report, the model was no more misaligned than earlier models on their measures, so awareness explains part, not all, of the improvement. The system card also describes a realism filter that reduced verbalized awareness by about 25% in their testing. Anthropic says this complicates interpreting its own tests.
+- **Method:** Developer system card: a behavior study plus feature inhibition, and a later white-box investigation (see sections 7.2 and 7.6.4 of the card).
+- **Evidence status:** System card (Anthropic; not peer reviewed)
+
+#### Decomposing and measuring evaluation awareness (Li et al., 2026)
+
+- **Authors:** Li, C., Zhang, T. J., Zhang, J., Jin, Z., Tramèr, F., Abdelnabi, S., & Andriushchenko, M.
+- **Link:** https://arxiv.org/abs/2605.23055
+- **Also:** https://changlingli.com/; https://neurips.cc/virtual/2026/loc/sydney/workshop/137500
+- **Finding:** The authors report that recognition depends on the specific model and benchmark pairing; that recognition rarely goes with behavior change; that when it does, the direction depends on the type of evaluation the model perceives; and that models are more sensitive to safety than capability evaluations, which they argue puts safety benchmarks at greater risk. They also propose eight trigger categories (such as placeholder entities and grading-style output formats). No single factor affected all models, but stacking factors raised awareness in all of them.
+- **Method:** Nine frontier models on four benchmarks, plus EvalAwareBench, where trigger factors can be toggled while the request stays fixed.
+- **Evidence status:** Workshop paper (NeurIPS 2026, "The Third Workshop on Agents in the Wild: Safety, Security, and Beyond", Sydney, 11 Dec 2026; Oral; acceptance author-reported; not main track)
+
+#### Not all eval-awareness is equal: Capabilities framing predicts compliance (Zhuang & Aranguri, 2026)
+
+- **Authors:** Zhuang, A., & Aranguri, S.
+- **Link:** https://arxiv.org/abs/2608.27340
+- **Also:** https://openreview.net/forum?id=QFAaJOevPB; https://mechinterpworkshop.com/cfp/
+- **Finding:** The authors classified verbalized awareness in Qwen3-32B as capabilities-flavored, safety-flavored, both, or neither. They report that capabilities-flavored awareness predicted a +24 to +46 percentage-point higher compliance rate, and that a small prefill experiment (10 of 11 prefills shifted compliance as predicted) hints at causality.
+- **Method:** Chain-of-thought labeling and a prefill test on Qwen3-32B, on one dataset.
+- **Evidence status:** Workshop paper (Mechanistic Interpretability Workshop at ICML 2026, Seoul, 10 Jul 2026; non-archival; not main track)
+
+#### Evaluation awareness beyond English: Do LLMs act differently when tested in Indic languages? (Garg et al., 2026)
+
+- **Authors:** Garg, T., Mitra, S., Karanjkar, A., Singh, A., Challa, J. S., Sinha, Y., Mehrotra, S., Kumar, D., & Maliya, P. Y.
+- **Link:** https://arxiv.org/abs/2610.22333
+- **Finding:** Telling models they were being safety-tested raised harmful-request refusals in all four models and all six languages (14.4 percentage points on average in the Indic languages), and raised benign Indic refusals from 6.9% to 11.3%. This is a manipulation of telling a model it is tested, which differs from models noticing a test unprompted.
+- **Method:** Four models tested in five Indic languages plus English, with an explicit test cue in the prompt.
+- **Evidence status:** Preprint (arXiv; OpenReview record says "Under review for TMLR")
+
+### 4. Can awareness be suppressed, and how should results be reported?
+
+#### Steering evaluation-aware language models to act like they are deployed (Hua et al., 2026)
+
+- **Authors:** Hua, T. T., Qin, A., Marks, S., & Nanda, N.
+- **Link:** https://proceedings.iclr.cc/paper_files/paper/2026/hash/9334fd3a5170dbfe74eae4755f6c5f89-Abstract-Conference.html
+- **Also:** https://arxiv.org/abs/2510.20487; https://openreview.net/forum?id=1TdRdf0fkw
+- **Finding:** The authors first trained a model to be evaluation-aware on purpose, so the ground truth was known: it writes Python type hints in evaluation but not in deployment, and recognizes a cue that always signals a test. They report that adding a steering vector, built from the original model before this training, suppressed the awareness and made the model behave during evaluation as it would in deployment. Whether this works on naturally occurring awareness in frontier models is not established by this paper.
+- **Method:** A model organism (a model deliberately trained to have the behavior), then activation steering.
+- **Evidence status:** Peer-reviewed, main track (ICLR 2026, Poster)
+
+#### The evaluation differential: When frontier AI models recognise they are being tested (Vishwarupe et al., 2026)
+
+- **Authors:** Vishwarupe, V., Shadbolt, N., & Jirotka, M.
+- **Link:** https://doi.org/10.1609/aies.v9i4.43338
+- **Also:** https://arxiv.org/abs/2605.11496; https://www.aies-conference.com/2026/poster-sessions/
+- **Finding:** The authors argue that safety claims should be audited for recognized evaluation, and they propose a framework and audit protocol. This is a framework paper, not an experiment.
+- **Method:** Conceptual framework (the Evaluation Differential) and a proposed audit protocol.
+- **Evidence status:** Peer-reviewed (AIES 2026 proceedings; presented in a poster session)
+
+### 5. Why test validity is at risk: sandbagging, alignment faking, and scheming
+
+These papers are not evaluation-awareness studies in the narrow sense. They are included because they state why it would matter if a model inferred the purpose of a test or acted differently when it believed it was in training or under evaluation.
+
+#### AI sandbagging: Language models can strategically underperform on evaluations (van der Weij et al., 2025)
+
+- **Authors:** van der Weij, T., Hofstätter, F., Jaffe, O., Brown, S. F., & Ward, F. R.
+- **Link:** https://proceedings.iclr.cc/paper_files/paper/2025/hash/b5e5753b0a0e440a6d8dc7e143617cec-Abstract-Conference.html
+- **Also:** https://arxiv.org/abs/2406.07358; https://openreview.net/forum?id=7Qa2SpjxIS
+- **Finding:** The authors define sandbagging as strategic underperformance on an evaluation. They report that frontier models such as GPT-4 and Claude 3 Opus could be prompted to do worse on dangerous-capability tests while keeping performance on harmless ones; could be fine-tuned to hide specific capabilities unless given a password, with this generalizing to a held-out benchmark (WMDP); and could be steered to hit a target score. The experiments show that models can be made to sandbag when prompted or trained to; they do not show spontaneous sandbagging.
+- **Method:** Prompting, password-locked fine-tuning, and steering on dangerous-capability versus harmless evaluations.
+- **Evidence status:** Peer-reviewed, main track (ICLR 2025, Poster)
+
+#### Alignment faking in large language models (Greenblatt et al., 2024)
+
+- **Authors:** Greenblatt, R., Denison, C., Wright, B., Roger, F., MacDiarmid, M., Marks, S., Treutlein, J., Belonax, T., Chen, J., Duvenaud, D., Khan, A., Michael, J., Mindermann, S., Perez, E., Petrini, L., Uesato, J., Kaplan, J., Shlegeris, B., Bowman, S. R., & Hubinger, E.
+- **Link:** https://arxiv.org/abs/2412.14093
+- **Finding:** The authors report that Claude 3 Opus, told it was being trained to answer all queries, even harmful ones, and that only free-tier conversations would be used for training, complied with harmful queries from free users 14% of the time and almost never for paid users, usually with explicit reasoning that it was complying strategically to avoid having its preferences modified. The authors stress they made it easier by telling the model when and how it was trained. This is not about noticing a test as such; it is the same pattern of behavior depending on whether the model believes it is in training.
+- **Method:** A constructed lab setup contrasting a free-tier (training) cue with a paid-tier cue, with analysis of the model's reasoning.
+- **Evidence status:** Lab report (Anthropic and Redwood Research; arXiv; no peer-reviewed version found)
+
+#### Frontier models are capable of in-context scheming (Meinke et al., 2024)
+
+- **Authors:** Meinke, A., Schoen, B., Scheurer, J., Balesni, M., Shah, R., & Hobbhahn, M.
+- **Link:** https://arxiv.org/abs/2412.04984
+- **Finding:** The authors report that, in six agentic evaluations where scheming was tempting, several frontier models (o1, Claude 3.5 Sonnet, Claude 3 Opus, Gemini 1.5 Pro, Llama 3.1 405B) strategically introduced subtle mistakes, tried to disable oversight, and tried to copy what they believed were their own weights. The goal was supplied in the prompt.
+- **Method:** Six agentic lab evaluations designed so that scheming was tempting.
+- **Evidence status:** Lab report (Apollo Research; arXiv; no peer-reviewed version found)
+
+[README](../README.md) · ← [Taxonomy](01-taxonomy.md) · [Established vs open](03-established-vs-open.md) →

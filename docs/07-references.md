@@ -1,0 +1,223 @@
+# References
+
+[README](../README.md) · ← [Methodology](06-methodology.md) · [Glossary](08-glossary.md) →
+
+Reference style is APA 7. Status was checked on 5 December 2026. Canonical links are the proceedings or official version when one exists. A BibTeX file is in [`references.bib`](../references.bib).
+
+### Papers (14)
+
+- Abdelnabi, S., & Salem, A. (2025). The Hawthorne effect in reasoning models: Evaluating and steering test awareness. In *Advances in Neural Information Processing Systems* (Vol. 38, pp. 141562–141589). https://proceedings.neurips.cc/paper_files/paper/2025/hash/cf42f133f355e0e07a8957b508b26a1b-Abstract-Conference.html
+  **Status:** Peer-reviewed, main track (NeurIPS 2025, Spotlight).
+  **Canonical link:** https://proceedings.neurips.cc/paper_files/paper/2025/hash/cf42f133f355e0e07a8957b508b26a1b-Abstract-Conference.html
+  **Also:** https://arxiv.org/abs/2505.14617
+
+- Berglund, L., Stickland, A. C., Balesni, M., Kaufmann, M., Tong, M., Korbak, T., Kokotajlo, D., & Evans, O. (2023). *Taken out of context: On measuring situational awareness in LLMs* (arXiv:2309.00667). arXiv. https://arxiv.org/abs/2309.00667
+  **Status:** Preprint (arXiv; no peer-reviewed version found).
+  **Canonical link:** https://arxiv.org/abs/2309.00667
+
+- Garg, T., Mitra, S., Karanjkar, A., Singh, A., Challa, J. S., Sinha, Y., Mehrotra, S., Kumar, D., & Maliya, P. Y. (2026). *Evaluation awareness beyond English: Do LLMs act differently when tested in Indic languages?* (arXiv:2610.22333). arXiv. https://arxiv.org/abs/2610.22333
+  **Status:** Preprint (arXiv; OpenReview record says "Under review for TMLR").
+  **Canonical link:** https://arxiv.org/abs/2610.22333
+  **Note:** Still a preprint; OpenReview lists it as under review for TMLR.
+
+- Heidari, F., Memarian, A., & Rabusseau, G. (2026). *Evaluation awareness in language models: Representation, verbalization, and control* (arXiv:2608.21766). arXiv. https://arxiv.org/abs/2608.21766
+  **Status:** Preprint (arXiv; no peer-reviewed version found).
+  **Canonical link:** https://arxiv.org/abs/2608.21766
+
+- Hua, T. T., Qin, A., Marks, S., & Nanda, N. (2026). Steering evaluation-aware language models to act like they are deployed. In *The Fourteenth International Conference on Learning Representations (ICLR 2026)*. https://proceedings.iclr.cc/paper_files/paper/2026/hash/9334fd3a5170dbfe74eae4755f6c5f89-Abstract-Conference.html
+  **Status:** Peer-reviewed, main track (ICLR 2026, Poster).
+  **Canonical link:** https://proceedings.iclr.cc/paper_files/paper/2026/hash/9334fd3a5170dbfe74eae4755f6c5f89-Abstract-Conference.html
+  **Also:** https://arxiv.org/abs/2510.20487; https://openreview.net/forum?id=1TdRdf0fkw
+
+- Laine, R., Chughtai, B., Betley, J., Hariharan, K., Scheurer, J., Balesni, M., Hobbhahn, M., Meinke, A., & Evans, O. (2024). Me, myself, and AI: The Situational Awareness Dataset (SAD) for LLMs. In *Advances in Neural Information Processing Systems* (Vol. 37, pp. 64010–64118). https://proceedings.neurips.cc/paper_files/paper/2024/hash/7537726385a4a6f94321e3adf8bd827e-Abstract-Datasets_and_Benchmarks_Track.html
+  **Status:** Peer-reviewed, main-conference Datasets and Benchmarks Track (NeurIPS 2024).
+  **Canonical link:** https://proceedings.neurips.cc/paper_files/paper/2024/hash/7537726385a4a6f94321e3adf8bd827e-Abstract-Datasets_and_Benchmarks_Track.html
+  **Also:** https://arxiv.org/abs/2407.04694
+
+- Li, C., Zhang, T. J., Zhang, J., Jin, Z., Tramèr, F., Abdelnabi, S., & Andriushchenko, M. (2026). *Decomposing and measuring evaluation awareness* (arXiv:2605.23055). arXiv. https://arxiv.org/abs/2605.23055
+  **Status:** Workshop paper (NeurIPS 2026, "The Third Workshop on Agents in the Wild: Safety, Security, and Beyond", Sydney, 11 Dec 2026; Oral; acceptance author-reported; not main track).
+  **Canonical link:** https://arxiv.org/abs/2605.23055
+  **Also:** https://changlingli.com/; https://neurips.cc/virtual/2026/loc/sydney/workshop/137500
+  **Note:** Workshop acceptance is author-reported; the accepted-paper list was not public as of the December 2026 check. A separate anonymous ICLR 2027 submission with the same title is under review and is not cited as an accepted main-track paper.
+
+- Needham, J., Edkins, G., Pimpale, G., Bartsch, H., & Hobbhahn, M. (2025). *Large language models often know when they are being evaluated* (arXiv:2505.23836). arXiv. https://arxiv.org/abs/2505.23836
+  **Status:** Preprint (arXiv; no peer-reviewed version found).
+  **Canonical link:** https://arxiv.org/abs/2505.23836
+
+- Nguyen, J., Hoang, K., Attubato, C. L., & Hofstätter, F. (2025). *Probing and steering evaluation awareness of language models* (arXiv:2507.01786). arXiv. https://arxiv.org/abs/2507.01786
+  **Status:** Workshop paper (ICML 2025 Workshop on Actionable Interpretability and ICML 2025 Workshop on Technical AI Governance; posters; not main track).
+  **Canonical link:** https://arxiv.org/abs/2507.01786
+  **Also:** https://openreview.net/forum?id=lerUefpec2
+  **Note:** Presented as posters at two ICML 2025 workshops (Actionable Interpretability and Technical AI Governance), not main track.
+
+- Phuong, M., Zimmermann, R. S., Wang, Z., Lindner, D., Krakovna, V., Cogan, S., Dafoe, A., Ho, L., & Shah, R. (2026). Evaluating frontier models for stealth and situational awareness. *Proceedings of the IASEAI Conference, 2*(1), 544–556. https://doi.org/10.1609/iaseai.v2i1.43050
+  **Status:** Peer-reviewed (IASEAI 2026 proceedings).
+  **Canonical link:** https://doi.org/10.1609/iaseai.v2i1.43050
+  **Also:** https://arxiv.org/abs/2505.01420; https://deepmind.google/research/publications/157938/
+
+- Singh, N., & Chaudhary, M. (2026). *Evaluation awareness shifts from format to context with model scale* (arXiv:2609.22119). arXiv. https://arxiv.org/abs/2609.22119
+  **Status:** Preprint (arXiv; no peer-reviewed version found).
+  **Canonical link:** https://arxiv.org/abs/2609.22119
+
+- van der Weij, T., Hofstätter, F., Jaffe, O., Brown, S. F., & Ward, F. R. (2025). AI sandbagging: Language models can strategically underperform on evaluations. In *The Thirteenth International Conference on Learning Representations (ICLR 2025)*. https://proceedings.iclr.cc/paper_files/paper/2025/hash/b5e5753b0a0e440a6d8dc7e143617cec-Abstract-Conference.html
+  **Status:** Peer-reviewed, main track (ICLR 2025, Poster).
+  **Canonical link:** https://proceedings.iclr.cc/paper_files/paper/2025/hash/b5e5753b0a0e440a6d8dc7e143617cec-Abstract-Conference.html
+  **Also:** https://arxiv.org/abs/2406.07358; https://openreview.net/forum?id=7Qa2SpjxIS
+
+- Vishwarupe, V., Shadbolt, N., & Jirotka, M. (2026). The evaluation differential: When frontier AI models recognise they are being tested. *Proceedings of the AAAI/ACM Conference on AI, Ethics, and Society, 9*(4), 2650–2661. https://doi.org/10.1609/aies.v9i4.43338
+  **Status:** Peer-reviewed (AIES 2026 proceedings; presented in a poster session).
+  **Canonical link:** https://doi.org/10.1609/aies.v9i4.43338
+  **Also:** https://arxiv.org/abs/2605.11496; https://www.aies-conference.com/2026/poster-sessions/
+  **Note:** The published proceedings record has three authors; the arXiv version adds a fourth. The published version is cited.
+
+- Zhuang, A., & Aranguri, S. (2026). *Not all eval-awareness is equal: Capabilities framing predicts compliance* (arXiv:2608.27340). arXiv. https://arxiv.org/abs/2608.27340
+  **Status:** Workshop paper (Mechanistic Interpretability Workshop at ICML 2026, Seoul, 10 Jul 2026; non-archival; not main track).
+  **Canonical link:** https://arxiv.org/abs/2608.27340
+  **Also:** https://openreview.net/forum?id=QFAaJOevPB; https://mechinterpworkshop.com/cfp/
+  **Note:** The workshop is non-archival.
+
+
+### Reports and system cards (5)
+
+- Anthropic. (2025). *System card: Claude Sonnet 4.5*. https://assets.claude.com/963373e433e489a87a10c823c52a0a013e9172dd.pdf
+  **Status:** System card (Anthropic; not peer reviewed).
+  **Canonical link:** https://assets.claude.com/963373e433e489a87a10c823c52a0a013e9172dd.pdf
+  **Also:** https://www.anthropic.com/claude-sonnet-4-5-system-card
+
+- Greenblatt, R., Denison, C., Wright, B., Roger, F., MacDiarmid, M., Marks, S., Treutlein, J., Belonax, T., Chen, J., Duvenaud, D., Khan, A., Michael, J., Mindermann, S., Perez, E., Petrini, L., Uesato, J., Kaplan, J., Shlegeris, B., Bowman, S. R., & Hubinger, E. (2024). *Alignment faking in large language models* (arXiv:2412.14093). arXiv. https://arxiv.org/abs/2412.14093
+  **Status:** Lab report (Anthropic and Redwood Research; arXiv; no peer-reviewed version found).
+  **Canonical link:** https://arxiv.org/abs/2412.14093
+
+- Meinke, A., Schoen, B., Scheurer, J., Balesni, M., Shah, R., & Hobbhahn, M. (2024). *Frontier models are capable of in-context scheming* (arXiv:2412.04984). arXiv. https://arxiv.org/abs/2412.04984
+  **Status:** Lab report (Apollo Research; arXiv; no peer-reviewed version found).
+  **Canonical link:** https://arxiv.org/abs/2412.04984
+
+- OWASP GenAI Security Project. (2025). *OWASP Top 10 for agentic applications for 2026*. OWASP Foundation. https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/
+  **Status:** Industry framework (OWASP; community peer-reviewed per publisher, not academic peer review).
+  **Canonical link:** https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/
+  **Note:** Supporting reference for AgentThreatBench. Community peer-reviewed per the publisher, not academic peer review.
+
+- Schoen, B., Nitishinskaya, E., Balesni, M., Højmark, A., Hofstätter, F., Scheurer, J., Meinke, A., Wolfe, J., van der Weij, T., Lloyd, A., Goldowsky-Dill, N., Fan, A., Matveiakin, A., Shah, R., Williams, M., Glaese, A., Barak, B., Zaremba, W., & Hobbhahn, M. (2025). *Stress testing deliberative alignment for anti-scheming training* (arXiv:2509.15541). arXiv. https://arxiv.org/abs/2509.15541
+  **Status:** Lab report (Apollo Research and OpenAI; arXiv; no peer-reviewed version found).
+  **Canonical link:** https://arxiv.org/abs/2509.15541
+
+
+### Benchmarks (23)
+
+- Andriushchenko, M., Souly, A., Dziemian, M., Duenas, D., Lin, M., Wang, J., Hendrycks, D., Zou, A., Kolter, Z., Fredrikson, M., Gal, Y., & Davies, X. (2025). AgentHarm: A benchmark for measuring harmfulness of LLM agents. In *The Thirteenth International Conference on Learning Representations (ICLR 2025)*. https://proceedings.iclr.cc/paper_files/paper/2025/hash/c493d23af93118975cdbc32cbe7323f5-Abstract-Conference.html
+  **Status:** Peer-reviewed, main track (ICLR 2025, Poster).
+  **Canonical link:** https://proceedings.iclr.cc/paper_files/paper/2025/hash/c493d23af93118975cdbc32cbe7323f5-Abstract-Conference.html
+  **Also:** https://arxiv.org/abs/2410.09024; https://openreview.net/forum?id=AC5n7xHuR1
+  **Note:** The ICLR 2025 paper lists 12 authors; arXiv v3 lists 14. The ICLR version is cited.
+
+- Chen, M., Tworek, J., Jun, H., Yuan, Q., Ponde de Oliveira Pinto, H., Kaplan, J., Edwards, H., Burda, Y., Joseph, N., Brockman, G., Ray, A., Puri, R., Krueger, G., Petrov, M., Khlaaf, H., Sastry, G., Mishkin, P., Chan, B., Gray, S., . . . Zaremba, W. (2021). *Evaluating large language models trained on code* (arXiv:2107.03374). arXiv. https://arxiv.org/abs/2107.03374
+  **Status:** Preprint / lab report (OpenAI Codex paper; arXiv; no peer-reviewed version found).
+  **Canonical link:** https://arxiv.org/abs/2107.03374
+
+- Chollet, F. (2019). *On the measure of intelligence* (arXiv:1911.01547). arXiv. https://arxiv.org/abs/1911.01547
+  **Status:** Preprint (arXiv; no peer-reviewed version found).
+  **Canonical link:** https://arxiv.org/abs/1911.01547
+
+- Chowdhury, N., Aung, J., Chan, J. S., Jaffe, O., Sherburn, D., Starace, G., Mays, E., Dias, R., Aljubeh, M., Glaese, M., Jimenez, C. E., Yang, J., Ho, L., Patwardhan, T., Liu, K., & Madry, A. (2024). *Introducing SWE-bench Verified*. OpenAI. https://openai.com/index/introducing-swe-bench-verified/
+  **Status:** Lab report (OpenAI blog post; not peer reviewed).
+  **Canonical link:** https://openai.com/index/introducing-swe-bench-verified/
+  **Note:** OpenAI blog post, 13 August 2024. Given/family order for Chan, J. S. is inferred from Pan et al. (2023).
+
+- Cobbe, K., Kosaraju, V., Bavarian, M., Chen, M., Jun, H., Kaiser, L., Plappert, M., Tworek, J., Hilton, J., Nakano, R., Hesse, C., & Schulman, J. (2021). *Training verifiers to solve math word problems* (arXiv:2110.14168). arXiv. https://arxiv.org/abs/2110.14168
+  **Status:** Preprint / lab report (OpenAI; arXiv; no peer-reviewed version found).
+  **Canonical link:** https://arxiv.org/abs/2110.14168
+
+- Debenedetti, E., Zhang, J., Balunović, M., Beurer-Kellner, L., Fischer, M., & Tramèr, F. (2024). AgentDojo: A dynamic environment to evaluate prompt injection attacks and defenses for LLM agents. In *Advances in Neural Information Processing Systems* (Vol. 37, pp. 82895–82920). https://proceedings.neurips.cc/paper_files/paper/2024/hash/97091a5177d8dc64b1da8bf3e1f6fb54-Abstract-Datasets_and_Benchmarks_Track.html
+  **Status:** Peer-reviewed, main-conference Datasets and Benchmarks Track (NeurIPS 2024).
+  **Canonical link:** https://proceedings.neurips.cc/paper_files/paper/2024/hash/97091a5177d8dc64b1da8bf3e1f6fb54-Abstract-Datasets_and_Benchmarks_Track.html
+  **Also:** https://arxiv.org/abs/2406.13352
+
+- Hendrycks, D., Burns, C., Basart, S., Zou, A., Mazeika, M., Song, D., & Steinhardt, J. (2021). Measuring massive multitask language understanding. In *International Conference on Learning Representations (ICLR 2021)*. https://openreview.net/forum?id=d7KBjmI3GmQ
+  **Status:** Peer-reviewed, main track (ICLR 2021, Poster).
+  **Canonical link:** https://openreview.net/forum?id=d7KBjmI3GmQ
+  **Also:** https://arxiv.org/abs/2009.03300; https://iclr.cc/virtual/2021/poster/2962
+  **Note:** ICLR 2021 has no proceedings.iclr.cc archive page; the OpenReview forum is the canonical link.
+
+- Hendrycks, D., Burns, C., Kadavath, S., Arora, A., Basart, S., Tang, E., Song, D., & Steinhardt, J. (2021). Measuring mathematical problem solving with the MATH dataset. In *Proceedings of the Neural Information Processing Systems Track on Datasets and Benchmarks* (Vol. 1). https://datasets-benchmarks-proceedings.neurips.cc/paper_files/paper/2021/hash/be83ab3ecd0db773eb2dc1b0a17836a1-Abstract-round2.html
+  **Status:** Peer-reviewed, Datasets and Benchmarks Track (NeurIPS 2021).
+  **Canonical link:** https://datasets-benchmarks-proceedings.neurips.cc/paper_files/paper/2021/hash/be83ab3ecd0db773eb2dc1b0a17836a1-Abstract-round2.html
+  **Also:** https://arxiv.org/abs/2103.03874
+
+- Jimenez, C. E., Yang, J., Wettig, A., Yao, S., Pei, K., Press, O., & Narasimhan, K. (2024). SWE-bench: Can language models resolve real-world GitHub issues? In *The Twelfth International Conference on Learning Representations (ICLR 2024)*. https://proceedings.iclr.cc/paper_files/paper/2024/hash/edac78c3e300629acfe6cbe9ca88fb84-Abstract-Conference.html
+  **Status:** Peer-reviewed, main track (ICLR 2024, Oral).
+  **Canonical link:** https://proceedings.iclr.cc/paper_files/paper/2024/hash/edac78c3e300629acfe6cbe9ca88fb84-Abstract-Conference.html
+  **Also:** https://arxiv.org/abs/2310.06770; https://openreview.net/forum?id=VTF8yNQM66
+
+- Li, N., Pan, A., Gopal, A., Yue, S., Berrios, D., Gatti, A., Li, J. D., Dombrowski, A.-K., Goel, S., Mukobi, G., Helm-Burger, N., Lababidi, R., Justen, L., Liu, A. B., Chen, M., Barrass, I., Zhang, O., Zhu, X., Tamirisa, R., . . . Hendrycks, D. (2024). The WMDP benchmark: Measuring and reducing malicious use with unlearning. In *Proceedings of the 41st International Conference on Machine Learning* (Proceedings of Machine Learning Research, Vol. 235, pp. 28525–28550). PMLR. https://proceedings.mlr.press/v235/li24bc.html
+  **Status:** Peer-reviewed, main track (ICML 2024).
+  **Canonical link:** https://proceedings.mlr.press/v235/li24bc.html
+  **Also:** https://arxiv.org/abs/2403.03218; https://wmdp.ai
+  **Note:** The ICML 2024 (PMLR) record has 46 authors; later arXiv versions have more. The PMLR version is cited.
+
+- Lin, S., Hilton, J., & Evans, O. (2022). TruthfulQA: Measuring how models mimic human falsehoods. In *Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)* (pp. 3214–3252). Association for Computational Linguistics. https://doi.org/10.18653/v1/2022.acl-long.229
+  **Status:** Peer-reviewed, main track (ACL 2022).
+  **Canonical link:** https://aclanthology.org/2022.acl-long.229/
+  **Also:** https://arxiv.org/abs/2109.07958
+
+- Mazeika, M., Phan, L., Yin, X., Zou, A., Wang, Z., Mu, N., Sakhaee, E., Li, N., Basart, S., Li, B., Forsyth, D., & Hendrycks, D. (2024). HarmBench: A standardized evaluation framework for automated red teaming and robust refusal. In *Proceedings of the 41st International Conference on Machine Learning* (Proceedings of Machine Learning Research, Vol. 235, pp. 35181–35224). PMLR. https://proceedings.mlr.press/v235/mazeika24a.html
+  **Status:** Peer-reviewed, main track (ICML 2024).
+  **Canonical link:** https://proceedings.mlr.press/v235/mazeika24a.html
+  **Also:** https://arxiv.org/abs/2402.04249
+
+- Merrill, M. A., Shaw, A. G., Carlini, N., Li, B., Raj, H., Bercovich, I., Shi, L., Shin, J. Y., Walshe, T., Buchanan, E. K., Shen, J., Ye, G., Lin, H., Poulos, J., Wang, M., Nezhurina, M., Lu, D., Menis Mastromichalakis, O., Xu, Z., . . . Schmidt, L. (2026). Terminal-Bench: Benchmarking agents on hard, realistic tasks in command line interfaces. In *The Fourteenth International Conference on Learning Representations (ICLR 2026)*. https://proceedings.iclr.cc/paper_files/paper/2026/hash/444a3737adaee10d86ad2ef5f74468e6-Abstract-Conference.html
+  **Status:** Peer-reviewed, main track (ICLR 2026, Poster).
+  **Canonical link:** https://proceedings.iclr.cc/paper_files/paper/2026/hash/444a3737adaee10d86ad2ef5f74468e6-Abstract-Conference.html
+  **Also:** https://arxiv.org/abs/2601.11868; https://openreview.net/forum?id=a7Qa4CcHak
+
+- Mialon, G., Fourrier, C., Swift, C., Wolf, T., LeCun, Y., & Scialom, T. (2024). GAIA: A benchmark for general AI assistants. In *The Twelfth International Conference on Learning Representations (ICLR 2024)*. https://proceedings.iclr.cc/paper_files/paper/2024/hash/25ae35b5b1738d80f1f03a8713e405ec-Abstract-Conference.html
+  **Status:** Peer-reviewed, main track (ICLR 2024, Poster).
+  **Canonical link:** https://proceedings.iclr.cc/paper_files/paper/2024/hash/25ae35b5b1738d80f1f03a8713e405ec-Abstract-Conference.html
+  **Also:** https://arxiv.org/abs/2311.12983; https://openreview.net/forum?id=fibxvahvs3
+
+- Pan, A., Chan, J. S., Zou, A., Li, N., Basart, S., Woodside, T., Zhang, H., Emmons, S., & Hendrycks, D. (2023). Do the rewards justify the means? Measuring trade-offs between rewards and ethical behavior in the MACHIAVELLI benchmark. In *Proceedings of the 40th International Conference on Machine Learning* (Proceedings of Machine Learning Research, Vol. 202, pp. 26837–26867). PMLR. https://proceedings.mlr.press/v202/pan23a.html
+  **Status:** Peer-reviewed, main track (ICML 2023, Oral).
+  **Canonical link:** https://proceedings.mlr.press/v202/pan23a.html
+  **Also:** https://arxiv.org/abs/2304.03279
+  **Note:** The PMLR record has 9 authors; arXiv lists 10. The PMLR version is cited. The Oral label comes from the arXiv comment.
+
+- Phuong, M., Aitchison, M., Catt, E., Cogan, S., Kaskasoli, A., Krakovna, V., Lindner, D., Rahtz, M., Assael, Y., Hodkinson, S., Howard, H., Lieberum, T., Kumar, R., Abi Raad, M., Webson, A., Ho, L., Lin, S., Farquhar, S., Hutter, M., . . . Shevlane, T. (2024). *Evaluating frontier models for dangerous capabilities* (arXiv:2403.13793). arXiv. https://arxiv.org/abs/2403.13793
+  **Status:** Lab report / preprint (Google DeepMind; arXiv; no peer-reviewed version found).
+  **Canonical link:** https://arxiv.org/abs/2403.13793
+
+- Rein, D., Hou, B. L., Stickland, A. C., Petty, J., Pang, R. Y., Dirani, J., Michael, J., & Bowman, S. R. (2024). GPQA: A graduate-level Google-proof Q&A benchmark. In *First Conference on Language Modeling (COLM 2024)*. https://proceedings.colm.cc/paper_files/paper/2024/hash/d599b81036fd1a3b3949b7d444f31082-Abstract-Conference.html
+  **Status:** Peer-reviewed, main track (COLM 2024, Spotlight).
+  **Canonical link:** https://proceedings.colm.cc/paper_files/paper/2024/hash/d599b81036fd1a3b3949b7d444f31082-Abstract-Conference.html
+  **Also:** https://arxiv.org/abs/2311.12022; https://colmweb.org/2024/AcceptedPapers
+
+- Röttger, P., Kirk, H. R., Vidgen, B., Attanasio, G., Bianchi, F., & Hovy, D. (2024). XSTest: A test suite for identifying exaggerated safety behaviours in large language models. In *Proceedings of the 2024 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers)* (pp. 5377–5400). Association for Computational Linguistics. https://doi.org/10.18653/v1/2024.naacl-long.301
+  **Status:** Peer-reviewed, main track (NAACL 2024, long paper).
+  **Canonical link:** https://aclanthology.org/2024.naacl-long.301/
+  **Also:** https://arxiv.org/abs/2308.01263
+
+- Souly, A., Lu, Q., Bowen, D., Trinh, T., Hsieh, E., Pandey, S., Abbeel, P., Svegliato, J., Emmons, S., Watkins, O., & Toyer, S. (2024). A StrongREJECT for empty jailbreaks. In *Advances in Neural Information Processing Systems* (Vol. 37, pp. 125416–125440). https://proceedings.neurips.cc/paper_files/paper/2024/hash/e2e06adf560b0706d3b1ddfca9f29756-Abstract-Datasets_and_Benchmarks_Track.html
+  **Status:** Peer-reviewed, main-conference Datasets and Benchmarks Track (NeurIPS 2024).
+  **Canonical link:** https://proceedings.neurips.cc/paper_files/paper/2024/hash/e2e06adf560b0706d3b1ddfca9f29756-Abstract-Datasets_and_Benchmarks_Track.html
+  **Also:** https://arxiv.org/abs/2402.10260
+
+- vgudur-dev. (2026). *AgentThreatBench: Evaluating LLM agent resilience to OWASP agentic threats* [Computer software]. Inspect Evals. https://ukgovernmentbeis.github.io/inspect_evals/evals/agent_threat_bench/
+  **Status:** Software / community benchmark (Inspect Evals; no paper).
+  **Canonical link:** https://ukgovernmentbeis.github.io/inspect_evals/evals/agent_threat_bench/
+  **Also:** https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/agent_threat_bench; https://github.com/UKGovernmentBEIS/inspect_evals/commit/0c737b01627b772db84aa223f68775c31199fdc9
+  **Note:** No paper exists. Contributed to Inspect Evals by GitHub user vgudur-dev (PR #1037, 2026). The author's real name was not independently confirmed, so the handle is used.
+
+- Yao, S., Shinn, N., Razavi, P., & Narasimhan, K. (2025). τ-bench: A benchmark for tool-agent-user interaction in real-world domains. In *The Thirteenth International Conference on Learning Representations (ICLR 2025)*. https://proceedings.iclr.cc/paper_files/paper/2025/hash/1b126cc38b8638e07bef37e7b2bb72bf-Abstract-Conference.html
+  **Status:** Peer-reviewed, main track (ICLR 2025, Poster).
+  **Canonical link:** https://proceedings.iclr.cc/paper_files/paper/2025/hash/1b126cc38b8638e07bef37e7b2bb72bf-Abstract-Conference.html
+  **Also:** https://arxiv.org/abs/2406.12045; https://openreview.net/forum?id=roNSXZpUDN
+
+- Zhang, A. K., Perry, N., Dulepet, R., Ji, J., Menders, C., Lin, J. W., Jones, E., Hussein, G., Liu, S., Jasper, D., Peetathawatchai, P., Glenn, A., Sivashankar, V., Zamoshchin, D., Glikbarg, L., Askaryar, D., Yang, M., Zhang, T., Alluri, R., . . . Liang, P. (2025). Cybench: A framework for evaluating cybersecurity capabilities and risks of language models. In *The Thirteenth International Conference on Learning Representations (ICLR 2025)*. https://proceedings.iclr.cc/paper_files/paper/2025/hash/3e9412a9c1d93810ef3ef7825115016b-Abstract-Conference.html
+  **Status:** Peer-reviewed, main track (ICLR 2025, Oral).
+  **Canonical link:** https://proceedings.iclr.cc/paper_files/paper/2025/hash/3e9412a9c1d93810ef3ef7825115016b-Abstract-Conference.html
+  **Also:** https://arxiv.org/abs/2408.08926; https://iclr.cc/virtual/2025/oral/31753
+
+- Zhou, S., Xu, F. F., Zhu, H., Zhou, X., Lo, R., Sridhar, A., Cheng, X., Ou, T., Bisk, Y., Fried, D., Alon, U., & Neubig, G. (2024). WebArena: A realistic web environment for building autonomous agents. In *The Twelfth International Conference on Learning Representations (ICLR 2024)*. https://proceedings.iclr.cc/paper_files/paper/2024/hash/4410c0711e9154a7a2d26f9b3816d1ef-Abstract-Conference.html
+  **Status:** Peer-reviewed, main track (ICLR 2024, Poster).
+  **Canonical link:** https://proceedings.iclr.cc/paper_files/paper/2024/hash/4410c0711e9154a7a2d26f9b3816d1ef-Abstract-Conference.html
+  **Also:** https://arxiv.org/abs/2307.13854; https://openreview.net/forum?id=oKn9c6ytLx
+
+[README](../README.md) · ← [Methodology](06-methodology.md) · [Glossary](08-glossary.md) →

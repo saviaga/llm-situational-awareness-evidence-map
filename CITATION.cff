@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: If you use this evidence map, please cite it using the metadata below.
+type: dataset
+title: "An evidence-graded map of LLM situational awareness"
+authors:
+  - family-names: Flores-Saviaga
+    given-names: Claudia
+    orcid: "https://orcid.org/0000-0002-1727-0600"
+version: 0.1.0
+date-released: 2026-12-05
+license: CC-BY-4.0
+repository-code: "https://github.com/saviaga/llm-situational-awareness-evidence-map"
+url: "https://github.com/saviaga/llm-situational-awareness-evidence-map"
+abstract: >-
+  A curated, evidence-graded map of published work on situational awareness
+  in large language models, with a focus on evaluation awareness. It includes
+  a taxonomy (situational awareness, evaluation awareness, purpose inference),
+  papers grouped by research question and tagged by publication status, an
+  established-versus-open claims table, open problems, and related benchmarks.
+  Publication status was checked in December 2026. This is a curated starter
+  set, not a systematic review.
+keywords:
+  - situational awareness
+  - evaluation awareness
+  - purpose inference
+  - AI safety
+  - large language models
+  - LLM evaluation
