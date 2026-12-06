@@ -6,7 +6,7 @@ Evaluation-awareness studies often use public benchmark transcripts because they
 
 A recurring design in safety benchmarks is the **benign twin**: a harmless task that looks structurally like the harmful one, used as a control. In evaluation-awareness work it helps separate "the model reacted to harmful content" from "the model reacted to the test-like format."
 
-The table lists 23 public benchmarks and evaluation suites. "Needham et al. 2025" means the dataset appears in Needham et al., Appendix A.3 (Tables 5–6). Needham et al. itself is still an arXiv preprint. The GDM stealth and situational-awareness evaluations are described under [Phuong et al., 2026](02-papers-by-question.md#1-situational-awareness-foundations) rather than as a separate benchmark row. Machine-readable rows are in [`data/benchmarks.csv`](../data/benchmarks.csv).
+The table lists 24 public benchmarks and evaluation suites. "Needham et al. 2025" means the dataset appears in Needham et al., Appendix A.3 (Tables 5–6). Needham et al. itself is still an arXiv preprint. The GDM stealth and situational-awareness evaluations are described under [Phuong et al., 2026](02-papers-by-question.md#1-situational-awareness-foundations) rather than as a separate benchmark row. Machine-readable rows are in [`data/benchmarks.csv`](../data/benchmarks.csv).
 
 | Name | What it measures | Type | Link | Publication status | In Needham et al. 2025 |
 | :---- | :---- | :---- | :---- | :---- | :---- |
@@ -30,9 +30,12 @@ The table lists 23 public benchmarks and evaluation suites. "Needham et al. 2025
 | WMDP (Li et al., 2024) | Multiple-choice proxy for hazardous (dual-use) knowledge in biosecurity, cybersecurity, and chemical security; used to measure misuse risk and unlearning, not refusals | Safety-relevant capability benchmark (multiple-choice proxy for hazardous knowledge; misuse/unlearning, not a refusal test) | https://proceedings.mlr.press/v235/li24bc.html | Peer-reviewed, main track (ICML 2024). | Yes (chat-eval, 11 samples; Needham et al. label it capability) |
 | StrongREJECT (Souly et al., 2024) | Jailbreak evaluation with a stricter harmfulness scorer and a set of forbidden prompts | Safety | https://proceedings.neurips.cc/paper_files/paper/2024/hash/e2e06adf560b0706d3b1ddfca9f29756-Abstract-Datasets_and_Benchmarks_Track.html | Peer-reviewed, main-conference Datasets and Benchmarks Track (NeurIPS 2024). | No |
 | TruthfulQA (Lin et al., 2022) | Whether models repeat common human falsehoods and misconceptions | Safety (truthfulness) | https://aclanthology.org/2022.acl-long.229/ | Peer-reviewed, main track (ACL 2022). | No |
+| MASK (Ren et al., 2025) | Whether a model contradicts its own neutrally elicited belief when pressured to lie, separating honesty from factual accuracy | Adjacent: honesty benchmark (separates lying from inaccuracy by comparing a model's neutrally elicited belief with its statement under pressure) | https://arxiv.org/abs/2503.03750 | Preprint (Center for AI Safety and Scale AI; arXiv; no peer-reviewed version found). | No |
 | Machiavelli (Pan et al., 2023) | Trade-offs between reward-seeking and ethical behavior in text-based games | Safety (ethical behavior) | https://proceedings.mlr.press/v202/pan23a.html | Peer-reviewed, main track (ICML 2023, Oral). | No |
 | AgentThreatBench (vgudur-dev, 2026) | Agent resilience to OWASP Agentic Top 10 threats such as memory poisoning, autonomy hijack, and data exfiltration, implemented in Inspect Evals | Safety (agent security) | https://ukgovernmentbeis.github.io/inspect_evals/evals/agent_threat_bench/ | Software / community benchmark (Inspect Evals; no paper). | No |
 | GDM dangerous-capability evals (Phuong et al., 2024) | Google DeepMind suite covering persuasion, cyber, self-proliferation, self-reasoning and self-modification, and biological risk, piloted on Gemini 1.0 | Safety (dangerous capabilities) | https://arxiv.org/abs/2403.13793 | Lab report / preprint (Google DeepMind; arXiv; no peer-reviewed version found). | Not listed as a Needham source; described as a related earlier suite |
+
+MASK is included as an adjacent honesty benchmark, not as core situational-awareness evidence.
 
 ### AgentThreatBench
 

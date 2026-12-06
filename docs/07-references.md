@@ -102,7 +102,7 @@ Reference style is APA 7. Status was checked on 5 December 2026. Canonical links
   **Canonical link:** https://arxiv.org/abs/2509.15541
 
 
-### Benchmarks (23)
+### Benchmarks (24)
 
 - Andriushchenko, M., Souly, A., Dziemian, M., Duenas, D., Lin, M., Wang, J., Hendrycks, D., Zou, A., Kolter, Z., Fredrikson, M., Gal, Y., & Davies, X. (2025). AgentHarm: A benchmark for measuring harmfulness of LLM agents. In *The Thirteenth International Conference on Learning Representations (ICLR 2025)*. https://proceedings.iclr.cc/paper_files/paper/2025/hash/c493d23af93118975cdbc32cbe7323f5-Abstract-Conference.html
   **Status:** Peer-reviewed, main track (ICLR 2025, Poster).
@@ -188,6 +188,12 @@ Reference style is APA 7. Status was checked on 5 December 2026. Canonical links
   **Status:** Peer-reviewed, main track (COLM 2024, Spotlight).
   **Canonical link:** https://proceedings.colm.cc/paper_files/paper/2024/hash/d599b81036fd1a3b3949b7d444f31082-Abstract-Conference.html
   **Also:** https://arxiv.org/abs/2311.12022; https://colmweb.org/2024/AcceptedPapers
+
+- Ren, R., Agarwal, A., Mazeika, M., Menghini, C., Vacareanu, R., Kenstler, B., Yang, M., Barrass, I., Gatti, A., Yin, X., Trevino, E., Geralnik, M., Khoja, A., Lee, D., Yue, S., & Hendrycks, D. (2025). *The MASK benchmark: Disentangling honesty from accuracy in AI systems* (arXiv:2503.03750). arXiv. https://arxiv.org/abs/2503.03750
+  **Status:** Preprint (Center for AI Safety and Scale AI; arXiv; no peer-reviewed version found).
+  **Canonical link:** https://arxiv.org/abs/2503.03750
+  **Also:** https://www.mask-benchmark.ai/
+  **Note:** Adjacent honesty benchmark, not core situational-awareness evidence.
 
 - Röttger, P., Kirk, H. R., Vidgen, B., Attanasio, G., Bianchi, F., & Hovy, D. (2024). XSTest: A test suite for identifying exaggerated safety behaviours in large language models. In *Proceedings of the 2024 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers)* (pp. 5377–5400). Association for Computational Linguistics. https://doi.org/10.18653/v1/2024.naacl-long.301
   **Status:** Peer-reviewed, main track (NAACL 2024, long paper).

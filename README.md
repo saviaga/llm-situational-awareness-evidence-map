@@ -44,7 +44,7 @@ A claim is stronger when different kinds of evidence agree. Lean on peer-reviewe
 
 - **Papers:** 14. Of these, 6 are peer-reviewed at a main or official conference track, 3 are workshop papers, and 5 are arXiv preprints with no peer-reviewed version found as of December 2026.
 - **Reports and system cards:** 5, of which 3 are lab reports, 1 is a system card, and 1 is an industry framework cited only as support for a benchmark.
-- **Benchmarks:** 23, of which 17 are peer-reviewed, 5 are preprints or lab reports, and 1 is software.
+- **Benchmarks:** 24, of which 17 are peer-reviewed, 6 are preprints or lab reports, and 1 is software.
 
 Machine-readable tables are in [`data/papers.csv`](data/papers.csv) and [`data/benchmarks.csv`](data/benchmarks.csv). Full APA 7 references, including complete author lists, are in the [references](docs/07-references.md) and in [`references.bib`](references.bib).
 
@@ -54,9 +54,9 @@ Machine-readable tables are in [`data/papers.csv`](data/papers.csv) and [`data/b
 2. [Papers, grouped by research question](docs/02-papers-by-question.md) — 14 papers and 4 lab reports or system cards, each with a finding, method, link, and evidence-status tag.
 3. [Established vs emerging vs open](docs/03-established-vs-open.md) — claim-level table of what is well supported, emerging, or still an open question.
 4. [Open problems](docs/04-open-problems.md) — where the literature in this set is still tentative.
-5. [Benchmarks](docs/05-benchmarks.md) — 23 public benchmarks and evaluation suites used in or adjacent to this literature.
+5. [Benchmarks](docs/05-benchmarks.md) — 24 public benchmarks and evaluation suites used in or adjacent to this literature.
 6. [Methodology](docs/06-methodology.md) — inclusion, how publication status was verified, year convention, and corrections.
-7. [References](docs/07-references.md) — all 42 entries in APA 7, with status tags and canonical links.
+7. [References](docs/07-references.md) — all 43 entries in APA 7, with status tags and canonical links.
 8. [Glossary](docs/08-glossary.md) — terms used in the papers and in this map.
 
 ## How to use this map
