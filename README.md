@@ -47,7 +47,7 @@ A claim is stronger when different kinds of evidence agree. Lean on peer-reviewe
 - **Benchmarks:** 23, of which 17 are peer-reviewed, 5 are preprints or lab reports, and 1 is software.
 - **Evaluation-awareness datasets:** 11, of which 8 are public, 1 is gated, and 2 are partially public.
 
-Machine-readable tables are in [`data/papers.csv`](data/papers.csv), [`data/benchmarks.csv`](data/benchmarks.csv), and [`data/eval_awareness_datasets.csv`](data/eval_awareness_datasets.csv). Full APA 7 references, including complete author lists, are in the [references](docs/07-references.md) and in [`references.bib`](references.bib).
+Full APA 7 references, including complete author lists, are in the [references](docs/07-references.md) and in [`references.bib`](references.bib).
 
 ## Contents
 

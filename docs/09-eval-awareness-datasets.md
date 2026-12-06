@@ -2,7 +2,7 @@
 
 [README](../README.md) · ← [Glossary](08-glossary.md)
 
-This file tracks datasets built to measure situational awareness, evaluation awareness, purpose inference, or test awareness, or released with the papers in this map to study them. It is separate from the [benchmarks](05-benchmarks.md) table, which lists general benchmarks (MMLU, SWE-bench, HarmBench and others) that evaluation-awareness studies use as test-like source material. Machine-readable rows are in [`data/eval_awareness_datasets.csv`](../data/eval_awareness_datasets.csv).
+This file tracks datasets built to measure situational awareness, evaluation awareness, purpose inference, or test awareness, or released with the papers in this map to study them. It is separate from the [benchmarks](05-benchmarks.md) table, which lists general benchmarks (MMLU, SWE-bench, HarmBench and others) that evaluation-awareness studies use as test-like source material.
 
 **Why access type and contamination matter.** Evaluation-awareness measurements ask whether a model can recognize a test. If a dataset's items are public, they can end up in training data. A model can then recognize those items, or learn what tests look like, without having the general ability the dataset was meant to measure. That is why dataset authors use canary strings (a marker that asks developers to exclude the files from training), gated access, encryption, and held-out or withheld splits. A public dataset is easier to reproduce and check, and a restricted one is harder to contaminate, so the map records the access type and the safeguards, not only the dataset's existence.
 
