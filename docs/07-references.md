@@ -2,9 +2,9 @@
 
 [README](../README.md) · ← [Methodology](06-methodology.md) · [Glossary](08-glossary.md) →
 
-Reference style is APA 7. Status was checked on 5 December 2026. Canonical links are the proceedings or official version when one exists. A BibTeX file is in [`references.bib`](../references.bib).
+Reference style is APA 7. Status was checked on 5 and 6 December 2026. Canonical links are the proceedings or official version when one exists. A BibTeX file is in [`references.bib`](../references.bib).
 
-### Papers (14)
+### Papers (18)
 
 - Abdelnabi, S., & Salem, A. (2025). The Hawthorne effect in reasoning models: Evaluating and steering test awareness. In *Advances in Neural Information Processing Systems* (Vol. 38, pp. 141562–141589). https://proceedings.neurips.cc/paper_files/paper/2025/hash/cf42f133f355e0e07a8957b508b26a1b-Abstract-Conference.html
   **Status:** Peer-reviewed, main track (NeurIPS 2025, Spotlight).
@@ -15,10 +15,20 @@ Reference style is APA 7. Status was checked on 5 December 2026. Canonical links
   **Status:** Preprint (arXiv; no peer-reviewed version found).
   **Canonical link:** https://arxiv.org/abs/2309.00667
 
+- Betley, J., Bao, X., Soto, M., Sztyber-Betley, A., Chua, J., & Evans, O. (2025). Tell me about yourself: LLMs are aware of their learned behaviors. In *The Thirteenth International Conference on Learning Representations (ICLR 2025)*. https://proceedings.iclr.cc/paper_files/paper/2025/hash/364b1fd43002260dd1a9502d51d5375e-Abstract-Conference.html
+  **Status:** Peer-reviewed, main track (ICLR 2025, Spotlight).
+  **Canonical link:** https://proceedings.iclr.cc/paper_files/paper/2025/hash/364b1fd43002260dd1a9502d51d5375e-Abstract-Conference.html
+  **Also:** https://arxiv.org/abs/2501.11120; https://openreview.net/forum?id=IjQ2Jtemzy
+
 - Garg, T., Mitra, S., Karanjkar, A., Singh, A., Challa, J. S., Sinha, Y., Mehrotra, S., Kumar, D., & Maliya, P. Y. (2026). *Evaluation awareness beyond English: Do LLMs act differently when tested in Indic languages?* (arXiv:2610.22333). arXiv. https://arxiv.org/abs/2610.22333
   **Status:** Preprint (arXiv; OpenReview record says "Under review for TMLR").
   **Canonical link:** https://arxiv.org/abs/2610.22333
   **Note:** Still a preprint; OpenReview lists it as under review for TMLR.
+
+- Greenblatt, R., Roger, F., Krasheninnikov, D., & Krueger, D. (2024). Stress-testing capability elicitation with password-locked models. In *Advances in Neural Information Processing Systems* (Vol. 37, pp. 69144–69175). https://proceedings.neurips.cc/paper_files/paper/2024/hash/7ff97417474268e6b5a38bcbfae04944-Abstract-Conference.html
+  **Status:** Peer-reviewed, main track (NeurIPS 2024, Poster).
+  **Canonical link:** https://proceedings.neurips.cc/paper_files/paper/2024/hash/7ff97417474268e6b5a38bcbfae04944-Abstract-Conference.html
+  **Also:** https://arxiv.org/abs/2405.19550; https://openreview.net/forum?id=zzOOqD6R1b
 
 - Heidari, F., Memarian, A., & Rabusseau, G. (2026). *Evaluation awareness in language models: Representation, verbalization, and control* (arXiv:2608.21766). arXiv. https://arxiv.org/abs/2608.21766
   **Status:** Preprint (arXiv; no peer-reviewed version found).
@@ -50,6 +60,11 @@ Reference style is APA 7. Status was checked on 5 December 2026. Canonical links
   **Also:** https://openreview.net/forum?id=lerUefpec2
   **Note:** Presented as posters at two ICML 2025 workshops (Actionable Interpretability and Technical AI Governance), not main track.
 
+- Panfilov, A., Kortukov, E., Nikolić, K., Bethge, M., Lapuschkin, S., Samek, W., Prabhu, A., Andriushchenko, M., & Geiping, J. (2026). Strategic dishonesty can undermine AI safety evaluations of frontier LLMs. In *The Fourteenth International Conference on Learning Representations (ICLR 2026)*. https://proceedings.iclr.cc/paper_files/paper/2026/hash/51510f7458011efb04791417c67798f1-Abstract-Conference.html
+  **Status:** Peer-reviewed, main track (ICLR 2026, Poster).
+  **Canonical link:** https://proceedings.iclr.cc/paper_files/paper/2026/hash/51510f7458011efb04791417c67798f1-Abstract-Conference.html
+  **Also:** https://arxiv.org/abs/2509.18058; https://openreview.net/forum?id=IbDr8xgUMW
+
 - Phuong, M., Zimmermann, R. S., Wang, Z., Lindner, D., Krakovna, V., Cogan, S., Dafoe, A., Ho, L., & Shah, R. (2026). Evaluating frontier models for stealth and situational awareness. *Proceedings of the IASEAI Conference, 2*(1), 544–556. https://doi.org/10.1609/iaseai.v2i1.43050
   **Status:** Peer-reviewed (IASEAI 2026 proceedings).
   **Canonical link:** https://doi.org/10.1609/iaseai.v2i1.43050
@@ -58,6 +73,11 @@ Reference style is APA 7. Status was checked on 5 December 2026. Canonical links
 - Singh, N., & Chaudhary, M. (2026). *Evaluation awareness shifts from format to context with model scale* (arXiv:2609.22119). arXiv. https://arxiv.org/abs/2609.22119
   **Status:** Preprint (arXiv; no peer-reviewed version found).
   **Canonical link:** https://arxiv.org/abs/2609.22119
+
+- Tice, C., Kreer, P., Helm-Burger, N., Shahani, P., Ryzhenkov, F., Roger, F., Neo, C., Haimes, J., Hofstätter, F., & van der Weij, T. (2025). Noise injection reveals hidden capabilities of sandbagging language models. In *Advances in Neural Information Processing Systems* (Vol. 38, pp. 117590–117622). https://proceedings.neurips.cc/paper_files/paper/2025/hash/aa95d031f5e151bf8fb402f44bd97054-Abstract-Conference.html
+  **Status:** Peer-reviewed, main track (NeurIPS 2025, Poster).
+  **Canonical link:** https://proceedings.neurips.cc/paper_files/paper/2025/hash/aa95d031f5e151bf8fb402f44bd97054-Abstract-Conference.html
+  **Also:** https://arxiv.org/abs/2412.01784; https://openreview.net/forum?id=uUWb5eawL9
 
 - van der Weij, T., Hofstätter, F., Jaffe, O., Brown, S. F., & Ward, F. R. (2025). AI sandbagging: Language models can strategically underperform on evaluations. In *The Thirteenth International Conference on Learning Representations (ICLR 2025)*. https://proceedings.iclr.cc/paper_files/paper/2025/hash/b5e5753b0a0e440a6d8dc7e143617cec-Abstract-Conference.html
   **Status:** Peer-reviewed, main track (ICLR 2025, Poster).

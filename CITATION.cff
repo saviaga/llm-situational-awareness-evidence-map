@@ -6,8 +6,8 @@ authors:
   - family-names: Flores-Saviaga
     given-names: Claudia
     orcid: "https://orcid.org/0000-0002-1727-0600"
-version: 0.1.0
-date-released: 2026-12-05
+version: 0.2.0
+date-released: 2026-12-06
 license: CC-BY-4.0
 repository-code: "https://github.com/saviaga/llm-situational-awareness-evidence-map"
 url: "https://github.com/saviaga/llm-situational-awareness-evidence-map"

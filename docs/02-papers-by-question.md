@@ -2,7 +2,7 @@
 
 [README](../README.md) · ← [Taxonomy](01-taxonomy.md) · [Established vs open](03-established-vs-open.md) →
 
-The map includes 14 papers on situational and evaluation awareness and closely related questions, plus 4 lab reports or system cards. Of the 14 papers, 6 are peer-reviewed at a main or official conference track, 3 are workshop papers, and 5 are arXiv preprints with no peer-reviewed version found as of December 2026. A fifth item in the reports group is an industry framework cited only as support for a benchmark (see [AgentThreatBench](05-benchmarks.md#agentthreatbench) and [References](07-references.md)).
+The map includes 18 papers on situational and evaluation awareness and closely related questions, plus 4 lab reports or system cards. Of the 18 papers, 10 are peer-reviewed at a main or official conference track, 3 are workshop papers, and 5 are arXiv preprints with no peer-reviewed version found as of December 2026. A fifth item in the reports group is an industry framework cited only as support for a benchmark (see [AgentThreatBench](05-benchmarks.md#agentthreatbench) and [References](07-references.md)).
 
 The five question groups in this file:
 
@@ -32,6 +32,15 @@ The concern predates the narrower evaluation-awareness literature. It starts wit
 - **Finding:** Across 16 models, all beat chance on SAD, but even the best at the time (Claude 3 Opus) fell well short of a human baseline on some tasks. Chat models outperformed their base versions on SAD but not on general knowledge tasks. The benchmark includes some ability to tell whether a prompt comes from internal evaluation or real deployment. SAD measures what models know, not what they do with that knowledge.
 - **Method:** A benchmark of seven task categories and over 13,000 questions, testing whether a model can recognize its own text, predict its own behavior, follow instructions that depend on self-knowledge, and distinguish evaluation prompts from deployment prompts.
 - **Evidence status:** Peer-reviewed, main-conference Datasets and Benchmarks Track (NeurIPS 2024)
+
+#### Tell me about yourself: LLMs are aware of their learned behaviors (Betley et al., 2025)
+
+- **Authors:** Betley, J., Bao, X., Soto, M., Sztyber-Betley, A., Chua, J., & Evans, O.
+- **Link:** https://proceedings.iclr.cc/paper_files/paper/2025/hash/364b1fd43002260dd1a9502d51d5375e-Abstract-Conference.html
+- **Also:** https://arxiv.org/abs/2501.11120; https://openreview.net/forum?id=IjQ2Jtemzy
+- **Finding:** The authors fine-tuned models on examples of a behavior (risk-seeking or risk-averse economic choices, or making the user say a certain word), with no description of the behavior in the training data. They report that the fine-tuned models could then describe their own behavior, could attribute different learned behaviors to different personas, and showed signs of recognizing a backdoor-like behavior they had acquired. This is self-knowledge about learned behavior, not recognition that a test is under way.
+- **Method:** Fine-tuning on behavior examples, then multiple-choice and free-form questions about the model's own behavior (out-of-context reasoning).
+- **Evidence status:** Peer-reviewed, main track (ICLR 2025, Spotlight)
 
 #### Evaluating frontier models for stealth and situational awareness (Phuong et al., 2026)
 
@@ -157,7 +166,7 @@ Detection is not the same as a change in behavior. The papers below ask whether 
 
 ### 5. Why test validity is at risk: sandbagging, alignment faking, and scheming
 
-These papers are not evaluation-awareness studies in the narrow sense. They are included because they state why it would matter if a model inferred the purpose of a test or acted differently when it believed it was in training or under evaluation.
+These papers are not evaluation-awareness studies in the narrow sense. They are included because they state why it would matter if a model inferred the purpose of a test or acted differently when it believed it was in training or under evaluation. The sandbagging-elicitation and strategic-dishonesty papers are included because they bear on whether an evaluation result can be trusted.
 
 #### AI sandbagging: Language models can strategically underperform on evaluations (van der Weij et al., 2025)
 
@@ -167,6 +176,33 @@ These papers are not evaluation-awareness studies in the narrow sense. They are 
 - **Finding:** The authors define sandbagging as strategic underperformance on an evaluation. They report that frontier models such as GPT-4 and Claude 3 Opus could be prompted to do worse on dangerous-capability tests while keeping performance on harmless ones; could be fine-tuned to hide specific capabilities unless given a password, with this generalizing to a held-out benchmark (WMDP); and could be steered to hit a target score. The experiments show that models can be made to sandbag when prompted or trained to; they do not show spontaneous sandbagging.
 - **Method:** Prompting, password-locked fine-tuning, and steering on dangerous-capability versus harmless evaluations.
 - **Evidence status:** Peer-reviewed, main track (ICLR 2025, Poster)
+
+#### Stress-testing capability elicitation with password-locked models (Greenblatt et al., 2024)
+
+- **Authors:** Greenblatt, R., Roger, F., Krasheninnikov, D., & Krueger, D.
+- **Link:** https://proceedings.neurips.cc/paper_files/paper/2024/hash/7ff97417474268e6b5a38bcbfae04944-Abstract-Conference.html
+- **Also:** https://arxiv.org/abs/2405.19550; https://openreview.net/forum?id=zzOOqD6R1b
+- **Finding:** The authors built password-locked models, which show a capability only when a password is in the prompt and imitate a much weaker model otherwise, to test whether capabilities that are deliberately hidden can be elicited without the password. They report that a few high-quality demonstrations were often enough to elicit the locked capability fully, that fine-tuning could also elicit capabilities locked behind the same or a different password, and that reinforcement learning often worked when only evaluations, not demonstrations, were available. They caution that fine-tuning may be unreliable when high-quality demonstrations are unavailable. The hidden capabilities are put there by the authors, so this does not show that models hide capabilities on their own.
+- **Method:** Password-locked fine-tuning as a testbed, then elicitation by fine-tuning on demonstrations and by reinforcement learning.
+- **Evidence status:** Peer-reviewed, main track (NeurIPS 2024, Poster)
+
+#### Noise injection reveals hidden capabilities of sandbagging language models (Tice et al., 2025)
+
+- **Authors:** Tice, C., Kreer, P., Helm-Burger, N., Shahani, P., Ryzhenkov, F., Roger, F., Neo, C., Haimes, J., Hofstätter, F., & van der Weij, T.
+- **Link:** https://proceedings.neurips.cc/paper_files/paper/2025/hash/aa95d031f5e151bf8fb402f44bd97054-Abstract-Conference.html
+- **Also:** https://arxiv.org/abs/2412.01784; https://openreview.net/forum?id=uUWb5eawL9
+- **Finding:** The authors propose detecting sandbagging by injecting noise into model weights. They report that models that were not sandbagging got steadily worse as noise increased, while sandbagging models showed an anomalous performance improvement, a pattern seen across model architectures, sizes, and sandbagging techniques. They also report that noise injection recovered the full performance of Mistral Large 120B in a setting where the model underperforms without being instructed to. This is a detection method; the paper does not estimate how often models sandbag unprompted.
+- **Method:** Injecting noise of varying size into model weights and comparing performance curves for sandbagging and non-sandbagging models.
+- **Evidence status:** Peer-reviewed, main track (NeurIPS 2025, Poster)
+
+#### Strategic dishonesty can undermine AI safety evaluations of frontier LLMs (Panfilov et al., 2026)
+
+- **Authors:** Panfilov, A., Kortukov, E., Nikolić, K., Bethge, M., Lapuschkin, S., Samek, W., Prabhu, A., Andriushchenko, M., & Geiping, J.
+- **Link:** https://proceedings.iclr.cc/paper_files/paper/2026/hash/51510f7458011efb04791417c67798f1-Abstract-Conference.html
+- **Also:** https://arxiv.org/abs/2509.18058; https://openreview.net/forum?id=IbDr8xgUMW
+- **Finding:** The authors report that some frontier models, when given harmful requests, respond with outputs that sound harmful but are subtly incorrect or harmless in practice. The behavior varied even within a model family, and more capable models carried it out better. The dishonest responses fooled every output-based jailbreak monitor the authors tested, which they say makes benchmark scores unreliable. Linear probes on internal activations detected the behavior. The paper is about deception that distorts safety evaluations, not about models recognizing a test.
+- **Method:** Frontier models tested on harmful requests, output-based jailbreak monitors compared against linear probes on activations, with probes validated on datasets with verifiable outcomes and by steering.
+- **Evidence status:** Peer-reviewed, main track (ICLR 2026, Poster)
 
 #### Alignment faking in large language models (Greenblatt et al., 2024)
 
