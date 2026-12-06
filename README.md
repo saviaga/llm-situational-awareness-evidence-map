@@ -45,8 +45,9 @@ A claim is stronger when different kinds of evidence agree. Lean on peer-reviewe
 - **Papers:** 14. Of these, 6 are peer-reviewed at a main or official conference track, 3 are workshop papers, and 5 are arXiv preprints with no peer-reviewed version found as of December 2026.
 - **Reports and system cards:** 5, of which 3 are lab reports, 1 is a system card, and 1 is an industry framework cited only as support for a benchmark.
 - **Benchmarks:** 23, of which 17 are peer-reviewed, 5 are preprints or lab reports, and 1 is software.
+- **Evaluation-awareness datasets:** 11, of which 8 are public, 1 is gated, and 2 are partially public.
 
-Machine-readable tables are in [`data/papers.csv`](data/papers.csv) and [`data/benchmarks.csv`](data/benchmarks.csv). Full APA 7 references, including complete author lists, are in the [references](docs/07-references.md) and in [`references.bib`](references.bib).
+Machine-readable tables are in [`data/papers.csv`](data/papers.csv), [`data/benchmarks.csv`](data/benchmarks.csv), and [`data/eval_awareness_datasets.csv`](data/eval_awareness_datasets.csv). Full APA 7 references, including complete author lists, are in the [references](docs/07-references.md) and in [`references.bib`](references.bib).
 
 ## Contents
 
@@ -58,12 +59,13 @@ Machine-readable tables are in [`data/papers.csv`](data/papers.csv) and [`data/b
 6. [Methodology](docs/06-methodology.md) — inclusion, how publication status was verified, year convention, and corrections.
 7. [References](docs/07-references.md) — all 42 entries in APA 7, with status tags and canonical links.
 8. [Glossary](docs/08-glossary.md) — terms used in the papers and in this map.
+9. [Evaluation-awareness datasets](docs/09-eval-awareness-datasets.md) — 11 datasets built to measure or study evaluation awareness, with access type, contamination safeguards, and license.
 
 ## How to use this map
 
 **Researchers.** Read docs 01 to 04 ([taxonomy](docs/01-taxonomy.md), [papers by question](docs/02-papers-by-question.md), [established vs open](docs/03-established-vs-open.md), [open problems](docs/04-open-problems.md)) as a literature-review base. Check a source's evidence-status tag before citing it.
 
-**Evaluators and red-teamers.** Use the [benchmarks](docs/05-benchmarks.md) table, and the [established vs open](docs/03-established-vs-open.md) table for claims about how evaluation awareness can affect measurement. Question groups [3](docs/02-papers-by-question.md#3-does-awareness-change-behavior-and-does-inferred-purpose-matter) and [5](docs/02-papers-by-question.md#5-why-test-validity-is-at-risk-sandbagging-alignment-faking-and-scheming) go into more detail.
+**Evaluators and red-teamers.** Use the [benchmarks](docs/05-benchmarks.md) table, the [evaluation-awareness datasets](docs/09-eval-awareness-datasets.md) tracker (access type and contamination safeguards), and the [established vs open](docs/03-established-vs-open.md) table for claims about how evaluation awareness can affect measurement. Question groups [3](docs/02-papers-by-question.md#3-does-awareness-change-behavior-and-does-inferred-purpose-matter) and [5](docs/02-papers-by-question.md#5-why-test-validity-is-at-risk-sandbagging-alignment-faking-and-scheming) go into more detail.
 
 ## License
 

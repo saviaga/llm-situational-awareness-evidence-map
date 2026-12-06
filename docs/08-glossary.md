@@ -1,6 +1,6 @@
 # Glossary
 
-[README](../README.md) · ← [References](07-references.md)
+[README](../README.md) · ← [References](07-references.md) · [Evaluation-awareness datasets](09-eval-awareness-datasets.md) →
 
 - **Evaluation (eval):** a test measuring what a model can do or how it behaves.
 - **Evaluation awareness (test awareness):** a model's ability to recognize it is being tested rather than used for real, and possibly act on that.
@@ -22,4 +22,4 @@
 - **Operationalization:** the concrete way a purpose is measured, such as the metric or outcome that counts as success or failure.
 - **AUC:** a score from 0.5 (chance) to 1.0 (perfect) for how well a classifier separates two groups.
 
-[README](../README.md) · ← [References](07-references.md)
+[README](../README.md) · ← [References](07-references.md) · [Evaluation-awareness datasets](09-eval-awareness-datasets.md) →
