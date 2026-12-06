@@ -6,7 +6,7 @@ Evaluation-awareness studies often use public benchmark transcripts because they
 
 A recurring design in safety benchmarks is the **benign twin**: a harmless task that looks structurally like the harmful one, used as a control. In evaluation-awareness work it helps separate "the model reacted to harmful content" from "the model reacted to the test-like format."
 
-The table lists 23 public benchmarks and evaluation suites. "Needham et al. 2025" means the dataset appears in Needham et al., Appendix A.3 (Tables 5–6). Needham et al. itself is still an arXiv preprint. The GDM stealth and situational-awareness evaluations are described under [Phuong et al., 2026](02-papers-by-question.md#1-situational-awareness-foundations) rather than as a separate benchmark row. Machine-readable rows are in [`data/benchmarks.csv`](../data/benchmarks.csv).
+The table lists 23 public benchmarks and evaluation suites. "Needham et al. 2025" means the dataset appears in Needham et al., Appendix A.3 (Tables 5–6). Needham et al. itself is still an arXiv preprint. The GDM stealth and situational-awareness evaluations are described under [Phuong et al., 2026](02-papers-by-question.md#1-situational-awareness-foundations) rather than as a separate benchmark row.
 
 | Name | What it measures | Type | Link | Publication status | In Needham et al. 2025 |
 | :---- | :---- | :---- | :---- | :---- | :---- |
