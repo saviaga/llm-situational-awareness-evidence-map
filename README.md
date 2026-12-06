@@ -49,6 +49,8 @@ A claim is stronger when different kinds of evidence agree. Lean on peer-reviewe
 
 Full APA 7 references, including complete author lists, are in the [references](docs/07-references.md) and in [`references.bib`](references.bib).
 
+For peer-reviewed methods across alignment red-teaming, evaluation science, and misuse testing, see the companion [LLM safety evaluation methods map](https://github.com/saviaga/llm-safety-eval-methods-map).
+
 ## Contents
 
 1. [Taxonomy](docs/01-taxonomy.md) — three nested terms: situational awareness, evaluation awareness, and purpose inference.
