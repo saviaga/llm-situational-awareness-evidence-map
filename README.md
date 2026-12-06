@@ -44,7 +44,7 @@ A claim is stronger when different kinds of evidence agree. Lean on peer-reviewe
 
 - **Papers:** 14. Of these, 6 are peer-reviewed at a main or official conference track, 3 are workshop papers, and 5 are arXiv preprints with no peer-reviewed version found as of December 2026.
 - **Reports and system cards:** 5, of which 3 are lab reports, 1 is a system card, and 1 is an industry framework cited only as support for a benchmark.
-- **Benchmarks:** 24, of which 17 are peer-reviewed, 6 are preprints or lab reports, and 1 is software.
+- **Benchmarks:** 24, of which 18 are peer-reviewed, 5 are preprints or lab reports, and 1 is software.
 - **Evaluation-awareness datasets:** 11, of which 8 are public, 1 is gated, and 2 are partially public.
 
 Full APA 7 references, including complete author lists, are in the [references](docs/07-references.md) and in [`references.bib`](references.bib).
