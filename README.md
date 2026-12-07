@@ -42,12 +42,9 @@ A claim is stronger when different kinds of evidence agree. Lean on peer-reviewe
 
 ## What is in the map
 
-- **Papers:** 18. Of these, 10 are peer-reviewed at a main or official conference track, 3 are workshop papers, and 5 are arXiv preprints with no peer-reviewed version found as of December 2026.
-- **Reports and system cards:** 5, of which 3 are lab reports, 1 is a system card, and 1 is an industry framework cited only as support for a benchmark.
-- **Benchmarks:** 24, of which 18 are peer-reviewed, 5 are preprints or lab reports, and 1 is software.
-- **Evaluation-awareness datasets:** 11, of which 8 are public, 1 is gated, and 2 are partially public.
+The map covers papers (peer-reviewed conference papers, workshop papers, and arXiv preprints), lab reports and system cards, benchmarks, and evaluation-awareness datasets. Each entry is labeled by evidence level, and each dataset by access (public, gated, or partially public).
 
-Full APA 7 references, including complete author lists, are in the [references](docs/07-references.md) and in [`references.bib`](references.bib).
+Full references in APA style (7th edition), including complete author lists, are in the [references](docs/07-references.md) and in [`references.bib`](references.bib).
 
 For peer-reviewed methods across alignment red-teaming, evaluation science, and misuse testing, see the companion [LLM safety evaluation methods map](https://github.com/saviaga/llm-safety-eval-methods-map).
 
