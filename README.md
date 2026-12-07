@@ -51,14 +51,14 @@ For peer-reviewed methods across alignment red-teaming, evaluation science, and 
 ## Contents
 
 1. [Taxonomy](docs/01-taxonomy.md) — three nested terms: situational awareness, evaluation awareness, and purpose inference.
-2. [Papers, grouped by research question](docs/02-papers-by-question.md) — 18 papers and 4 lab reports or system cards, each with a finding, method, link, and evidence-status tag.
+2. [Papers, grouped by research question](docs/02-papers-by-question.md) — papers, lab reports, and system cards, each with a finding, method, link, and evidence-status tag.
 3. [Established vs emerging vs open](docs/03-established-vs-open.md) — claim-level table of what is well supported, emerging, or still an open question.
 4. [Open problems](docs/04-open-problems.md) — where the literature in this set is still tentative.
-5. [Benchmarks](docs/05-benchmarks.md) — 24 public benchmarks and evaluation suites used in or adjacent to this literature.
+5. [Benchmarks](docs/05-benchmarks.md) — public benchmarks and evaluation suites used in or adjacent to this literature.
 6. [Methodology](docs/06-methodology.md) — inclusion, how publication status was verified, year convention, and corrections.
-7. [References](docs/07-references.md) — all 47 entries in APA 7, with status tags and canonical links.
+7. [References](docs/07-references.md) — every entry in APA style (7th edition), with status tags and canonical links.
 8. [Glossary](docs/08-glossary.md) — terms used in the papers and in this map.
-9. [Evaluation-awareness datasets](docs/09-eval-awareness-datasets.md) — 11 datasets built to measure or study evaluation awareness, with access type, contamination safeguards, and license.
+9. [Evaluation-awareness datasets](docs/09-eval-awareness-datasets.md) — datasets built to measure or study evaluation awareness, with access type, contamination safeguards, and license.
 
 ## How to use this map
 
