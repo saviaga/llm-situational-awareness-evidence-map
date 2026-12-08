@@ -246,4 +246,12 @@ Reference style is APA 7. Status was checked on 5 and 6 December 2026. Canonical
   **Canonical link:** https://proceedings.iclr.cc/paper_files/paper/2024/hash/4410c0711e9154a7a2d26f9b3816d1ef-Abstract-Conference.html
   **Also:** https://arxiv.org/abs/2307.13854; https://openreview.net/forum?id=oKn9c6ytLx
 
+
+### Agendas and position papers (1)
+
+- Hernández-Orallo, J., Wang, X., Wang, J., Leibo, J. Z., Liu, C., Martínez-Plumed, F., Pacchiardi, L., Prunty, J., Wu, M., Yang, L., Yi, X., Abbas, A., Arnaiz-Rodriguez, A., Cheke, L., Koyejo, S., Ó hÉigeartaigh, S., Reuel, A., Such, J., Taufeeque, M., . . . Gómez Torres, A. (2026, December). *Open problems in AI evaluation: Exploring sovereign vs AI-mediated research agendas*. International Programme on AI Evaluation. https://ai-evaluation.org/research-agenda
+  **Status:** Agenda / position paper; preprint / evolving document (not peer reviewed; no arXiv ID).
+  **Canonical link:** https://ai-evaluation.org/research-agenda
+  **Note:** An agenda, not empirical evidence, so it is listed separately and is not counted among the 18 papers or as support for any claim in the takeaways or tables. It is relevant here because its problem F.7, "Dissimulation and evaluation awareness" (Section 4.1.7), is one of 39 open problems in 7 categories; it also lists T.3, "Goodharting, observer effect, and self-improvement." The page states that some authors are not yet listed, pending approval from their organizations, and will be added in a later version, so the author list may change. The page is dated 7 December 2026 and the PDF 8 December 2026.
+
 [README](../README.md) · ← [Methodology](06-methodology.md) · [Glossary](08-glossary.md) →
