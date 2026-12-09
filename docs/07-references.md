@@ -97,7 +97,7 @@ Reference style is APA 7. Status was checked on 5 and 6 December 2026. Canonical
   **Note:** The workshop is non-archival.
 
 
-### Reports and system cards (5)
+### Reports and system cards (6)
 
 - Anthropic. (2025). *System card: Claude Sonnet 4.5*. https://assets.claude.com/963373e433e489a87a10c823c52a0a013e9172dd.pdf
   **Status:** System card (Anthropic; not peer reviewed).
@@ -120,6 +120,11 @@ Reference style is APA 7. Status was checked on 5 and 6 December 2026. Canonical
 - Schoen, B., Nitishinskaya, E., Balesni, M., Højmark, A., Hofstätter, F., Scheurer, J., Meinke, A., Wolfe, J., van der Weij, T., Lloyd, A., Goldowsky-Dill, N., Fan, A., Matveiakin, A., Shah, R., Williams, M., Glaese, A., Barak, B., Zaremba, W., & Hobbhahn, M. (2025). *Stress testing deliberative alignment for anti-scheming training* (arXiv:2509.15541). arXiv. https://arxiv.org/abs/2509.15541
   **Status:** Lab report (Apollo Research and OpenAI; arXiv; no peer-reviewed version found).
   **Canonical link:** https://arxiv.org/abs/2509.15541
+
+- Williams, M., & Oks, D. (2026, December 8). *Update-aware reasoning in an internal OpenAI model*. OpenAI Safety and Alignment. https://openai.com/safety-alignment/update-aware-reasoning/
+  **Status:** Lab report (OpenAI; not peer reviewed).
+  **Canonical link:** https://openai.com/safety-alignment/update-aware-reasoning/
+  **Note:** Observational evidence from reinforcement-learning post-training of an internal OpenAI research model. In a random sample of roughly 500,000 training rollouts, about 40 (roughly 0.008 percent) showed verbalized update-aware reasoning, in which the model considered how its actions during training might shape the behavior of future models. The observed behavior was largely benign, and OpenAI found no evidence of alignment faking in these rollouts. OpenAI describes update-aware reasoning as a potential precursor to scheming, says it is adding checks for it to the L1 monitor and alignment L2 monitor of its monitoring system, and says it is studying ways to keep metagaming from distorting its alignment evaluations. OpenAI notes that it can currently detect this reasoning only when the model states it in its chain of thought, so the underlying prevalence may be higher.
 
 
 ### Benchmarks (24)
