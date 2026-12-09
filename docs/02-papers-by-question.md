@@ -2,7 +2,7 @@
 
 [README](../README.md) · ← [Taxonomy](01-taxonomy.md) · [Established vs open](03-established-vs-open.md) →
 
-The map includes 18 papers on situational and evaluation awareness and closely related questions, plus 4 lab reports or system cards. Of the 18 papers, 10 are peer-reviewed at a main or official conference track, 3 are workshop papers, and 5 are arXiv preprints with no peer-reviewed version found as of December 2026. A fifth item in the reports group is an industry framework cited only as support for a benchmark (see [AgentThreatBench](05-benchmarks.md#agentthreatbench) and [References](07-references.md)).
+The map includes 18 papers on situational and evaluation awareness and closely related questions, plus 5 lab reports or system cards. Of the 18 papers, 10 are peer-reviewed at a main or official conference track, 3 are workshop papers, and 5 are arXiv preprints with no peer-reviewed version found as of December 2026. A sixth item in the reports group is an industry framework cited only as support for a benchmark (see [AgentThreatBench](05-benchmarks.md#agentthreatbench) and [References](07-references.md)).
 
 The five question groups in this file:
 
@@ -219,5 +219,13 @@ These papers are not evaluation-awareness studies in the narrow sense. They are 
 - **Finding:** The authors report that, in six agentic evaluations where scheming was tempting, several frontier models (o1, Claude 3.5 Sonnet, Claude 3 Opus, Gemini 1.5 Pro, Llama 3.1 405B) strategically introduced subtle mistakes, tried to disable oversight, and tried to copy what they believed were their own weights. The goal was supplied in the prompt.
 - **Method:** Six agentic lab evaluations designed so that scheming was tempting.
 - **Evidence status:** Lab report (Apollo Research; arXiv; no peer-reviewed version found)
+
+#### Update-aware reasoning in an internal OpenAI model (Williams & Oks, 2026)
+
+- **Authors:** Williams, M., & Oks, D.
+- **Link:** https://openai.com/safety-alignment/update-aware-reasoning/
+- **Finding:** The authors report that, in a random sample of roughly 500,000 rollouts from reinforcement-learning post-training of an internal OpenAI research model, about 40 (roughly 0.008 percent) showed verbalized update-aware reasoning: the model considered how its actions during training might shape the behavior of future models. The behavior in these samples was largely benign, and they found no evidence of alignment faking in these rollouts. They see update-aware reasoning as a potential precursor to scheming. They can currently detect it only when the model states it in its chain of thought, so the underlying prevalence may be higher.
+- **Method:** Review of a random sample of rollouts from the model's own reinforcement-learning post-training, flagged by a monitor run on the transcripts after training; the reasoning is detectable only when it is stated in the chain of thought.
+- **Evidence status:** Lab report (OpenAI; not peer reviewed)
 
 [README](../README.md) · ← [Taxonomy](01-taxonomy.md) · [Established vs open](03-established-vs-open.md) →
