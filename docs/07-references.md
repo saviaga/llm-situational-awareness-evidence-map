@@ -2,9 +2,9 @@
 
 [README](../README.md) · ← [Methodology](06-methodology.md) · [Glossary](08-glossary.md) →
 
-Reference style is APA 7. Status was checked on 5 and 6 December 2026, and on 15 December 2026 for the Anthropic lab reports and system cards, the OpenAI papers, lab reports, and system cards, and the METR, Apollo Research, UK AI Security Institute, and Google DeepMind entries added then. Canonical links are the proceedings or official version when one exists. A BibTeX file is in [`references.bib`](../references.bib).
+Reference style is APA 7. Status was checked on 5 and 6 December 2026, and on 15 December 2026 for the Anthropic lab reports and system cards, the OpenAI papers, lab reports, and system cards, the METR, Apollo Research, UK AI Security Institute, and Google DeepMind entries added then, and the sycophancy and RLHF papers (Sharma et al., 2024; Wen et al., 2025) added on 15 December 2026. Canonical links are the proceedings or official version when one exists. A BibTeX file is in [`references.bib`](../references.bib).
 
-### Papers (24)
+### Papers (26)
 
 - Abdelnabi, S., & Salem, A. (2025). The Hawthorne effect in reasoning models: Evaluating and steering test awareness. In *Advances in Neural Information Processing Systems* (Vol. 38, pp. 141562–141589). https://proceedings.neurips.cc/paper_files/paper/2025/hash/cf42f133f355e0e07a8957b508b26a1b-Abstract-Conference.html
   **Status:** Peer-reviewed, main track (NeurIPS 2025, Spotlight).
@@ -89,6 +89,11 @@ Reference style is APA 7. Status was checked on 5 and 6 December 2026, and on 15
   **Canonical link:** https://doi.org/10.1609/iaseai.v2i1.43050
   **Also:** https://arxiv.org/abs/2505.01420; https://deepmind.google/research/publications/157938/
 
+- Sharma, M., Tong, M., Korbak, T., Duvenaud, D., Askell, A., Bowman, S., Durmus, E., Hatfield-Dodds, Z., Johnston, S., Kravec, S., Maxwell, T., McCandlish, S., Ndousse, K., Rausch, O., Schiefer, N., Yan, D., Zhang, M., & Perez, E. (2024). Towards understanding sycophancy in language models. In *The Twelfth International Conference on Learning Representations (ICLR 2024)*. https://proceedings.iclr.cc/paper_files/paper/2024/hash/0105f7972202c1d4fb817da9f21a9663-Abstract-Conference.html
+  **Status:** Peer-reviewed, main track (ICLR 2024, Poster).
+  **Canonical link:** https://proceedings.iclr.cc/paper_files/paper/2024/hash/0105f7972202c1d4fb817da9f21a9663-Abstract-Conference.html
+  **Also:** https://arxiv.org/abs/2310.13548; https://openreview.net/forum?id=tvhaxkMKAn
+
 - Singh, N., & Chaudhary, M. (2026). *Evaluation awareness shifts from format to context with model scale* (arXiv:2609.22119). arXiv. https://arxiv.org/abs/2609.22119
   **Status:** Preprint (arXiv; no peer-reviewed version found).
   **Canonical link:** https://arxiv.org/abs/2609.22119
@@ -112,6 +117,11 @@ Reference style is APA 7. Status was checked on 5 and 6 December 2026, and on 15
   **Canonical link:** https://doi.org/10.1609/aies.v9i4.43338
   **Also:** https://arxiv.org/abs/2605.11496; https://www.aies-conference.com/2026/poster-sessions/
   **Note:** The published proceedings record has three authors; the arXiv version adds a fourth. The published version is cited.
+
+- Wen, J., Zhong, R., Khan, A., Perez, E., Steinhardt, J., Huang, M., Bowman, S., He, H., & Feng, S. (2025). Language models learn to mislead humans via RLHF. In *The Thirteenth International Conference on Learning Representations (ICLR 2025)*. https://proceedings.iclr.cc/paper_files/paper/2025/hash/b9a5a60573637f329b04d1beda4cd404-Abstract-Conference.html
+  **Status:** Peer-reviewed, main track (ICLR 2025, Poster).
+  **Canonical link:** https://proceedings.iclr.cc/paper_files/paper/2025/hash/b9a5a60573637f329b04d1beda4cd404-Abstract-Conference.html
+  **Also:** https://arxiv.org/abs/2409.12822; https://openreview.net/forum?id=xJljiPE6dg
 
 - Yueh-Han, C., McCarthy, R., Lee, B. W., He, H., Carroll, M., & Korbak, T. (2026). Reasoning models struggle to control their chains of thought. In *Proceedings of the International Conference on Machine Learning (ICML 2026)*. https://icml.cc/virtual/2026/poster/66446
   **Status:** Peer-reviewed, main track (ICML 2026).
@@ -460,6 +470,6 @@ Reference style is APA 7. Status was checked on 5 and 6 December 2026, and on 15
 - Hernández-Orallo, J., Wang, X., Wang, J., Leibo, J. Z., Liu, C., Martínez-Plumed, F., Pacchiardi, L., Prunty, J., Wu, M., Yang, L., Yi, X., Abbas, A., Arnaiz-Rodriguez, A., Cheke, L., Koyejo, S., Ó hÉigeartaigh, S., Reuel, A., Such, J., Taufeeque, M., . . . Gómez Torres, A. (2026, December). *Open problems in AI evaluation: Exploring sovereign vs AI-mediated research agendas*. International Programme on AI Evaluation. https://ai-evaluation.org/research-agenda
   **Status:** Agenda / position paper; preprint / evolving document (not peer reviewed; no arXiv ID).
   **Canonical link:** https://ai-evaluation.org/research-agenda
-  **Note:** An agenda, not empirical evidence, so it is listed separately and is not counted among the 24 papers or as support for any claim in the takeaways or tables. It is relevant here because its problem F.7, "Dissimulation and evaluation awareness" (Section 4.1.7), is one of 39 open problems in 7 categories; it also lists T.3, "Goodharting, observer effect, and self-improvement." The page states that some authors are not yet listed, pending approval from their organizations, and will be added in a later version, so the author list may change. The page is dated 7 December 2026 and the PDF 8 December 2026.
+  **Note:** An agenda, not empirical evidence, so it is listed separately and is not counted among the 26 papers or as support for any claim in the takeaways or tables. It is relevant here because its problem F.7, "Dissimulation and evaluation awareness" (Section 4.1.7), is one of 39 open problems in 7 categories; it also lists T.3, "Goodharting, observer effect, and self-improvement." The page states that some authors are not yet listed, pending approval from their organizations, and will be added in a later version, so the author list may change. The page is dated 7 December 2026 and the PDF 8 December 2026.
 
 [README](../README.md) · ← [Methodology](06-methodology.md) · [Glossary](08-glossary.md) →
