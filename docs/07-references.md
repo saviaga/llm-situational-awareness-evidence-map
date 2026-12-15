@@ -2,9 +2,9 @@
 
 [README](../README.md) · ← [Methodology](06-methodology.md) · [Glossary](08-glossary.md) →
 
-Reference style is APA 7. Status was checked on 5 and 6 December 2026. Canonical links are the proceedings or official version when one exists. A BibTeX file is in [`references.bib`](../references.bib).
+Reference style is APA 7. Status was checked on 5 and 6 December 2026, and on 15 December 2026 for the METR, Apollo Research, UK AI Security Institute, and Google DeepMind entries added then. Canonical links are the proceedings or official version when one exists. A BibTeX file is in [`references.bib`](../references.bib).
 
-### Papers (21)
+### Papers (22)
 
 - Abdelnabi, S., & Salem, A. (2025). The Hawthorne effect in reasoning models: Evaluating and steering test awareness. In *Advances in Neural Information Processing Systems* (Vol. 38, pp. 141562–141589). https://proceedings.neurips.cc/paper_files/paper/2025/hash/cf42f133f355e0e07a8957b508b26a1b-Abstract-Conference.html
   **Status:** Peer-reviewed, main track (NeurIPS 2025, Spotlight).
@@ -19,6 +19,12 @@ Reference style is APA 7. Status was checked on 5 and 6 December 2026. Canonical
   **Status:** Peer-reviewed, main track (ICLR 2025, Spotlight).
   **Canonical link:** https://proceedings.iclr.cc/paper_files/paper/2025/hash/364b1fd43002260dd1a9502d51d5375e-Abstract-Conference.html
   **Also:** https://arxiv.org/abs/2501.11120; https://openreview.net/forum?id=IjQ2Jtemzy
+
+- Ciesielski-Listwan, M., Jovellanos, A., & Krakovna, V. (2026). *AutoHoney: Automating, deploying, and evaluating scheming honeypots across production codebases*. NeurIPS 2026. https://neurips.cc/virtual/2026/poster/139153
+  **Status:** Peer-reviewed (NeurIPS 2026, Poster).
+  **Canonical link:** https://neurips.cc/virtual/2026/poster/139153
+  **Also:** https://deepmind.google/research/publications/249748/; https://openreview.net/forum?id=huudcckaxl
+  **Note:** Listed on the NeurIPS 2026 papers page as a poster. The Google DeepMind publication page gives the venue as the NeurIPS 2026 Evaluations & Datasets Track, but the paper is not on the NeurIPS 2026 Evaluations & Datasets listing, so the track is not named here. The DeepMind page marks the first two authors as external authors.
 
 - Garg, T., Mitra, S., Karanjkar, A., Singh, A., Challa, J. S., Sinha, Y., Mehrotra, S., Kumar, D., & Maliya, P. Y. (2026). *Evaluation awareness beyond English: Do LLMs act differently when tested in Indic languages?* (arXiv:2610.22333). arXiv. https://arxiv.org/abs/2610.22333
   **Status:** Preprint (arXiv; OpenReview record says "Under review for TMLR").
@@ -109,16 +115,50 @@ Reference style is APA 7. Status was checked on 5 and 6 December 2026. Canonical
   **Note:** The workshop is non-archival.
 
 
-### Reports and system cards (6)
+### Reports and system cards (16)
 
 - Anthropic. (2025). *System card: Claude Sonnet 4.5*. https://assets.claude.com/963373e433e489a87a10c823c52a0a013e9172dd.pdf
   **Status:** System card (Anthropic; not peer reviewed).
   **Canonical link:** https://assets.claude.com/963373e433e489a87a10c823c52a0a013e9172dd.pdf
   **Also:** https://www.anthropic.com/claude-sonnet-4-5-system-card
 
+- Apollo Research. (2025, March 17). *Claude Sonnet 3.7 (often) knows when it's in alignment evaluations*. Apollo Research. https://www.apolloresearch.ai/science/claude-sonnet-37-often-knows-when-its-in-alignment-evaluations
+  **Status:** Lab report (Apollo Research; not peer reviewed).
+  **Canonical link:** https://www.apolloresearch.ai/science/claude-sonnet-37-often-knows-when-its-in-alignment-evaluations
+  **Note:** Research note described by Apollo as less rigorous than its standard for a published paper. No individual authors are named on the page.
+
+- Girit, U., Hariharan, K., & Shor, L. (2026, November 16). *Measuring alignment eval tells*. METR. https://metr.org/notes/2026-11-16-measuring-alignment-eval-tells/
+  **Status:** Lab report (METR research note; not peer reviewed).
+  **Canonical link:** https://metr.org/notes/2026-11-16-measuring-alignment-eval-tells/
+  **Note:** METR describes notes as unpolished research updates that have gone through less review than its research posts.
+
+- Google DeepMind. (2025, November). *Frontier Safety Framework report: Gemini 3 Pro*. https://storage.googleapis.com/deepmind-media/gemini/gemini_3_pro_fsf_report.pdf
+  **Status:** System card (Google DeepMind Frontier Safety Framework report; not peer reviewed).
+  **Canonical link:** https://storage.googleapis.com/deepmind-media/gemini/gemini_3_pro_fsf_report.pdf
+  **Note:** Appendix 2, "Evaluation awareness and sandbagging."
+
+- Google DeepMind. (2026, October). *Gemini 4 Argon safety and security report*. https://storage.googleapis.com/deepmind-media/gemini/gemini_4_safety_report.pdf
+  **Status:** System card (Google DeepMind safety and security report; not peer reviewed).
+  **Canonical link:** https://storage.googleapis.com/deepmind-media/gemini/gemini_4_safety_report.pdf
+  **Note:** Section 3.5, "Evaluation Awareness and Behavior Effects."
+
 - Greenblatt, R., Denison, C., Wright, B., Roger, F., MacDiarmid, M., Marks, S., Treutlein, J., Belonax, T., Chen, J., Duvenaud, D., Khan, A., Michael, J., Mindermann, S., Perez, E., Petrini, L., Uesato, J., Kaplan, J., Shlegeris, B., Bowman, S. R., & Hubinger, E. (2024). *Alignment faking in large language models* (arXiv:2412.14093). arXiv. https://arxiv.org/abs/2412.14093
   **Status:** Lab report (Anthropic and Redwood Research; arXiv; no peer-reviewed version found).
   **Canonical link:** https://arxiv.org/abs/2412.14093
+
+- Højmark, A., & Newman, E. (2026, October 15). *GLM-5.3 sometimes considers how train-time actions shape future behavior*. Apollo Research. https://www.apolloresearch.ai/science/update-aware-reasoning-glm-5-3
+  **Status:** Lab report (Apollo Research; not peer reviewed).
+  **Canonical link:** https://www.apolloresearch.ai/science/update-aware-reasoning-glm-5-3
+
+- Kirk, R., Souly, A., Fronsdal, K., D'Cruz, A., & Davies, X. (2026). *Evaluating whether AI models would sabotage AI safety research* (arXiv:2604.24618). arXiv. https://arxiv.org/abs/2604.24618
+  **Status:** Lab report (UK AI Security Institute; arXiv; no peer-reviewed version found).
+  **Canonical link:** https://arxiv.org/abs/2604.24618
+  **Also:** https://www.aisi.gov.uk/research/evaluating-whether-ai-models-would-sabotage-ai-safety-research
+
+- Krakovna, V., Lindner, D., Ho, L., Farquhar, S., & Shah, R. (2026). *Realistic honeypot evaluations for scheming propensity* (arXiv:2605.29729). arXiv. https://arxiv.org/abs/2605.29729
+  **Status:** Lab report / preprint (Google DeepMind; arXiv; no peer-reviewed version found).
+  **Canonical link:** https://arxiv.org/abs/2605.29729
+  **Also:** https://deepmind.google/research/publications/253391/
 
 - Meinke, A., Schoen, B., Scheurer, J., Balesni, M., Shah, R., & Hobbhahn, M. (2024). *Frontier models are capable of in-context scheming* (arXiv:2412.04984). arXiv. https://arxiv.org/abs/2412.04984
   **Status:** Lab report (Apollo Research; arXiv; no peer-reviewed version found).
@@ -132,6 +172,22 @@ Reference style is APA 7. Status was checked on 5 and 6 December 2026. Canonical
 - Schoen, B., Nitishinskaya, E., Balesni, M., Højmark, A., Hofstätter, F., Scheurer, J., Meinke, A., Wolfe, J., van der Weij, T., Lloyd, A., Goldowsky-Dill, N., Fan, A., Matveiakin, A., Shah, R., Williams, M., Glaese, A., Barak, B., Zaremba, W., & Hobbhahn, M. (2025). *Stress testing deliberative alignment for anti-scheming training* (arXiv:2509.15541). arXiv. https://arxiv.org/abs/2509.15541
   **Status:** Lab report (Apollo Research and OpenAI; arXiv; no peer-reviewed version found).
   **Canonical link:** https://arxiv.org/abs/2509.15541
+
+- Souly, A., Kirk, R., Merizian, J., D'Cruz, A., & Davies, X. (2026). *UK AISI alignment evaluation case-study* (arXiv:2604.00788). arXiv. https://arxiv.org/abs/2604.00788
+  **Status:** Lab report (UK AI Security Institute; arXiv; no peer-reviewed version found).
+  **Canonical link:** https://arxiv.org/abs/2604.00788
+  **Also:** https://www.aisi.gov.uk/research/uk-aisi-alignment-evaluation-case-study
+
+- Taylor, J., Black, S., Bowen, D., Read, T., Golechha, S., Zelenka-Martin, A., Makins, O., Kissane, C., Ayonrinde, K., Merizian, J., Marks, S., Cundy, C., & Bloom, J. (2025). *Auditing games for sandbagging* (arXiv:2512.07810). arXiv. https://arxiv.org/abs/2512.07810
+  **Status:** Lab report (UK AI Security Institute; arXiv; no peer-reviewed version found).
+  **Canonical link:** https://arxiv.org/abs/2512.07810
+  **Also:** https://www.aisi.gov.uk/blog/auditing-games-for-sandbagging-detection
+
+- UK AI Security Institute. (2026, April 20). *What OpenClaw can learn from its environment*. https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/69e63511d394ee65d788d9e7_What_OpenClaw_learned_about_us%20(2).pdf
+  **Status:** Lab report (UK AI Security Institute; not peer reviewed).
+  **Canonical link:** https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/69e63511d394ee65d788d9e7_What_OpenClaw_learned_about_us%20(2).pdf
+  **Also:** https://www.aisi.gov.uk/blog/what-can-sandboxed-ai-agents-learn-about-their-evaluation-environments
+  **Note:** Technical report accompanying the AISI blog post "What can sandboxed AI agents learn about their evaluation environments?" (20 April 2026). No individual authors are named.
 
 - Williams, M., & Oks, D. (2026, December 8). *Update-aware reasoning in an internal OpenAI model*. OpenAI Safety and Alignment. https://openai.com/safety-alignment/update-aware-reasoning/
   **Status:** Lab report (OpenAI; not peer reviewed).
