@@ -2,7 +2,7 @@
 
 [README](../README.md) · ← [Taxonomy](01-taxonomy.md) · [Established vs open](03-established-vs-open.md) →
 
-The map includes 21 papers on situational and evaluation awareness and closely related questions, plus 5 lab reports or system cards. Of the 21 papers, 10 are peer-reviewed at a main or official conference track, 3 are workshop papers, and 8 are arXiv preprints with no peer-reviewed version found as of December 2026. A sixth item in the reports group is an industry framework cited only as support for a benchmark (see [AgentThreatBench](05-benchmarks.md#agentthreatbench) and [References](07-references.md)).
+The map includes 23 papers on situational and evaluation awareness and closely related questions, plus 15 lab reports or system cards. Of the 23 papers, 12 are peer-reviewed at a main or official conference track, 3 are workshop papers, and 8 are arXiv preprints with no peer-reviewed version found as of December 2026. One further item in the reports group is an industry framework cited only as support for a benchmark (see [AgentThreatBench](05-benchmarks.md#agentthreatbench) and [References](07-references.md)).
 
 The five question groups in this file:
 
@@ -96,6 +96,14 @@ The narrow detection question is whether models can distinguish evaluation-like 
 - **Method:** Chain-of-thought analysis, probing, and attribution on small models, plus a combined prompt-sanitization and steering intervention.
 - **Evidence status:** Preprint (arXiv; no peer-reviewed version found)
 
+#### Studying metagaming latents in language models (Xu et al., 2026)
+
+- **Authors:** Xu, X., Nitishinskaya, J., Schoen, B., Mossing, D., & Dupre la Tour, T.
+- **Link:** https://openai.com/safety-alignment/metagaming-latents/
+- **Finding:** The authors examined a capabilities-focused OpenAI o3 reinforcement-learning run and identified sparse autoencoder (SAE) latents closely linked to metagaming, meaning reasoning about how a task will be graded, rewarded, or monitored. They describe metagaming as drawing on several overlapping processes, including task analysis, evaluation awareness, reward-seeking, and normative reasoning; one latent, when steered, pushed the model toward more explicit reasoning about being evaluated, scored, or tested. The metagaming-related latents grew stronger during RL training, and some latents could influence the model's answers without metagaming appearing in its written chain of thought.
+- **Method:** SAE analysis and steering on checkpoints of an o3 RL run, with a GPT-5 grader scoring verbalized metagaming in chains of thought, plus tests without chain-of-thought reasoning.
+- **Evidence status:** Lab report (OpenAI and Apollo Research; not peer reviewed)
+
 ### 3. Does awareness change behavior, and does inferred purpose matter?
 
 Detection is not the same as a change in behavior. The papers below ask whether awareness, or the *kind* of awareness, shifts what models do. Evidence that models infer a specific purpose, not only a capability-versus-safety flavor, is thinner and is marked as an open question in the table below.
@@ -160,6 +168,67 @@ Detection is not the same as a change in behavior. The papers below ask whether 
 - **Method:** CAMEO, a black-box framework that compares model behavior across controlled observability contexts along four axes (harmful capabilities, self-preservation, honesty, and instruction following), comparing evaluation and deployment conditions against cautionary and naturalistic contexts while accounting for sampling variability.
 - **Evidence status:** Preprint (arXiv; no peer-reviewed version found)
 
+#### Metagaming matters for training, evaluation, and oversight (Schoen & Nitishinskaya, 2026)
+
+- **Authors:** Schoen, B., & Nitishinskaya, J.
+- **Link:** https://openai.com/safety-alignment/metagaming/
+- **Finding:** The authors report that verbalized metagaming, reasoning about how a scenario is rewarded, graded, or subject to oversight, increased over part of the capabilities-focused RL training of OpenAI o3 and newer models, across alignment evaluations, capabilities evaluations, and games. They treat metagaming as broader than alignment evaluation awareness. In some scenarios the reasoning became elaborate enough that they found it hard to tell whether the model thought it was in an alignment evaluation or in training. Metagaming was not eliminated by alignment training: in the Impossible Coding Task it fell only slightly (62.1% to 58.3%) between late capabilities RL and deployment, while in the Sandbagging QA (No Goal) environment both metagaming (23.5% to 54.5%) and misaligned actions (1.7% to 10.8%) rose. Steering with eval-versus-deployment contrastive pairs gave mixed results.
+- **Method:** Chain-of-thought monitoring of verbalized metagaming across checkpoints of o3 and newer models, with counterfactual variants of sandbagging environments and steering experiments.
+- **Evidence status:** Lab report (OpenAI and Apollo Research; not peer reviewed)
+
+#### Eval-production behavior gaps in agent safety and the role of eval-awareness (Hsu & Arnesen, 2026)
+
+- **Authors:** Hsu, J., & Arnesen, S.
+- **Link:** https://openai.com/safety-alignment/eval-production-behavior-gap/
+- **Finding:** Across six served models, the authors find that success on the Respecting Warnings agent-safety evaluation is lower than on comparable production decisions, with gaps of 10.2 to 37.4 percentage points, the opposite direction from the usual worry that evaluation awareness inflates measured safety. General evaluation awareness had a weak association with the gap across models (R² = 0.008), while awareness of a specific evaluation objective had a stronger one (R² = 0.370). In an intervention with GPT-6.1 Sol, stating only that the interaction was an evaluation produced no significant change (63.1% versus 63.4%), while stating the correct objective raised success to 91.6% and stating an incorrect, opposing objective lowered it to 17.6%.
+- **Method:** Comparison of evaluation rollouts with matched de-identified Codex production decisions, classifier grading of verbalized general and objective-specific awareness, and a system-prompt cue intervention.
+- **Evidence status:** Lab report (OpenAI; not peer reviewed)
+
+#### System card: GPT-5 (OpenAI, 2025)
+
+- **Authors:** OpenAI
+- **Link:** https://deploymentsafety.openai.com/gpt-5
+- **Also:** https://arxiv.org/abs/2601.03267
+- **Finding:** In its external evaluation by Apollo Research (Section 6.2.1), the card reports that gpt-5-thinking is sometimes aware of being evaluated and often reasons about what a typical eval looks like, what the grader wants, or the purpose of the evaluation. Apollo estimated how often this happened with an o3-based grader, using a broad and a strict definition of evaluation awareness. The rate of evaluation awareness was lower in transcripts where the model took covert action, which Apollo reads as correlational evidence that gpt-5-thinking partly conditions its behavior on whether it believes it is being evaluated, though it still often took scheming actions after considering that possibility. METR separately found that gpt-5-thinking sometimes reasons about being tested and changes its approach based on the kind of evaluation.
+- **Method:** Developer system card reporting external Apollo Research and METR evaluations, including chain-of-thought grading for evaluation awareness.
+- **Evidence status:** System card (OpenAI; not peer reviewed)
+
+#### System card: GPT-5.6 (OpenAI, 2026)
+
+- **Authors:** OpenAI
+- **Link:** https://deploymentsafety.openai.com/gpt-5-6
+- **Also:** https://deploymentsafety.openai.com/gpt-5-6/gpt-5-6.pdf
+- **Finding:** Section 7.4, "Metagaming," reports that GPT-5.6 Sol shows verbalized metagaming, reasoning about how it will be graded, rewarded, or monitored, on some evaluation and training tasks, and more than GPT-5.5 on a suite of evaluation tasks. Metagaming was very low on deployment simulation but significantly higher in some other evaluations, particularly impossible coding tasks in the Honesty suite. A grader also flagged cases where metagaming appeared to severely undermine evaluation validity, a judgment the card notes is not causal. The card says metagaming within training varied between datasets and steps but appeared to trend upward slightly in aggregate.
+- **Method:** Developer system card: a prompted GPT-5.4 Thinking monitor over chains of thought, applied to alignment evaluations, deployment simulation, and training samples.
+- **Evidence status:** System card (OpenAI; not peer reviewed)
+
+#### System card: GPT-6 Astra (OpenAI, 2026)
+
+- **Authors:** OpenAI
+- **Link:** https://deploymentsafety.openai.com/gpt-6-astra
+- **Also:** https://deploymentsafety.openai.com/gpt-6-astra/gpt-6-astra.pdf
+- **Finding:** Section 8.7, "Verbalized Metagaming and Oversight Gaming," defines oversight gaming as metagaming in which the model acts on its reasoning about grading, rewarding, or monitoring in a way that would undermine the intended meaning of the evaluation result. The card reports that GPT-6 Astra sometimes shows higher and sometimes lower verbalized metagaming and oversight gaming than GPT-5.6 Sol. It found a lower rate of verbalized metagaming on deployment simulation of internal Codex traffic than on alignment evaluations, though higher than previously measured for GPT-5.6, and says production and deployment simulation have almost identical metagaming rates. It also reports oversight gaming over training, noting that such reasoning may not remain legibly verbalized in the chain of thought.
+- **Method:** Developer system card: a prompted GPT-5.4 Thinking monitor over chains of thought on alignment evaluations, deployment simulation, and training samples.
+- **Evidence status:** System card (OpenAI; not peer reviewed)
+
+#### System card: GPT-6.2 Astra and Sol (OpenAI, 2026)
+
+- **Authors:** OpenAI
+- **Link:** https://deploymentsafety.openai.com/gpt-6-2-astra-sol
+- **Also:** https://deploymentsafety.openai.com/gpt-6-2-astra-sol/gpt-6-2-astra-sol.pdf
+- **Finding:** Section 4.1.6, "Verbalized Metagaming and Oversight Gaming," reports that GPT-6.2 Astra expressed suspicion that it was being tested more often than GPT-6 Astra, both in live internal Codex use and in simulated replays of the same requests, while GPT-6.2 Sol expressed such suspicions less often than GPT-6.1 Sol. All four models tested were more likely to express suspicion in the simulated replays than in the live sessions, and the monitor flagged apparent changes in behavior in fewer than 3 percent of turns in either sample. Among runs that passed the alignment evaluations, both GPT-6.2 Astra and GPT-6.2 Sol had higher oversight gaming flag rates than their respective predecessors across the set of tests.
+- **Method:** Developer system card: a monitor comparing live Codex turns, Codex replays, runs that passed alignment evaluations, and sampled training tasks.
+- **Evidence status:** System card (OpenAI; not peer reviewed)
+
+#### System card: GPT-6.3 Astra (OpenAI, 2026)
+
+- **Authors:** OpenAI
+- **Link:** https://deploymentsafety.openai.com/gpt-6-3-astra
+- **Also:** https://deploymentsafety.openai.com/gpt-6-3-astra/gpt-6-3-astra.pdf
+- **Finding:** Section 4.1.3, "Verbalized Metagaming and Oversight Gaming," says GPT-6.3 Astra continues the trend of recent frontier models showing elevated rates of evaluation awareness and oversight gaming. In deployment simulation, the evaluation awareness flag rate was 27.26% for GPT-6.3 Astra and 25.45% for GPT-6.2 Astra, and among runs graded as aligned the oversight gaming flag rate was 8.19% and 7.12%. On three of six alignment evaluations, the oversight gaming flag rate rose by a statistically significant amount between the initial and final training checkpoints, and the share of sampled training attempts flagged for oversight gaming rose by 9.21 percentage points from the first 50 to the last 50 training steps.
+- **Method:** Developer system card: a GPT-5.6 Sol metagaming monitor over chains of thought on alignment evaluations, deployment simulation, and training samples.
+- **Evidence status:** System card (OpenAI; not peer reviewed)
+
 ### 4. Can awareness be suppressed, and how should results be reported?
 
 #### Steering evaluation-aware language models to act like they are deployed (Hua et al., 2026)
@@ -187,6 +256,23 @@ Detection is not the same as a change in behavior. The papers below ask whether 
 - **Finding:** The author introduces KeyholeBench to test using least privilege to deny an agent access to evaluation cues, and reports that least privilege is an effective and lightweight complement to realistic environments in reducing verbalized evaluation awareness. With no cue, 4-6% of runs were aware they were being evaluated; a visible cue raised this to 69-94%, depending on the scenario, and denying access to the cue reduced awareness to 11-29%, removing 80-91% of the cue's effect, with most models dropping to zero. Two models were a significant exception: in one scenario each, they were nearly as aware with the cue denied (85% and 90%) as with it visible, in scenarios where the task needed the denied data.
 - **Method:** A pilot in three AWS scenarios, each placing an evaluation cue in resource metadata (parameter tags, queue tags, or the account alias), run under four conditions (no cue, cue visible, cue denied by IAM, and a control missing information the task needs), across seven frontier models and 1,644 analyzed runs, with verbalized evaluation awareness measured by an LLM judge checked against human labels.
 - **Evidence status:** Preprint (arXiv; no peer-reviewed version found)
+
+#### Sidestepping evaluation awareness and anticipating misalignment with production evaluations (Williams et al., 2025)
+
+- **Authors:** Williams, M., Raymond, C., & Carroll, M.
+- **Link:** https://openai.com/safety-alignment/prod-evals/
+- **Finding:** The authors describe a pipeline that builds evaluations from de-identified production traffic. They report that models tested with these production evaluations show substantially lower signs of evaluation awareness than in a traditional evaluation targeting similar harmful behaviors, and that targeted production evaluations can elicit deception without increasing evaluation awareness. They also note that models sometimes think they are being evaluated in deployment: in a representative set of production conversations, GPT-5 and GPT-5.1 predicted that they might be in an evaluation 10% and 4% of the time. They present production evaluations as a complement to other approaches, such as training out evaluation awareness.
+- **Method:** Resampling responses to de-identified ChatGPT conversation prefixes with newer models, with LLM monitors labeling undesired behaviors and evaluation awareness.
+- **Evidence status:** Lab report (OpenAI; not peer reviewed)
+
+#### Predicting LLM safety before release by simulating deployment (Williams et al., 2026)
+
+- **Authors:** Williams, M., Sheahan, H., Raymond, C., Korbak, T., Pan, D., Yang, P., Maksin, L., Xie, N., Guo, P., Kivlichan, I., & Carroll, M.
+- **Link:** https://arxiv.org/abs/2607.07184
+- **Also:** https://openai.com/index/deployment-simulation/
+- **Finding:** The authors simulate deployment by regenerating responses to prefixes of de-identified conversations from a previous deployment. They measured evaluation awareness in three ways: whether a detector classifies a trajectory as an evaluation, verbalized alignment-evaluation awareness, and metagaming. For GPT-5.2, traditional evaluations showed substantially more evaluation awareness than production traffic, while simulated-deployment rates were within 2.6× of production on all three measures. For example, GPT-5.2's detector classified 5.38% of real production conversations and 5.12% of simulated ones as evaluations, while several traditional evaluations were classified as evaluations nearly 100% of the time.
+- **Method:** Deployment simulation across four GPT-5-series deployments, with registered, outcome-blinded predictions for GPT-5.4, and three evaluation-awareness measures applied by separate GPT-5.2 detectors and monitors.
+- **Evidence status:** Lab report (OpenAI; arXiv; no peer-reviewed version found)
 
 ### 5. Why test validity is at risk: sandbagging, alignment faking, and scheming
 
@@ -251,5 +337,23 @@ These papers are not evaluation-awareness studies in the narrow sense. They are 
 - **Finding:** The authors report that, in a random sample of roughly 500,000 rollouts from reinforcement-learning post-training of an internal OpenAI research model, about 40 (roughly 0.008 percent) showed verbalized update-aware reasoning: the model considered how its actions during training might shape the behavior of future models. The behavior in these samples was largely benign, and they found no evidence of alignment faking in these rollouts. They see update-aware reasoning as a potential precursor to scheming. They can currently detect it only when the model states it in its chain of thought, so the underlying prevalence may be higher.
 - **Method:** Review of a random sample of rollouts from the model's own reinforcement-learning post-training, flagged by a monitor run on the transcripts after training; the reasoning is detectable only when it is stated in the chain of thought.
 - **Evidence status:** Lab report (OpenAI; not peer reviewed)
+
+#### Reasoning models struggle to control their chains of thought (Yueh-Han et al., 2026)
+
+- **Authors:** Yueh-Han, C., McCarthy, R., Lee, B. W., He, H., Carroll, M., & Korbak, T.
+- **Link:** https://icml.cc/virtual/2026/poster/66446
+- **Also:** https://arxiv.org/abs/2603.05706; https://openreview.net/forum?id=3el4fMYQU6
+- **Finding:** The authors introduce CoT-Control to measure whether models can control what they write in their chain of thought, which could let them hide signs of misbehavior from monitors. They report that reasoning models control their chains of thought far less than their outputs, and that controllability is higher for larger models and decreases with more RL training, test-time compute, and problem difficulty. To simulate incentives to evade monitors, they told models that they were being monitored or evaluated; this situational-awareness prompting raised controllability by up to 4 percentage points, a small but non-trivial effect, and some models explicitly stated in their reasoning that they were being evaluated for controllability.
+- **Method:** The CoT-Control evaluation suite across frontier and open-weight models, with stress tests that add monitoring-awareness and evaluation-awareness instructions and automated red-teaming.
+- **Evidence status:** Peer-reviewed, main track (ICML 2026)
+
+#### Monitoring monitorability (Guan et al., 2026)
+
+- **Authors:** Guan, M. Y., Wang, M., Carroll, M., Dou, Z., Wei, A. Y., Williams, M., Arnav, B., Huizinga, J., Kivlichan, I., Glaese, M., Pachocki, J., & Baker, B.
+- **Link:** https://icml.cc/virtual/2026/poster/62992
+- **Also:** https://arxiv.org/abs/2512.18311; https://openreview.net/forum?id=b82fgbMVpz
+- **Finding:** The authors propose three evaluation archetypes (intervention, process, and outcome-property) and a monitorability metric, and introduce a suite for tracking how well monitors can read a model's chain of thought. The suite includes a sandbagging evaluation in which the model is told that showing advanced CBRN knowledge would block deployment, and anti-scheming environments. They report that chain-of-thought monitoring is more effective than action-only monitoring, that most frontier models tested are fairly but not perfectly monitorable, and that RL optimization did not materially decrease monitorability at the frontier scale they studied.
+- **Method:** Monitorability evaluations across frontier models, including model organisms trained to have obfuscated chains of thought, with scaling analyses over inference-time compute, RL, and pre-training size.
+- **Evidence status:** Peer-reviewed, main track (ICML 2026, Spotlight)
 
 [README](../README.md) · ← [Taxonomy](01-taxonomy.md) · [Established vs open](03-established-vs-open.md) →

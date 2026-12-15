@@ -2,9 +2,9 @@
 
 [README](../README.md) · ← [Methodology](06-methodology.md) · [Glossary](08-glossary.md) →
 
-Reference style is APA 7. Status was checked on 5 and 6 December 2026. Canonical links are the proceedings or official version when one exists. A BibTeX file is in [`references.bib`](../references.bib).
+Reference style is APA 7. Status was checked on 5 and 6 December 2026, and on 15 December 2026 for the OpenAI papers, lab reports, and system cards added then. Canonical links are the proceedings or official version when one exists. A BibTeX file is in [`references.bib`](../references.bib).
 
-### Papers (21)
+### Papers (23)
 
 - Abdelnabi, S., & Salem, A. (2025). The Hawthorne effect in reasoning models: Evaluating and steering test awareness. In *Advances in Neural Information Processing Systems* (Vol. 38, pp. 141562–141589). https://proceedings.neurips.cc/paper_files/paper/2025/hash/cf42f133f355e0e07a8957b508b26a1b-Abstract-Conference.html
   **Status:** Peer-reviewed, main track (NeurIPS 2025, Spotlight).
@@ -29,6 +29,11 @@ Reference style is APA 7. Status was checked on 5 and 6 December 2026. Canonical
   **Status:** Peer-reviewed, main track (NeurIPS 2024, Poster).
   **Canonical link:** https://proceedings.neurips.cc/paper_files/paper/2024/hash/7ff97417474268e6b5a38bcbfae04944-Abstract-Conference.html
   **Also:** https://arxiv.org/abs/2405.19550; https://openreview.net/forum?id=zzOOqD6R1b
+
+- Guan, M. Y., Wang, M., Carroll, M., Dou, Z., Wei, A. Y., Williams, M., Arnav, B., Huizinga, J., Kivlichan, I., Glaese, M., Pachocki, J., & Baker, B. (2026). Monitoring monitorability. In *Proceedings of the International Conference on Machine Learning (ICML 2026)*. https://icml.cc/virtual/2026/poster/62992
+  **Status:** Peer-reviewed, main track (ICML 2026, Spotlight).
+  **Canonical link:** https://icml.cc/virtual/2026/poster/62992
+  **Also:** https://arxiv.org/abs/2512.18311; https://openreview.net/forum?id=b82fgbMVpz
 
 - Heidari, F., Memarian, A., & Rabusseau, G. (2026). *Evaluation awareness in language models: Representation, verbalization, and control* (arXiv:2608.21766). arXiv. https://arxiv.org/abs/2608.21766
   **Status:** Preprint (arXiv; no peer-reviewed version found).
@@ -102,6 +107,12 @@ Reference style is APA 7. Status was checked on 5 and 6 December 2026. Canonical
   **Also:** https://arxiv.org/abs/2605.11496; https://www.aies-conference.com/2026/poster-sessions/
   **Note:** The published proceedings record has three authors; the arXiv version adds a fourth. The published version is cited.
 
+- Yueh-Han, C., McCarthy, R., Lee, B. W., He, H., Carroll, M., & Korbak, T. (2026). Reasoning models struggle to control their chains of thought. In *Proceedings of the International Conference on Machine Learning (ICML 2026)*. https://icml.cc/virtual/2026/poster/66446
+  **Status:** Peer-reviewed, main track (ICML 2026).
+  **Canonical link:** https://icml.cc/virtual/2026/poster/66446
+  **Also:** https://arxiv.org/abs/2603.05706; https://openreview.net/forum?id=3el4fMYQU6
+  **Note:** The ICML 2026 listing has six authors; the arXiv version adds Ian Kivlichan and Bowen Baker. The ICML listing is cited.
+
 - Zhuang, A., & Aranguri, S. (2026). *Not all eval-awareness is equal: Capabilities framing predicts compliance* (arXiv:2608.27340). arXiv. https://arxiv.org/abs/2608.27340
   **Status:** Workshop paper (Mechanistic Interpretability Workshop at ICML 2026, Seoul, 10 Jul 2026; non-archival; not main track).
   **Canonical link:** https://arxiv.org/abs/2608.27340
@@ -109,7 +120,7 @@ Reference style is APA 7. Status was checked on 5 and 6 December 2026. Canonical
   **Note:** The workshop is non-archival.
 
 
-### Reports and system cards (6)
+### Reports and system cards (16)
 
 - Anthropic. (2025). *System card: Claude Sonnet 4.5*. https://assets.claude.com/963373e433e489a87a10c823c52a0a013e9172dd.pdf
   **Status:** System card (Anthropic; not peer reviewed).
@@ -120,14 +131,52 @@ Reference style is APA 7. Status was checked on 5 and 6 December 2026. Canonical
   **Status:** Lab report (Anthropic and Redwood Research; arXiv; no peer-reviewed version found).
   **Canonical link:** https://arxiv.org/abs/2412.14093
 
+- Hsu, J., & Arnesen, S. (2026, November 3). *Eval-production behavior gaps in agent safety and the role of eval-awareness*. OpenAI Alignment Research Blog. https://openai.com/safety-alignment/eval-production-behavior-gap/
+  **Status:** Lab report (OpenAI; not peer reviewed).
+  **Canonical link:** https://openai.com/safety-alignment/eval-production-behavior-gap/
+
 - Meinke, A., Schoen, B., Scheurer, J., Balesni, M., Shah, R., & Hobbhahn, M. (2024). *Frontier models are capable of in-context scheming* (arXiv:2412.04984). arXiv. https://arxiv.org/abs/2412.04984
   **Status:** Lab report (Apollo Research; arXiv; no peer-reviewed version found).
   **Canonical link:** https://arxiv.org/abs/2412.04984
+
+- OpenAI. (2025, August 7). *GPT-5 system card*. https://deploymentsafety.openai.com/gpt-5
+  **Status:** System card (OpenAI; not peer reviewed).
+  **Canonical link:** https://deploymentsafety.openai.com/gpt-5
+  **Also:** https://arxiv.org/abs/2601.03267
+  **Note:** Section 6.2.1, "External Evaluations by Apollo Research."
+
+- OpenAI. (2026, December 11). *GPT-6.3 Astra system card*. https://deploymentsafety.openai.com/gpt-6-3-astra
+  **Status:** System card (OpenAI; not peer reviewed).
+  **Canonical link:** https://deploymentsafety.openai.com/gpt-6-3-astra
+  **Also:** https://deploymentsafety.openai.com/gpt-6-3-astra/gpt-6-3-astra.pdf
+  **Note:** Section 4.1.3, "Verbalized Metagaming and Oversight Gaming."
+
+- OpenAI. (2026, July 9). *GPT-5.6 system card*. https://deploymentsafety.openai.com/gpt-5-6
+  **Status:** System card (OpenAI; not peer reviewed).
+  **Canonical link:** https://deploymentsafety.openai.com/gpt-5-6
+  **Also:** https://deploymentsafety.openai.com/gpt-5-6/gpt-5-6.pdf
+  **Note:** Section 7.4, "Metagaming."
+
+- OpenAI. (2026, November 17). *GPT-6.2 Astra and Sol system card*. https://deploymentsafety.openai.com/gpt-6-2-astra-sol
+  **Status:** System card (OpenAI; not peer reviewed).
+  **Canonical link:** https://deploymentsafety.openai.com/gpt-6-2-astra-sol
+  **Also:** https://deploymentsafety.openai.com/gpt-6-2-astra-sol/gpt-6-2-astra-sol.pdf
+  **Note:** Section 4.1.6, "Verbalized Metagaming and Oversight Gaming."
+
+- OpenAI. (2026, September 3). *GPT-6 Astra system card*. https://deploymentsafety.openai.com/gpt-6-astra
+  **Status:** System card (OpenAI; not peer reviewed).
+  **Canonical link:** https://deploymentsafety.openai.com/gpt-6-astra
+  **Also:** https://deploymentsafety.openai.com/gpt-6-astra/gpt-6-astra.pdf
+  **Note:** Section 8.7, "Verbalized Metagaming and Oversight Gaming."
 
 - OWASP GenAI Security Project. (2025). *OWASP Top 10 for agentic applications for 2026*. OWASP Foundation. https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/
   **Status:** Industry framework (OWASP; community peer-reviewed per publisher, not academic peer review).
   **Canonical link:** https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/
   **Note:** Supporting reference for AgentThreatBench. Community peer-reviewed per the publisher, not academic peer review.
+
+- Schoen, B., & Nitishinskaya, J. (2026, March 16). *Metagaming matters for training, evaluation, and oversight*. OpenAI Alignment Research Blog. https://openai.com/safety-alignment/metagaming/
+  **Status:** Lab report (OpenAI and Apollo Research; not peer reviewed).
+  **Canonical link:** https://openai.com/safety-alignment/metagaming/
 
 - Schoen, B., Nitishinskaya, E., Balesni, M., Højmark, A., Hofstätter, F., Scheurer, J., Meinke, A., Wolfe, J., van der Weij, T., Lloyd, A., Goldowsky-Dill, N., Fan, A., Matveiakin, A., Shah, R., Williams, M., Glaese, A., Barak, B., Zaremba, W., & Hobbhahn, M. (2025). *Stress testing deliberative alignment for anti-scheming training* (arXiv:2509.15541). arXiv. https://arxiv.org/abs/2509.15541
   **Status:** Lab report (Apollo Research and OpenAI; arXiv; no peer-reviewed version found).
@@ -137,6 +186,19 @@ Reference style is APA 7. Status was checked on 5 and 6 December 2026. Canonical
   **Status:** Lab report (OpenAI; not peer reviewed).
   **Canonical link:** https://openai.com/safety-alignment/update-aware-reasoning/
   **Note:** Observational evidence from reinforcement-learning post-training of an internal OpenAI research model. In a random sample of roughly 500,000 training rollouts, about 40 (roughly 0.008 percent) showed verbalized update-aware reasoning, in which the model considered how its actions during training might shape the behavior of future models. The observed behavior was largely benign, and OpenAI found no evidence of alignment faking in these rollouts. OpenAI describes update-aware reasoning as a potential precursor to scheming, says it is adding checks for it to the L1 monitor and alignment L2 monitor of its monitoring system, and says it is studying ways to keep metagaming from distorting its alignment evaluations. OpenAI notes that it can currently detect this reasoning only when the model states it in its chain of thought, so the underlying prevalence may be higher.
+
+- Williams, M., Raymond, C., & Carroll, M. (2025, December 18). *Sidestepping evaluation awareness and anticipating misalignment with production evaluations*. OpenAI Alignment Research Blog. https://openai.com/safety-alignment/prod-evals/
+  **Status:** Lab report (OpenAI; not peer reviewed).
+  **Canonical link:** https://openai.com/safety-alignment/prod-evals/
+
+- Williams, M., Sheahan, H., Raymond, C., Korbak, T., Pan, D., Yang, P., Maksin, L., Xie, N., Guo, P., Kivlichan, I., & Carroll, M. (2026). *Predicting LLM safety before release by simulating deployment* (arXiv:2607.07184). arXiv. https://arxiv.org/abs/2607.07184
+  **Status:** Lab report (OpenAI; arXiv; no peer-reviewed version found).
+  **Canonical link:** https://arxiv.org/abs/2607.07184
+  **Also:** https://openai.com/index/deployment-simulation/
+
+- Xu, X., Nitishinskaya, J., Schoen, B., Mossing, D., & Dupre la Tour, T. (2026, October 6). *Studying metagaming latents in language models*. OpenAI Alignment Research Blog. https://openai.com/safety-alignment/metagaming-latents/
+  **Status:** Lab report (OpenAI and Apollo Research; not peer reviewed).
+  **Canonical link:** https://openai.com/safety-alignment/metagaming-latents/
 
 
 ### Benchmarks (24)
