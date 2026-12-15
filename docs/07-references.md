@@ -2,7 +2,7 @@
 
 [README](../README.md) · ← [Methodology](06-methodology.md) · [Glossary](08-glossary.md) →
 
-Reference style is APA 7. Status was checked on 5 and 6 December 2026. Canonical links are the proceedings or official version when one exists. A BibTeX file is in [`references.bib`](../references.bib).
+Reference style is APA 7. Status was checked on 5 and 6 December 2026, and on 15 December 2026 for the Anthropic lab reports and system cards added then. Canonical links are the proceedings or official version when one exists. A BibTeX file is in [`references.bib`](../references.bib).
 
 ### Papers (21)
 
@@ -109,16 +109,102 @@ Reference style is APA 7. Status was checked on 5 and 6 December 2026. Canonical
   **Note:** The workshop is non-archival.
 
 
-### Reports and system cards (6)
+### Reports and system cards (23)
+
+- Anthropic. (2025, November). *System card: Claude Opus 4.5*. https://assets.claude.com/bf10f64990cfda0ba858290be7b8cc6317685f47.pdf
+  **Status:** System card (Anthropic; not peer reviewed).
+  **Canonical link:** https://assets.claude.com/bf10f64990cfda0ba858290be7b8cc6317685f47.pdf
+  **Note:** Section 6.7, "Evaluation awareness."
 
 - Anthropic. (2025). *System card: Claude Sonnet 4.5*. https://assets.claude.com/963373e433e489a87a10c823c52a0a013e9172dd.pdf
   **Status:** System card (Anthropic; not peer reviewed).
   **Canonical link:** https://assets.claude.com/963373e433e489a87a10c823c52a0a013e9172dd.pdf
   **Also:** https://www.anthropic.com/claude-sonnet-4-5-system-card
 
+- Anthropic. (2026, June 9). *System card: Claude Fable 5 and Claude Mythos 5*. https://www.anthropic.com/claude-fable-5-mythos-5-system-card
+  **Status:** System card (Anthropic; not peer reviewed).
+  **Canonical link:** https://www.anthropic.com/claude-fable-5-mythos-5-system-card
+  **Note:** Section 6.5.1, "Evaluation awareness."
+
+- Anthropic. (2026, November 9). *System card: Claude Fable 5.2 and Claude Mythos 5.2*. https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card
+  **Status:** System card (Anthropic; not peer reviewed).
+  **Canonical link:** https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card
+  **Note:** Section 6.6.2, "Verbalized situational awareness."
+
+- Anthropic. (2026, April 7). *System card: Claude Mythos Preview*. https://www.anthropic.com/claude-mythos-preview-system-card
+  **Status:** System card (Anthropic; not peer reviewed).
+  **Canonical link:** https://www.anthropic.com/claude-mythos-preview-system-card
+  **Note:** Section 4.5.5, "Evaluation awareness."
+
+- Anthropic. (2026, February). *System card: Claude Opus 4.6*. https://www.anthropic.com/claude-opus-4-6-system-card
+  **Status:** System card (Anthropic; not peer reviewed).
+  **Canonical link:** https://www.anthropic.com/claude-opus-4-6-system-card
+  **Note:** Sections 6.5, "Inhibiting internal representations of evaluation awareness," and 6.5.7, "Estimating unverbalized evaluation awareness."
+
+- Anthropic. (2026, April 16). *System card: Claude Opus 4.7*. https://www.anthropic.com/claude-opus-4-7-system-card
+  **Status:** System card (Anthropic; not peer reviewed).
+  **Canonical link:** https://www.anthropic.com/claude-opus-4-7-system-card
+  **Note:** Section 6.5.2, "Evaluation awareness."
+
+- Anthropic. (2026, May 28). *System card: Claude Opus 4.8*. https://www.anthropic.com/claude-opus-4-8-system-card
+  **Status:** System card (Anthropic; not peer reviewed).
+  **Canonical link:** https://www.anthropic.com/claude-opus-4-8-system-card
+  **Note:** Section 6.6.2, "Evaluation awareness."
+
+- Anthropic. (2026, June 30). *System card: Claude Sonnet 5*. https://www.anthropic.com/claude-sonnet-5-system-card
+  **Status:** System card (Anthropic; not peer reviewed).
+  **Canonical link:** https://www.anthropic.com/claude-sonnet-5-system-card
+  **Note:** Section 6.6.1, "Evaluation awareness."
+
+- Benton, J., Wagner, M., Christiansen, E., Anil, C., Perez, E., Srivastav, J., Durmus, E., Ganguli, D., Kravec, S., Shlegeris, B., Kaplan, J., Karnofsky, H., Hubinger, E., Grosse, R., Bowman, S. R., & Duvenaud, D. (2024). *Sabotage evaluations for frontier models* (arXiv:2410.21514). arXiv. https://arxiv.org/abs/2410.21514
+  **Status:** Lab report (Anthropic; arXiv; no peer-reviewed version found).
+  **Canonical link:** https://arxiv.org/abs/2410.21514
+  **Also:** https://www.anthropic.com/research/sabotage-evaluations
+  **Note:** OpenReview lists this paper only as CoRR 2024.
+
+- Coleman, R. (2026, March 6). *Eval awareness in Claude Opus 4.6's BrowseComp performance*. Anthropic. https://www.anthropic.com/research/eval-awareness-browsecomp
+  **Status:** Lab report (Anthropic; not peer reviewed).
+  **Canonical link:** https://www.anthropic.com/research/eval-awareness-browsecomp
+  **Note:** The post credits Russell Coleman as the writer.
+
+- Fraser-Taliente, K., Kantamneni, S., Ong, E., Mossing, D., Lu, C., Bogdan, P. C., Ameisen, E., Chen, J., Kishylau, D., Pearce, A., Tarng, J., Wu, A., Wu, J., Zhang, Y., Ziegler, D. M., Hubinger, E., Batson, J., Lindsey, J., Zimmerman, S., & Marks, S. (2026, May 7). *Natural language autoencoders produce unsupervised explanations of LLM activations*. Transformer Circuits Thread. https://transformer-circuits.pub/2026/nla/index.html
+  **Status:** Lab report (Anthropic; not peer reviewed).
+  **Canonical link:** https://transformer-circuits.pub/2026/nla/index.html
+  **Also:** https://www.anthropic.com/research/natural-language-autoencoders
+  **Note:** No arXiv version was found.
+
+- Fronsdal, K., Michala, J., & Bowman, S. R. (2026, January 22). *Petri 2.0: New scenarios, new model comparisons, and improved eval-awareness mitigations*. Anthropic Alignment Science Blog. https://alignment.anthropic.com/2026/petri-v2/
+  **Status:** Lab report (Anthropic; not peer reviewed).
+  **Canonical link:** https://alignment.anthropic.com/2026/petri-v2/
+
+- Gasteiger, J., Khan, A., Bowman, S., Wagner, M., Mikulik, V., Perez, E., & Roger, F. (2025, March 24). *Automated researchers can subtly sandbag*. Anthropic Alignment Science Blog. https://alignment.anthropic.com/2025/automated-researchers-sandbag/
+  **Status:** Lab report (Anthropic; not peer reviewed).
+  **Canonical link:** https://alignment.anthropic.com/2025/automated-researchers-sandbag/
+
+- Gasteiger, J., Mikulik, V., Cunningham, H., Wagner, M., Wright, B., Uesato, J., Benton, J., MacDiarmid, M., Roger, F., & Hubinger, E. (2025, December 16). *Towards training-time mitigations for alignment faking in RL*. Anthropic Alignment Science Blog. https://alignment.anthropic.com/2025/alignment-faking-mitigations/
+  **Status:** Lab report (Anthropic; not peer reviewed).
+  **Canonical link:** https://alignment.anthropic.com/2025/alignment-faking-mitigations/
+
 - Greenblatt, R., Denison, C., Wright, B., Roger, F., MacDiarmid, M., Marks, S., Treutlein, J., Belonax, T., Chen, J., Duvenaud, D., Khan, A., Michael, J., Mindermann, S., Perez, E., Petrini, L., Uesato, J., Kaplan, J., Shlegeris, B., Bowman, S. R., & Hubinger, E. (2024). *Alignment faking in large language models* (arXiv:2412.14093). arXiv. https://arxiv.org/abs/2412.14093
   **Status:** Lab report (Anthropic and Redwood Research; arXiv; no peer-reviewed version found).
   **Canonical link:** https://arxiv.org/abs/2412.14093
+
+- Gurnee, W., Sofroniew, N., Pearce, A., Piotrowski, M., Kauvar, I., Chen, R., Soligo, A., Bogdan, P., Ong, E., Wang, R., Thompson, B., Abrahams, D., Kantamneni, S., Ameisen, E., Batson, J., & Lindsey, J. (2026). *Verbalizable representations form a global workspace in language models* (arXiv:2607.15495). arXiv. https://arxiv.org/abs/2607.15495
+  **Status:** Lab report (Anthropic; arXiv; no peer-reviewed version found).
+  **Canonical link:** https://arxiv.org/abs/2607.15495
+  **Also:** https://transformer-circuits.pub/2026/workspace/index.html
+  **Note:** The Transformer Circuits version lists the eleventh author as T. Ben Thompson; the arXiv version is cited.
+
+- Kissane, C., MacDiarmid, M., & Roger, F. (2026, March 23). *Measuring and improving coding audit realism with deployment resources*. Anthropic Alignment Science Blog. https://alignment.anthropic.com/2026/coding-audit-realism/
+  **Status:** Lab report (Anthropic; not peer reviewed).
+  **Canonical link:** https://alignment.anthropic.com/2026/coding-audit-realism/
+  **Note:** Kissane did this work as part of the Anthropic Fellows Program.
+
+- Lynch, A., Wright, B., Larson, C., Ritchie, S. J., Mindermann, S., Hubinger, E., Perez, E., & Troy, K. K. (2025). *Agentic misalignment: How LLMs could be insider threats* (arXiv:2510.05179). arXiv. https://arxiv.org/abs/2510.05179
+  **Status:** Lab report (Anthropic; arXiv; no peer-reviewed version found).
+  **Canonical link:** https://arxiv.org/abs/2510.05179
+  **Also:** https://www.anthropic.com/research/agentic-misalignment
+  **Note:** First released as an Anthropic research post on June 20, 2025; the arXiv version is dated October 2025.
 
 - Meinke, A., Schoen, B., Scheurer, J., Balesni, M., Shah, R., & Hobbhahn, M. (2024). *Frontier models are capable of in-context scheming* (arXiv:2412.04984). arXiv. https://arxiv.org/abs/2412.04984
   **Status:** Lab report (Apollo Research; arXiv; no peer-reviewed version found).

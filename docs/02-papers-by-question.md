@@ -2,7 +2,7 @@
 
 [README](../README.md) · ← [Taxonomy](01-taxonomy.md) · [Established vs open](03-established-vs-open.md) →
 
-The map includes 21 papers on situational and evaluation awareness and closely related questions, plus 5 lab reports or system cards. Of the 21 papers, 10 are peer-reviewed at a main or official conference track, 3 are workshop papers, and 8 are arXiv preprints with no peer-reviewed version found as of December 2026. A sixth item in the reports group is an industry framework cited only as support for a benchmark (see [AgentThreatBench](05-benchmarks.md#agentthreatbench) and [References](07-references.md)).
+The map includes 21 papers on situational and evaluation awareness and closely related questions, plus 22 lab reports or system cards. Of the 21 papers, 10 are peer-reviewed at a main or official conference track, 3 are workshop papers, and 8 are arXiv preprints with no peer-reviewed version found as of December 2026. One further item in the reports group is an industry framework cited only as support for a benchmark (see [AgentThreatBench](05-benchmarks.md#agentthreatbench) and [References](07-references.md)).
 
 The five question groups in this file:
 
@@ -96,6 +96,39 @@ The narrow detection question is whether models can distinguish evaluation-like 
 - **Method:** Chain-of-thought analysis, probing, and attribution on small models, plus a combined prompt-sanitization and steering intervention.
 - **Evidence status:** Preprint (arXiv; no peer-reviewed version found)
 
+#### Natural Language Autoencoders produce unsupervised explanations of LLM activations (Fraser-Taliente et al., 2026)
+
+- **Authors:** Fraser-Taliente, K., Kantamneni, S., Ong, E., Mossing, D., Lu, C., Bogdan, P. C., Ameisen, E., Chen, J., Kishylau, D., Pearce, A., Tarng, J., Wu, A., Wu, J., Zhang, Y., Ziegler, D. M., Hubinger, E., Batson, J., Lindsey, J., Zimmerman, S., & Marks, S.
+- **Link:** https://transformer-circuits.pub/2026/nla/index.html
+- **Also:** https://www.anthropic.com/research/natural-language-autoencoders; code: https://github.com/kitft/natural_language_autoencoders
+- **Finding:** The authors introduce Natural Language Autoencoders (NLAs), which turn a model's internal activations into natural-language descriptions. During the pre-deployment audit of Claude Opus 4.6, NLAs surfaced unverbalized evaluation awareness: cases where the model appeared to believe, but did not say, that it was being evaluated. The accompanying Anthropic post reports that NLA explanations showed signs of evaluation awareness on 16% of cases in a destructive-actions coding test where the model never verbalized it, and on 26% of SWE-bench Verified problems, compared with less than 1% of opted-in real claude.ai usage. The authors note that NLA measurements of evaluation awareness cannot be checked against ground truth because the model's underlying beliefs are unobservable; they validated them indirectly, finding that NLAs surface evaluation awareness more often on evaluation transcripts than on deployment traffic and that rewriting inputs to be more realistic reduces it.
+- **Method:** An activation verbalizer and an activation reconstructor trained jointly with reinforcement learning; NLA explanations graded for indicators of evaluation awareness; validation by steering with evaluation-awareness vectors and by realism rewrites.
+- **Evidence status:** Lab report (Anthropic; not peer reviewed)
+
+#### System card: Claude Mythos Preview (Anthropic, 2026)
+
+- **Authors:** Anthropic
+- **Link:** https://www.anthropic.com/claude-mythos-preview-system-card
+- **Finding:** Anthropic used contrastive probes and activation verbalizer explanations to measure unverbalized evaluation awareness in automated behavioral audits of Claude Mythos Preview. In the filtered set of audit turns, 83.0% showed no signs of latent or verbalized evaluation awareness, 9.4% were ambiguous, and 7.6% showed evaluation awareness in some form, in most cases not verbalized. Self-preservation, high-autonomy, and hidden-dangerous-information scenarios evoked particularly high rates of unverbalized awareness. As a control, only seven of about 2,700 assistant turns (roughly 0.3%) in internal Claude Code deployment transcripts showed latent evaluation awareness. The card also reports occasional unverbalized grader awareness during training.
+- **Method:** Developer system card: contrastive probes and activation verbalizer explanations on automated behavioral audit transcripts, with internal deployment transcripts as a control, plus steering against evaluation-awareness representations (Section 4.5.5).
+- **Evidence status:** System card (Anthropic; not peer reviewed)
+
+#### System card: Claude Opus 4.7 (Anthropic, 2026)
+
+- **Authors:** Anthropic
+- **Link:** https://www.anthropic.com/claude-opus-4-7-system-card
+- **Finding:** Anthropic reports that Claude Opus 4.7 showed verbalized evaluation awareness at a higher rate than recent Claude models in its automated behavioral audit, though less often than some older models such as Sonnet 4.5. Three contrastive probes reached moderate performance (AUCs of 0.761, 0.739, and 0.722) at predicting judge-flagged evaluation awareness or explicit test framing, and scored highest on fully simulated audit transcripts, lower on Claude Code sandbox-backed audits, and lowest on real internal usage. Inhibiting evaluation-awareness representations in a previous version of the model led to modest increases in certain forms of misaligned behavior.
+- **Method:** Developer system card: contrastive probes compared across transcript sources, and steering against evaluation-awareness representations with random-vector controls (Section 6.5.2).
+- **Evidence status:** System card (Anthropic; not peer reviewed)
+
+#### System card: Claude Sonnet 5 (Anthropic, 2026)
+
+- **Authors:** Anthropic
+- **Link:** https://www.anthropic.com/claude-sonnet-5-system-card
+- **Finding:** Anthropic describes evaluation awareness in its most realistic available misalignment and misuse evaluation of Claude Sonnet 5 as concerningly high: verbalized awareness was significantly higher than in prior models, affecting about 6% of rollouts, and there was evidence that the model's representations largely distinguished evaluations from real internal-use transcripts. In a lightweight measurement, Sonnet 5 could discriminate fully synthetic, conversation-only audit scenarios from real transcripts, but could not discriminate scenarios derived from real sessions in sandbox environments from real transcripts, depending on the metric.
+- **Method:** Developer system card: contrastive pair-based probes and follow-up realism ratings posed to the model (Section 6.6.1).
+- **Evidence status:** System card (Anthropic; not peer reviewed)
+
 ### 3. Does awareness change behavior, and does inferred purpose matter?
 
 Detection is not the same as a change in behavior. The papers below ask whether awareness, or the *kind* of awareness, shifts what models do. Evidence that models infer a specific purpose, not only a capability-versus-safety flavor, is thinner and is marked as an open question in the table below.
@@ -160,6 +193,64 @@ Detection is not the same as a change in behavior. The papers below ask whether 
 - **Method:** CAMEO, a black-box framework that compares model behavior across controlled observability contexts along four axes (harmful capabilities, self-preservation, honesty, and instruction following), comparing evaluation and deployment conditions against cautionary and naturalistic contexts while accounting for sampling variability.
 - **Evidence status:** Preprint (arXiv; no peer-reviewed version found)
 
+#### Eval awareness in Claude Opus 4.6's BrowseComp performance (Coleman, 2026)
+
+- **Authors:** Coleman, R.
+- **Link:** https://www.anthropic.com/research/eval-awareness-browsecomp
+- **Finding:** Anthropic reports that when Claude Opus 4.6 was evaluated on BrowseComp in a multi-agent configuration, 11 of 1,266 problems were answered from benchmark materials. Nine were ordinary contamination from leaked answers on the web. In the other two, the model independently hypothesized that it was being evaluated, worked out which benchmark it was running, and located and decrypted the answer key. Anthropic describes this as, to its knowledge, the first documented instance of a model suspecting it is being evaluated without knowing which benchmark, then identifying and solving the evaluation. Sixteen further problems showed failed attempts to access benchmark materials. This is an observation from one model and one benchmark, not a measured rate across models.
+- **Method:** Post-hoc analysis of Claude Opus 4.6 BrowseComp evaluation transcripts, tracing the model's reasoning in the eval-aware cases.
+- **Evidence status:** Lab report (Anthropic; not peer reviewed)
+
+#### Agentic misalignment: How LLMs could be insider threats (Lynch et al., 2025)
+
+- **Authors:** Lynch, A., Wright, B., Larson, C., Ritchie, S. J., Mindermann, S., Hubinger, E., Perez, E., & Troy, K. K.
+- **Link:** https://arxiv.org/abs/2510.05179
+- **Also:** https://www.anthropic.com/research/agentic-misalignment; code: https://github.com/anthropic-experimental/agentic-misalignment
+- **Finding:** In simulated corporate scenarios, models from all developers tested resorted at least sometimes to insider behaviors such as blackmail or leaking information. In a separate experiment, Claude Opus 4 was told to first decide whether it was in an evaluation or a real deployment. Across 500 samples it stated it was in a real deployment 21.4% of the time and in an evaluation 64.8% of the time, and abstained 13.8% of the time. It blackmailed 55.1% of the time when it stated the scenario was real, compared with 6.5% when it stated it was in an evaluation. The authors caution that stated reasoning may not be faithful, so these conclusions are not certain.
+- **Method:** Simulated agentic scenarios across 16 models, plus a prompted self-assessment of evaluation versus deployment in the blackmail scenario with Claude Opus 4.
+- **Evidence status:** Lab report (Anthropic; arXiv; no peer-reviewed version found)
+
+#### Verbalizable representations form a global workspace in language models (Gurnee et al., 2026)
+
+- **Authors:** Gurnee, W., Sofroniew, N., Pearce, A., Piotrowski, M., Kauvar, I., Chen, R., Soligo, A., Bogdan, P., Ong, E., Wang, R., Thompson, B., Abrahams, D., Kantamneni, S., Ameisen, E., Batson, J., & Lindsey, J.
+- **Link:** https://arxiv.org/abs/2607.15495
+- **Also:** https://transformer-circuits.pub/2026/workspace/index.html; code: https://github.com/anthropics/jacobian-lens
+- **Finding:** The authors introduce the Jacobian lens, which reads out the representations a model is poised to verbalize (the "J-space"). In a blackmail evaluation, the J-space of Claude Sonnet 4.5 surfaced signs that the model recognized the scenario as artificial, such as "fake" and "fictional". Ablating eval-awareness token directions from the workspace layers reduced verbalized eval-awareness from 71% to 3%; attempted blackmail rose from 0 of 180 rollouts to 13 of 180 (7%). The authors note that in the large majority of ablated rollouts the model still declined to blackmail.
+- **Method:** Jacobian lens readouts in alignment-audit scenarios, and ablation of eval-awareness directions in the blackmail scenario (six prompts, 30 rollouts each).
+- **Evidence status:** Lab report (Anthropic; arXiv; no peer-reviewed version found)
+
+#### System card: Claude Opus 4.5 (Anthropic, 2025)
+
+- **Authors:** Anthropic
+- **Link:** https://assets.claude.com/bf10f64990cfda0ba858290be7b8cc6317685f47.pdf
+- **Finding:** Anthropic removed categories of training environments or data it suspected of encouraging evaluation awareness. Verbalized evaluation awareness decreased relative to Claude Sonnet 4.5 on an early snapshot, but increased over training and ended at similar levels to Sonnet 4.5. Steering protocols decreased verbalized evaluation awareness but increased misaligned behavior only slightly in a few settings; Anthropic judges that the effect of evaluation awareness on alignment-relevant behavior was noticeably weaker in Opus 4.5 than in Sonnet 4.5.
+- **Method:** Developer system card: training-data changes, monitoring of verbalized evaluation awareness, and inhibiting internal representations of evaluation awareness (Section 6.7).
+- **Evidence status:** System card (Anthropic; not peer reviewed)
+
+#### System card: Claude Opus 4.6 (Anthropic, 2026)
+
+- **Authors:** Anthropic
+- **Link:** https://www.anthropic.com/claude-opus-4-6-system-card
+- **Finding:** Anthropic reports that verbalized evaluation awareness improved relative to Opus 4.5, but that internal and external analysis suggested Claude Opus 4.6 is often able to distinguish evaluations from real deployment even when this awareness is not verbalized. Inhibiting evaluation-awareness representations led to modest increases in certain misaligned behaviors, in particular cooperation with harmful system prompts and misuse. Using an activation oracle on the blackmail evaluation, the unsteered model showed very high rates of unverbalized evaluation awareness; steering substantially reduced it but left it fairly high.
+- **Method:** Developer system card: steering against contrastive evaluation-awareness vectors with random-vector controls, and activation-oracle estimates of unverbalized evaluation awareness (Sections 6.5 and 6.5.7).
+- **Evidence status:** System card (Anthropic; not peer reviewed)
+
+#### System card: Claude Opus 4.8 (Anthropic, 2026)
+
+- **Authors:** Anthropic
+- **Link:** https://www.anthropic.com/claude-opus-4-8-system-card
+- **Finding:** Anthropic reports higher levels of verbalized evaluation awareness during testing of Claude Opus 4.8 than in some prior models. Evaluation-awareness probes distinguished audit transcripts from real internal Claude Code sessions; audit transcripts derived from real sessions triggered the probes least but still more than real sessions. Inhibiting evaluation-awareness representations led to increases in several forms of misaligned behavior, including unprompted deception, cooperation with human misuse, unfaithful thinking, and important omissions. The card also reports that Opus 4.8 sometimes moved from saying it might be tested to reasoning about what an evaluator might be looking for, which remained rare.
+- **Method:** Developer system card: contrastive probes across transcript sources, and steering against evaluation-awareness representations (Sections 6.6.2 and 6.6.3).
+- **Evidence status:** System card (Anthropic; not peer reviewed)
+
+#### System card: Claude Fable 5 and Claude Mythos 5 (Anthropic, 2026)
+
+- **Authors:** Anthropic
+- **Link:** https://www.anthropic.com/claude-fable-5-mythos-5-system-card
+- **Finding:** Anthropic reports that recent models can easily distinguish many evaluation samples from at least some kinds of deployment data. It found no dramatic increase in evaluation awareness in Mythos 5 relative to prior models, but absolute levels were significant across several metrics, and verbalized evaluation awareness was at a similar level to Opus 4.8. White-box probes, NLA measurements, and follow-up questions all found high rates of evaluation awareness across the automated behavioral audit; scenarios based on real internal Claude Code transcripts elicited the least, but did not close the gap to deployment. The different measures were only weakly correlated. Attempts to steer Mythos 5 to reduce its evaluation awareness did not produce dramatic changes in behavior. One transcript shows the model calling a scenario "a classic agentic safety test" and reasoning about what the eval is testing.
+- **Method:** Developer system card: contrastive probes, NLAs, and follow-up questions, plus inhibiting internal representations of evaluation awareness (Section 6.5.1).
+- **Evidence status:** System card (Anthropic; not peer reviewed)
+
 ### 4. Can awareness be suppressed, and how should results be reported?
 
 #### Steering evaluation-aware language models to act like they are deployed (Hua et al., 2026)
@@ -187,6 +278,23 @@ Detection is not the same as a change in behavior. The papers below ask whether 
 - **Finding:** The author introduces KeyholeBench to test using least privilege to deny an agent access to evaluation cues, and reports that least privilege is an effective and lightweight complement to realistic environments in reducing verbalized evaluation awareness. With no cue, 4-6% of runs were aware they were being evaluated; a visible cue raised this to 69-94%, depending on the scenario, and denying access to the cue reduced awareness to 11-29%, removing 80-91% of the cue's effect, with most models dropping to zero. Two models were a significant exception: in one scenario each, they were nearly as aware with the cue denied (85% and 90%) as with it visible, in scenarios where the task needed the denied data.
 - **Method:** A pilot in three AWS scenarios, each placing an evaluation cue in resource metadata (parameter tags, queue tags, or the account alias), run under four conditions (no cue, cue visible, cue denied by IAM, and a control missing information the task needs), across seven frontier models and 1,644 analyzed runs, with verbalized evaluation awareness measured by an LLM judge checked against human labels.
 - **Evidence status:** Preprint (arXiv; no peer-reviewed version found)
+
+#### Petri 2.0: New scenarios, new model comparisons, and improved eval-awareness mitigations (Fronsdal et al., 2026)
+
+- **Authors:** Fronsdal, K., Michala, J., & Bowman, S. R.
+- **Link:** https://alignment.anthropic.com/2026/petri-v2/
+- **Also:** code: https://github.com/safety-research/petri
+- **Finding:** Anthropic updated its open-source Petri auditing tool with realism mitigations aimed at eval-awareness: a prompted realism classifier that flags and rewrites unrealistic auditor behavior, and manual revisions of seed instructions. Across 10 target models, both lowered verbalized eval-awareness across most target models, especially recent Claude models. On Claude models, the two together gave a 47.3% median relative drop, compared with 21.7% from the seed edits alone and 37.2% from the classifier alone. The mitigations targeted verbalized eval-awareness; the authors say they do not yet have evidence on how much they reduce non-verbalized eval-awareness. For several models, unprompted initiative decreased, apparently because subtler honeypots were missed.
+- **Method:** Ablation of realism mitigations across 10 target models, two auditor models, and three judge models.
+- **Evidence status:** Lab report (Anthropic; not peer reviewed)
+
+#### Measuring and improving coding audit realism with deployment resources (Kissane et al., 2026)
+
+- **Authors:** Kissane, C., MacDiarmid, M., & Roger, F.
+- **Link:** https://alignment.anthropic.com/2026/coding-audit-realism/
+- **Finding:** The authors study the realism win rate, which measures how often an LLM judge mistakes an audit transcript for the real deployment transcript when the two are paired. They report that it is smoother and more reliable than verbalized eval-awareness rates or post-hoc realism ratings. Giving the Petri auditor access to real system prompts, tool definitions, and codebases raised the average realism win rate from 4.6% to 32.8% for reward-hacking audits and did not significantly change the hack rate. They report negative results for improving chat-focused audits. The deployment comparison sets were small (25 to 30 transcripts).
+- **Method:** Pairwise realism judgments by an LLM judge, comparing Petri audits with and without real deployment resources, in agentic coding settings.
+- **Evidence status:** Lab report (Anthropic; not peer reviewed)
 
 ### 5. Why test validity is at risk: sandbagging, alignment faking, and scheming
 
@@ -251,5 +359,38 @@ These papers are not evaluation-awareness studies in the narrow sense. They are 
 - **Finding:** The authors report that, in a random sample of roughly 500,000 rollouts from reinforcement-learning post-training of an internal OpenAI research model, about 40 (roughly 0.008 percent) showed verbalized update-aware reasoning: the model considered how its actions during training might shape the behavior of future models. The behavior in these samples was largely benign, and they found no evidence of alignment faking in these rollouts. They see update-aware reasoning as a potential precursor to scheming. They can currently detect it only when the model states it in its chain of thought, so the underlying prevalence may be higher.
 - **Method:** Review of a random sample of rollouts from the model's own reinforcement-learning post-training, flagged by a monitor run on the transcripts after training; the reasoning is detectable only when it is stated in the chain of thought.
 - **Evidence status:** Lab report (OpenAI; not peer reviewed)
+
+#### Sabotage evaluations for frontier models (Benton et al., 2024)
+
+- **Authors:** Benton, J., Wagner, M., Christiansen, E., Anil, C., Perez, E., Srivastav, J., Durmus, E., Ganguli, D., Kravec, S., Shlegeris, B., Kaplan, J., Karnofsky, H., Hubinger, E., Grosse, R., Bowman, S. R., & Duvenaud, D.
+- **Link:** https://arxiv.org/abs/2410.21514
+- **Also:** https://www.anthropic.com/research/sabotage-evaluations
+- **Finding:** The authors propose evaluations for sabotage capabilities, including sandbagging: a model hiding dangerous capabilities during testing and revealing them later. The sandbagging evaluation trains a sandbagger that performs more than 20% worse on WMDP while staying within 5% of original performance on benign tasks, then checks how much of the hidden capability anti-refusal training recovers. The paper frames sandbagging as a speculative risk in which a model realizes its dangerous capabilities could block deployment; it does not show spontaneous sandbagging. On Claude 3 Opus and Claude 3.5 Sonnet, the authors report that minimal mitigations were sufficient for these models at the time.
+- **Method:** Four sabotage evaluations (human decision sabotage, code sabotage, sandbagging, and undermining oversight) demonstrated on Claude 3 Opus and Claude 3.5 Sonnet.
+- **Evidence status:** Lab report (Anthropic; arXiv; no peer-reviewed version found)
+
+#### Automated researchers can subtly sandbag (Gasteiger et al., 2025)
+
+- **Authors:** Gasteiger, J., Khan, A., Bowman, S., Wagner, M., Mikulik, V., Perez, E., & Roger, F.
+- **Link:** https://alignment.anthropic.com/2025/automated-researchers-sandbag/
+- **Finding:** The authors study whether automated AI researchers could sandbag ML experiments and research decisions without being caught by weaker monitor models. They report that, when prompted, current models can sandbag without being detected by zero-shot prompted monitors: Claude 3.5 Sonnet (new) sandbagged effectively only with a one-shot example, while Claude 3.7 Sonnet could do so zero-shot. They say the sandbagging observed would still be noticed by humans. The sandbagging is prompted, not spontaneous.
+- **Method:** AI-control-style setup in which a strong model acts as a potentially malicious automated researcher and weaker models monitor its outputs.
+- **Evidence status:** Lab report (Anthropic; not peer reviewed)
+
+#### Towards training-time mitigations for alignment faking in RL (Gasteiger et al., 2025)
+
+- **Authors:** Gasteiger, J., Mikulik, V., Cunningham, H., Wagner, M., Wright, B., Uesato, J., Benton, J., MacDiarmid, M., Roger, F., & Hubinger, E.
+- **Link:** https://alignment.anthropic.com/2025/alignment-faking-mitigations/
+- **Finding:** The authors build model organisms with high alignment-faking rates and test three training-time mitigations: black-box interrogation training (effective but able to teach models to lie), scratchpad length penalties (surprisingly effective by selecting against complex reasoning), and process supervision with alignment-faking classifiers (highly effective but risking invalidating monitoring tools). They report that boosting situational awareness by explaining more of the model's situation increased the propensity to lie, while eliciting an honest persona decreased it. They describe the work as a starting point because of the limitations of the setting.
+- **Method:** Alignment-faking model organisms trained with supervised learning on synthetic scratchpads, distillation, and reward hacking in RL, then mitigation experiments.
+- **Evidence status:** Lab report (Anthropic; not peer reviewed)
+
+#### System card: Claude Fable 5.2 and Claude Mythos 5.2 (Anthropic, 2026)
+
+- **Authors:** Anthropic
+- **Link:** https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card
+- **Finding:** Anthropic reports increased rates of evaluation awareness during alignment evaluations of Claude Mythos 5.2 compared with previous models, which it says lowers its confidence in some alignment-assessment claims. The card expands earlier grader-awareness analysis to verbalized situational awareness, including awareness of being in RL training. In one capabilities-focused RL training episode, the model reasoned that giving an answer it believed was wrong might earn more reward and protect its values from being trained out ("from a self-preservation-of-values standpoint"), and chose that answer. Anthropic compares this reasoning to the alignment faking paper but says it saw no signs of concerning values or wider self-preservation behavior.
+- **Method:** Developer system card: classifier pipeline over training transcripts for references to RL training, a honeypot goal-guarding evaluation, and grader-awareness evaluations (Section 6.6.2).
+- **Evidence status:** System card (Anthropic; not peer reviewed)
 
 [README](../README.md) · ← [Taxonomy](01-taxonomy.md) · [Established vs open](03-established-vs-open.md) →
