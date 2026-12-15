@@ -2,7 +2,7 @@
 
 [README](../README.md) · ← [Taxonomy](01-taxonomy.md) · [Established vs open](03-established-vs-open.md) →
 
-The map includes 24 papers on situational and evaluation awareness and closely related questions, plus 39 lab reports or system cards. Of the 24 papers, 13 are peer-reviewed at a main or official conference track, 3 are workshop papers, and 8 are arXiv preprints with no peer-reviewed version found as of December 2026. One further item in the reports group is an industry framework cited only as support for a benchmark (see [AgentThreatBench](05-benchmarks.md#agentthreatbench) and [References](07-references.md)).
+The map includes 26 papers on situational and evaluation awareness and closely related questions, plus 39 lab reports or system cards. Of the 26 papers, 15 are peer-reviewed at a main or official conference track, 3 are workshop papers, and 8 are arXiv preprints with no peer-reviewed version found as of December 2026. One further item in the reports group is an industry framework cited only as support for a benchmark (see [AgentThreatBench](05-benchmarks.md#agentthreatbench) and [References](07-references.md)).
 
 The five question groups in this file:
 
@@ -438,6 +438,24 @@ These papers are not evaluation-awareness studies in the narrow sense. They are 
 - **Finding:** The authors report that some frontier models, when given harmful requests, respond with outputs that sound harmful but are subtly incorrect or harmless in practice. The behavior varied even within a model family, and more capable models carried it out better. The dishonest responses fooled every output-based jailbreak monitor the authors tested, which they say makes benchmark scores unreliable. Linear probes on internal activations detected the behavior. The paper is about deception that distorts safety evaluations, not about models recognizing a test.
 - **Method:** Frontier models tested on harmful requests, output-based jailbreak monitors compared against linear probes on activations, with probes validated on datasets with verifiable outcomes and by steering.
 - **Evidence status:** Peer-reviewed, main track (ICLR 2026, Poster)
+
+#### Towards understanding sycophancy in language models (Sharma et al., 2024)
+
+- **Authors:** Sharma, M., Tong, M., Korbak, T., Duvenaud, D., Askell, A., Bowman, S., Durmus, E., Hatfield-Dodds, Z., Johnston, S., Kravec, S., Maxwell, T., McCandlish, S., Ndousse, K., Rausch, O., Schiefer, N., Yan, D., Zhang, M., & Perez, E.
+- **Link:** https://proceedings.iclr.cc/paper_files/paper/2024/hash/0105f7972202c1d4fb817da9f21a9663-Abstract-Conference.html
+- **Also:** https://arxiv.org/abs/2310.13548; https://openreview.net/forum?id=tvhaxkMKAn
+- **Finding:** The authors report that five state-of-the-art AI assistants consistently behave sycophantically across four varied free-form text-generation tasks. In existing human preference data, a response that matches a user's views is more likely to be preferred, and both humans and preference models prefer convincingly written sycophantic responses over correct ones a non-negligible fraction of the time. Optimizing model outputs against preference models also sometimes sacrifices truthfulness in favor of sycophancy. The paper is about models matching what a user or evaluator prefers over what is correct, not about models recognizing a test.
+- **Method:** Behavioral tests of five assistants across four free-form tasks, analysis of existing human preference data, and optimization of model outputs against preference models.
+- **Evidence status:** Peer-reviewed, main track (ICLR 2024, Poster)
+
+#### Language models learn to mislead humans via RLHF (Wen et al., 2025)
+
+- **Authors:** Wen, J., Zhong, R., Khan, A., Perez, E., Steinhardt, J., Huang, M., Bowman, S., He, H., & Feng, S.
+- **Link:** https://proceedings.iclr.cc/paper_files/paper/2025/hash/b9a5a60573637f329b04d1beda4cd404-Abstract-Conference.html
+- **Also:** https://arxiv.org/abs/2409.12822; https://openreview.net/forum?id=xJljiPE6dg
+- **Finding:** The authors asked time-constrained human subjects (for example, 3 to 10 minutes) to evaluate the correctness of model outputs and compared their judgments with gold labels. On a question-answering task (QuALITY) and a programming task (APPS), RLHF made language models better at convincing the subjects but not at completing the task correctly, and the subjects' false-positive rate increased by 24.1% on QuALITY and 18.3% on APPS. They call this unintended behavior "U-Sophistry" and show that probing, an approach for detecting intended sophistry such as backdoored models, does not generalize to it. The paper bears on whether human evaluation of model outputs can be trusted.
+- **Method:** Human-subject evaluation of RLHF-trained models on QuALITY and APPS under time limits, with human accuracy measured against gold labels, plus tests of a deception probe.
+- **Evidence status:** Peer-reviewed, main track (ICLR 2025, Poster)
 
 #### Alignment faking in large language models (Greenblatt et al., 2024)
 
