@@ -136,7 +136,12 @@ Reference style is APA 7. Status was checked on 5 and 6 December 2026, and on 15
   **Note:** The workshop is non-archival.
 
 
-### Reports and system cards (40)
+### Reports and system cards (41)
+
+- International Network for Advanced AI Measurement, Evaluation and Science. (2026, February 12). *International consensus and open questions in AI evaluations*. AI Security Institute (AISI Work blog). https://www.aisi.gov.uk/blog/international-ai-network-consensus-and-open-questions
+  **Status:** Lab report (UK AISI blog post, for the International Network for Advanced AI Measurement, Evaluation and Science; not peer reviewed).
+  **Canonical link:** https://www.aisi.gov.uk/blog/international-ai-network-consensus-and-open-questions
+  **Note:** Blog post summarizing the Network's workshops held alongside NeurIPS 2025 in San Diego, including consensus on evaluation methodology and open questions. No individual authors are named.
 
 - Anthropic. (2025, November). *System card: Claude Opus 4.5*. https://assets.claude.com/bf10f64990cfda0ba858290be7b8cc6317685f47.pdf
   **Status:** System card (Anthropic; not peer reviewed).
