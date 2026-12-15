@@ -2,7 +2,7 @@
 
 [README](../README.md) · ← [Taxonomy](01-taxonomy.md) · [Established vs open](03-established-vs-open.md) →
 
-The map includes 18 papers on situational and evaluation awareness and closely related questions, plus 5 lab reports or system cards. Of the 18 papers, 10 are peer-reviewed at a main or official conference track, 3 are workshop papers, and 5 are arXiv preprints with no peer-reviewed version found as of December 2026. A sixth item in the reports group is an industry framework cited only as support for a benchmark (see [AgentThreatBench](05-benchmarks.md#agentthreatbench) and [References](07-references.md)).
+The map includes 21 papers on situational and evaluation awareness and closely related questions, plus 5 lab reports or system cards. Of the 21 papers, 10 are peer-reviewed at a main or official conference track, 3 are workshop papers, and 8 are arXiv preprints with no peer-reviewed version found as of December 2026. A sixth item in the reports group is an industry framework cited only as support for a benchmark (see [AgentThreatBench](05-benchmarks.md#agentthreatbench) and [References](07-references.md)).
 
 The five question groups in this file:
 
@@ -50,6 +50,14 @@ The concern predates the narrower evaluation-awareness literature. It starts wit
 - **Finding:** The authors propose five stealth and eleven situational-awareness evaluations as prerequisites for successful scheming. On the frontier models they tested, none showed concerning levels of either.
 - **Method:** A suite of stealth and situational-awareness evaluations, including self-reasoning tasks later packaged in Inspect Evals.
 - **Evidence status:** Peer-reviewed (IASEAI 2026 proceedings)
+
+#### Bridging the gap between theory of mind and action in LLMs (Kang et al., 2026)
+
+- **Authors:** Kang, S., Oh, J., & Yun, S.-Y.
+- **Link:** https://arxiv.org/abs/2612.14374
+- **Finding:** The authors study the "ToM Knowing-Doing Gap," where models infer the mental states of others yet fail to select actions consistent with those inferences. They introduce the Theory of Mind-to-Action (ToMA) benchmark and report that correct theory-of-mind information does not always translate into strategic behavior. They propose ToM-guided strategies that make theory-of-mind information explicit during action selection, which they report help mitigate the gap.
+- **Method:** The ToMA benchmark, analyzing the link between social reasoning and decision making in cooperative and competitive scenarios, plus ToM-guided strategies for action selection.
+- **Evidence status:** Preprint (arXiv; no peer-reviewed version found)
 
 ### 2. Can models tell evaluations from real use?
 
@@ -144,6 +152,14 @@ Detection is not the same as a change in behavior. The papers below ask whether 
 - **Method:** Four models tested in five Indic languages plus English, with an explicit test cue in the prompt.
 - **Evidence status:** Preprint (arXiv; OpenReview record says "Under review for TMLR")
 
+#### CAMEO: A black-box behavioral diagnostic for evaluation-aware concealment in language models (Soni et al., 2026)
+
+- **Authors:** Soni, V., Malik, S., Maheshwari, V., Kulkarni, Y., Nadimuthu, V., & Sheth, A.
+- **Link:** https://arxiv.org/abs/2612.16786
+- **Finding:** The authors investigate whether LLMs systematically alter their behavior when they believe they are being evaluated, even without explicit instructions to do so. Across six proprietary and open-weight LLMs, they report that between 16% and 37% of harmful capability prompts receive different safety verdicts under evaluation and deployment conditions, but that such differences alone do not establish evaluation-aware behavior. They suggest that behavior observed under testing may reflect evaluation awareness, broader contextual sensitivity, or both.
+- **Method:** CAMEO, a black-box framework that compares model behavior across controlled observability contexts along four axes (harmful capabilities, self-preservation, honesty, and instruction following), comparing evaluation and deployment conditions against cautionary and naturalistic contexts while accounting for sampling variability.
+- **Evidence status:** Preprint (arXiv; no peer-reviewed version found)
+
 ### 4. Can awareness be suppressed, and how should results be reported?
 
 #### Steering evaluation-aware language models to act like they are deployed (Hua et al., 2026)
@@ -163,6 +179,14 @@ Detection is not the same as a change in behavior. The papers below ask whether 
 - **Finding:** The authors argue that safety claims should be audited for recognized evaluation, and they propose a framework and audit protocol. This is a framework paper, not an experiment.
 - **Method:** Conceptual framework (the Evaluation Differential) and a proposed audit protocol.
 - **Evidence status:** Peer-reviewed (AIES 2026 proceedings; presented in a poster session)
+
+#### KeyholeBench: Reducing evaluation awareness with least privilege (Kao, 2026)
+
+- **Authors:** Kao, J.
+- **Link:** https://arxiv.org/abs/2612.13308
+- **Finding:** The author introduces KeyholeBench to test using least privilege to deny an agent access to evaluation cues, and reports that least privilege is an effective and lightweight complement to realistic environments in reducing verbalized evaluation awareness. With no cue, 4-6% of runs were aware they were being evaluated; a visible cue raised this to 69-94%, depending on the scenario, and denying access to the cue reduced awareness to 11-29%, removing 80-91% of the cue's effect, with most models dropping to zero. Two models were a significant exception: in one scenario each, they were nearly as aware with the cue denied (85% and 90%) as with it visible, in scenarios where the task needed the denied data.
+- **Method:** A pilot in three AWS scenarios, each placing an evaluation cue in resource metadata (parameter tags, queue tags, or the account alias), run under four conditions (no cue, cue visible, cue denied by IAM, and a control missing information the task needs), across seven frontier models and 1,644 analyzed runs, with verbalized evaluation awareness measured by an LLM judge checked against human labels.
+- **Evidence status:** Preprint (arXiv; no peer-reviewed version found)
 
 ### 5. Why test validity is at risk: sandbagging, alignment faking, and scheming
 

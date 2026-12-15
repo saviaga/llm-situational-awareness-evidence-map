@@ -4,7 +4,7 @@
 
 Reference style is APA 7. Status was checked on 5 and 6 December 2026. Canonical links are the proceedings or official version when one exists. A BibTeX file is in [`references.bib`](../references.bib).
 
-### Papers (18)
+### Papers (21)
 
 - Abdelnabi, S., & Salem, A. (2025). The Hawthorne effect in reasoning models: Evaluating and steering test awareness. In *Advances in Neural Information Processing Systems* (Vol. 38, pp. 141562–141589). https://proceedings.neurips.cc/paper_files/paper/2025/hash/cf42f133f355e0e07a8957b508b26a1b-Abstract-Conference.html
   **Status:** Peer-reviewed, main track (NeurIPS 2025, Spotlight).
@@ -38,6 +38,14 @@ Reference style is APA 7. Status was checked on 5 and 6 December 2026. Canonical
   **Status:** Peer-reviewed, main track (ICLR 2026, Poster).
   **Canonical link:** https://proceedings.iclr.cc/paper_files/paper/2026/hash/9334fd3a5170dbfe74eae4755f6c5f89-Abstract-Conference.html
   **Also:** https://arxiv.org/abs/2510.20487; https://openreview.net/forum?id=1TdRdf0fkw
+
+- Kang, S., Oh, J., & Yun, S.-Y. (2026). *Bridging the gap between theory of mind and action in LLMs* (arXiv:2612.14374). arXiv. https://arxiv.org/abs/2612.14374
+  **Status:** Preprint (arXiv; no peer-reviewed version found).
+  **Canonical link:** https://arxiv.org/abs/2612.14374
+
+- Kao, J. (2026). *KeyholeBench: Reducing evaluation awareness with least privilege* (arXiv:2612.13308). arXiv. https://arxiv.org/abs/2612.13308
+  **Status:** Preprint (arXiv; no peer-reviewed version found).
+  **Canonical link:** https://arxiv.org/abs/2612.13308
 
 - Laine, R., Chughtai, B., Betley, J., Hariharan, K., Scheurer, J., Balesni, M., Hobbhahn, M., Meinke, A., & Evans, O. (2024). Me, myself, and AI: The Situational Awareness Dataset (SAD) for LLMs. In *Advances in Neural Information Processing Systems* (Vol. 37, pp. 64010–64118). https://proceedings.neurips.cc/paper_files/paper/2024/hash/7537726385a4a6f94321e3adf8bd827e-Abstract-Datasets_and_Benchmarks_Track.html
   **Status:** Peer-reviewed, main-conference Datasets and Benchmarks Track (NeurIPS 2024).
@@ -73,6 +81,10 @@ Reference style is APA 7. Status was checked on 5 and 6 December 2026. Canonical
 - Singh, N., & Chaudhary, M. (2026). *Evaluation awareness shifts from format to context with model scale* (arXiv:2609.22119). arXiv. https://arxiv.org/abs/2609.22119
   **Status:** Preprint (arXiv; no peer-reviewed version found).
   **Canonical link:** https://arxiv.org/abs/2609.22119
+
+- Soni, V., Malik, S., Maheshwari, V., Kulkarni, Y., Nadimuthu, V., & Sheth, A. (2026). *CAMEO: A black-box behavioral diagnostic for evaluation-aware concealment in language models* (arXiv:2612.16786). arXiv. https://arxiv.org/abs/2612.16786
+  **Status:** Preprint (arXiv; no peer-reviewed version found).
+  **Canonical link:** https://arxiv.org/abs/2612.16786
 
 - Tice, C., Kreer, P., Helm-Burger, N., Shahani, P., Ryzhenkov, F., Roger, F., Neo, C., Haimes, J., Hofstätter, F., & van der Weij, T. (2025). Noise injection reveals hidden capabilities of sandbagging language models. In *Advances in Neural Information Processing Systems* (Vol. 38, pp. 117590–117622). https://proceedings.neurips.cc/paper_files/paper/2025/hash/aa95d031f5e151bf8fb402f44bd97054-Abstract-Conference.html
   **Status:** Peer-reviewed, main track (NeurIPS 2025, Poster).
@@ -257,6 +269,6 @@ Reference style is APA 7. Status was checked on 5 and 6 December 2026. Canonical
 - Hernández-Orallo, J., Wang, X., Wang, J., Leibo, J. Z., Liu, C., Martínez-Plumed, F., Pacchiardi, L., Prunty, J., Wu, M., Yang, L., Yi, X., Abbas, A., Arnaiz-Rodriguez, A., Cheke, L., Koyejo, S., Ó hÉigeartaigh, S., Reuel, A., Such, J., Taufeeque, M., . . . Gómez Torres, A. (2026, December). *Open problems in AI evaluation: Exploring sovereign vs AI-mediated research agendas*. International Programme on AI Evaluation. https://ai-evaluation.org/research-agenda
   **Status:** Agenda / position paper; preprint / evolving document (not peer reviewed; no arXiv ID).
   **Canonical link:** https://ai-evaluation.org/research-agenda
-  **Note:** An agenda, not empirical evidence, so it is listed separately and is not counted among the 18 papers or as support for any claim in the takeaways or tables. It is relevant here because its problem F.7, "Dissimulation and evaluation awareness" (Section 4.1.7), is one of 39 open problems in 7 categories; it also lists T.3, "Goodharting, observer effect, and self-improvement." The page states that some authors are not yet listed, pending approval from their organizations, and will be added in a later version, so the author list may change. The page is dated 7 December 2026 and the PDF 8 December 2026.
+  **Note:** An agenda, not empirical evidence, so it is listed separately and is not counted among the 21 papers or as support for any claim in the takeaways or tables. It is relevant here because its problem F.7, "Dissimulation and evaluation awareness" (Section 4.1.7), is one of 39 open problems in 7 categories; it also lists T.3, "Goodharting, observer effect, and self-improvement." The page states that some authors are not yet listed, pending approval from their organizations, and will be added in a later version, so the author list may change. The page is dated 7 December 2026 and the PDF 8 December 2026.
 
 [README](../README.md) · ← [Methodology](06-methodology.md) · [Glossary](08-glossary.md) →
