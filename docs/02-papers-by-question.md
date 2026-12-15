@@ -2,7 +2,7 @@
 
 [README](../README.md) · ← [Taxonomy](01-taxonomy.md) · [Established vs open](03-established-vs-open.md) →
 
-The map includes 26 papers on situational and evaluation awareness and closely related questions, plus 39 lab reports or system cards. Of the 26 papers, 15 are peer-reviewed at a main or official conference track, 3 are workshop papers, and 8 are arXiv preprints with no peer-reviewed version found as of December 2026. One further item in the reports group is an industry framework cited only as support for a benchmark (see [AgentThreatBench](05-benchmarks.md#agentthreatbench) and [References](07-references.md)).
+The map includes 26 papers on situational and evaluation awareness and closely related questions, plus 40 lab reports or system cards. Of the 26 papers, 15 are peer-reviewed at a main or official conference track, 3 are workshop papers, and 8 are arXiv preprints with no peer-reviewed version found as of December 2026. One further item in the reports group is an industry framework cited only as support for a benchmark (see [AgentThreatBench](05-benchmarks.md#agentthreatbench) and [References](07-references.md)).
 
 The five question groups in this file:
 
@@ -398,6 +398,14 @@ Detection is not the same as a change in behavior. The papers below ask whether 
 - **Finding:** The authors simulate deployment by regenerating responses to prefixes of de-identified conversations from a previous deployment. They measured evaluation awareness in three ways: whether a detector classifies a trajectory as an evaluation, verbalized alignment-evaluation awareness, and metagaming. For GPT-5.2, traditional evaluations showed substantially more evaluation awareness than production traffic, while simulated-deployment rates were within 2.6× of production on all three measures. For example, GPT-5.2's detector classified 5.38% of real production conversations and 5.12% of simulated ones as evaluations, while several traditional evaluations were classified as evaluations nearly 100% of the time.
 - **Method:** Deployment simulation across four GPT-5-series deployments, with registered, outcome-blinded predictions for GPT-5.4, and three evaluation-awareness measures applied by separate GPT-5.2 detectors and monitors.
 - **Evidence status:** Lab report (OpenAI; arXiv; no peer-reviewed version found)
+
+#### International consensus and open questions in AI evaluations (International Network for Advanced AI Measurement, Evaluation and Science, 2026)
+
+- **Authors:** International Network for Advanced AI Measurement, Evaluation and Science (AISI Work blog post, written on behalf of the Network; no individual authors named)
+- **Link:** https://www.aisi.gov.uk/blog/international-ai-network-consensus-and-open-questions
+- **Finding:** The post summarizes the Network's technical workshops held alongside NeurIPS 2025 in San Diego. Network members highlighted areas of consensus on evaluation best practice: evaluations need clear objectives; transparency and reproducibility, supported by report templates; matching elicitation to the type of evaluation; embedding quality assurance such as transcript analysis; reporting each evaluation separately; headline findings legible to non-specialists; strengthening validity, with uncertainty estimates for statistical validity and realistic scaffolding for external validity; and considering performance and reliability across languages and cultural contexts, because safeguards may work differently depending on where and how a system is used, which may require multilingual and multicultural evaluations. Open questions include whether evaluations should use risk models, how to prioritize with limited resources, what information to share and what to withhold, how flexible report templates should be, and how to evaluate AI systems rather than models. The post is about evaluation methodology and does not present empirical results on evaluation awareness.
+- **Method:** Summary of discussions at the Network's workshops and exchanges with researchers and industry; the Network brings together Australia, Canada, the European Union, France, Japan, Kenya, the Republic of Korea, Singapore, the United Kingdom, and the United States.
+- **Evidence status:** Lab report (UK AISI blog post, for the International Network for Advanced AI Measurement, Evaluation and Science; not peer reviewed)
 
 ### 5. Why test validity is at risk: sandbagging, alignment faking, and scheming
 
