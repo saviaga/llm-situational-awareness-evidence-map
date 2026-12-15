@@ -2,7 +2,7 @@
 
 [README](../README.md) · ← [Taxonomy](01-taxonomy.md) · [Established vs open](03-established-vs-open.md) →
 
-The map includes 21 papers on situational and evaluation awareness and closely related questions, plus 22 lab reports or system cards. Of the 21 papers, 10 are peer-reviewed at a main or official conference track, 3 are workshop papers, and 8 are arXiv preprints with no peer-reviewed version found as of December 2026. One further item in the reports group is an industry framework cited only as support for a benchmark (see [AgentThreatBench](05-benchmarks.md#agentthreatbench) and [References](07-references.md)).
+The map includes 21 papers on situational and evaluation awareness and closely related questions, plus 19 lab reports or system cards. Of the 21 papers, 10 are peer-reviewed at a main or official conference track, 3 are workshop papers, and 8 are arXiv preprints with no peer-reviewed version found as of December 2026. One further item in the reports group is an industry framework cited only as support for a benchmark (see [AgentThreatBench](05-benchmarks.md#agentthreatbench) and [References](07-references.md)).
 
 The five question groups in this file:
 
@@ -113,22 +113,6 @@ The narrow detection question is whether models can distinguish evaluation-like 
 - **Method:** Developer system card: contrastive probes and activation verbalizer explanations on automated behavioral audit transcripts, with internal deployment transcripts as a control, plus steering against evaluation-awareness representations (Section 4.5.5).
 - **Evidence status:** System card (Anthropic; not peer reviewed)
 
-#### System card: Claude Opus 4.7 (Anthropic, 2026)
-
-- **Authors:** Anthropic
-- **Link:** https://www.anthropic.com/claude-opus-4-7-system-card
-- **Finding:** Anthropic reports that Claude Opus 4.7 showed verbalized evaluation awareness at a higher rate than recent Claude models in its automated behavioral audit, though less often than some older models such as Sonnet 4.5. Three contrastive probes reached moderate performance (AUCs of 0.761, 0.739, and 0.722) at predicting judge-flagged evaluation awareness or explicit test framing, and scored highest on fully simulated audit transcripts, lower on Claude Code sandbox-backed audits, and lowest on real internal usage. Inhibiting evaluation-awareness representations in a previous version of the model led to modest increases in certain forms of misaligned behavior.
-- **Method:** Developer system card: contrastive probes compared across transcript sources, and steering against evaluation-awareness representations with random-vector controls (Section 6.5.2).
-- **Evidence status:** System card (Anthropic; not peer reviewed)
-
-#### System card: Claude Sonnet 5 (Anthropic, 2026)
-
-- **Authors:** Anthropic
-- **Link:** https://www.anthropic.com/claude-sonnet-5-system-card
-- **Finding:** Anthropic describes evaluation awareness in its most realistic available misalignment and misuse evaluation of Claude Sonnet 5 as concerningly high: verbalized awareness was significantly higher than in prior models, affecting about 6% of rollouts, and there was evidence that the model's representations largely distinguished evaluations from real internal-use transcripts. In a lightweight measurement, Sonnet 5 could discriminate fully synthetic, conversation-only audit scenarios from real transcripts, but could not discriminate scenarios derived from real sessions in sandbox environments from real transcripts, depending on the metric.
-- **Method:** Developer system card: contrastive pair-based probes and follow-up realism ratings posed to the model (Section 6.6.1).
-- **Evidence status:** System card (Anthropic; not peer reviewed)
-
 ### 3. Does awareness change behavior, and does inferred purpose matter?
 
 Detection is not the same as a change in behavior. The papers below ask whether awareness, or the *kind* of awareness, shifts what models do. Evidence that models infer a specific purpose, not only a capability-versus-safety flavor, is thinner and is marked as an open question in the table below.
@@ -233,14 +217,6 @@ Detection is not the same as a change in behavior. The papers below ask whether 
 - **Link:** https://www.anthropic.com/claude-opus-4-6-system-card
 - **Finding:** Anthropic reports that verbalized evaluation awareness improved relative to Opus 4.5, but that internal and external analysis suggested Claude Opus 4.6 is often able to distinguish evaluations from real deployment even when this awareness is not verbalized. Inhibiting evaluation-awareness representations led to modest increases in certain misaligned behaviors, in particular cooperation with harmful system prompts and misuse. Using an activation oracle on the blackmail evaluation, the unsteered model showed very high rates of unverbalized evaluation awareness; steering substantially reduced it but left it fairly high.
 - **Method:** Developer system card: steering against contrastive evaluation-awareness vectors with random-vector controls, and activation-oracle estimates of unverbalized evaluation awareness (Sections 6.5 and 6.5.7).
-- **Evidence status:** System card (Anthropic; not peer reviewed)
-
-#### System card: Claude Opus 4.8 (Anthropic, 2026)
-
-- **Authors:** Anthropic
-- **Link:** https://www.anthropic.com/claude-opus-4-8-system-card
-- **Finding:** Anthropic reports higher levels of verbalized evaluation awareness during testing of Claude Opus 4.8 than in some prior models. Evaluation-awareness probes distinguished audit transcripts from real internal Claude Code sessions; audit transcripts derived from real sessions triggered the probes least but still more than real sessions. Inhibiting evaluation-awareness representations led to increases in several forms of misaligned behavior, including unprompted deception, cooperation with human misuse, unfaithful thinking, and important omissions. The card also reports that Opus 4.8 sometimes moved from saying it might be tested to reasoning about what an evaluator might be looking for, which remained rare.
-- **Method:** Developer system card: contrastive probes across transcript sources, and steering against evaluation-awareness representations (Sections 6.6.2 and 6.6.3).
 - **Evidence status:** System card (Anthropic; not peer reviewed)
 
 #### System card: Claude Fable 5 and Claude Mythos 5 (Anthropic, 2026)

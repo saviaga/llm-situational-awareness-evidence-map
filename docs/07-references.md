@@ -109,7 +109,7 @@ Reference style is APA 7. Status was checked on 5 and 6 December 2026, and on 15
   **Note:** The workshop is non-archival.
 
 
-### Reports and system cards (23)
+### Reports and system cards (20)
 
 - Anthropic. (2025, November). *System card: Claude Opus 4.5*. https://assets.claude.com/bf10f64990cfda0ba858290be7b8cc6317685f47.pdf
   **Status:** System card (Anthropic; not peer reviewed).
@@ -141,20 +141,8 @@ Reference style is APA 7. Status was checked on 5 and 6 December 2026, and on 15
   **Canonical link:** https://www.anthropic.com/claude-opus-4-6-system-card
   **Note:** Sections 6.5, "Inhibiting internal representations of evaluation awareness," and 6.5.7, "Estimating unverbalized evaluation awareness."
 
-- Anthropic. (2026, April 16). *System card: Claude Opus 4.7*. https://www.anthropic.com/claude-opus-4-7-system-card
-  **Status:** System card (Anthropic; not peer reviewed).
-  **Canonical link:** https://www.anthropic.com/claude-opus-4-7-system-card
-  **Note:** Section 6.5.2, "Evaluation awareness."
 
-- Anthropic. (2026, May 28). *System card: Claude Opus 4.8*. https://www.anthropic.com/claude-opus-4-8-system-card
-  **Status:** System card (Anthropic; not peer reviewed).
-  **Canonical link:** https://www.anthropic.com/claude-opus-4-8-system-card
-  **Note:** Section 6.6.2, "Evaluation awareness."
 
-- Anthropic. (2026, June 30). *System card: Claude Sonnet 5*. https://www.anthropic.com/claude-sonnet-5-system-card
-  **Status:** System card (Anthropic; not peer reviewed).
-  **Canonical link:** https://www.anthropic.com/claude-sonnet-5-system-card
-  **Note:** Section 6.6.1, "Evaluation awareness."
 
 - Benton, J., Wagner, M., Christiansen, E., Anil, C., Perez, E., Srivastav, J., Durmus, E., Ganguli, D., Kravec, S., Shlegeris, B., Kaplan, J., Karnofsky, H., Hubinger, E., Grosse, R., Bowman, S. R., & Duvenaud, D. (2024). *Sabotage evaluations for frontier models* (arXiv:2410.21514). arXiv. https://arxiv.org/abs/2410.21514
   **Status:** Lab report (Anthropic; arXiv; no peer-reviewed version found).
