@@ -1,0 +1,86 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/saviaga/llm-situational-awareness-evidence-map/blob/main/data/atlas.schema.json",
+  "title": "Safety Evals Atlas data (source for the atlas page on saviaga.com)",
+  "description": "Same shape as src/data/safety-evals-atlas-data.json in saviaga/saviaga.github.io, plus two fields per entry that the site does not use: source (required) and onSite (optional, default true). The site build drops those two fields when it copies the file.",
+  "type": "object",
+  "required": ["title", "description", "asOf", "topics", "entries"],
+  "additionalProperties": false,
+  "properties": {
+    "title": { "type": "string", "minLength": 1 },
+    "description": { "type": "string" },
+    "asOf": { "type": "string", "minLength": 1 },
+    "fieldNotes": {
+      "type": "object",
+      "additionalProperties": { "type": "string" }
+    },
+    "topics": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["name", "description"],
+        "additionalProperties": false,
+        "properties": {
+          "name": { "type": "string", "minLength": 1 },
+          "description": { "type": "string" }
+        }
+      }
+    },
+    "entries": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/entry" }
+    }
+  },
+  "$defs": {
+    "entry": {
+      "type": "object",
+      "required": ["id", "title", "year", "url", "status", "statusDetail", "company", "type", "topic", "secondaryTopics", "card", "source"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "title": { "type": "string", "minLength": 1 },
+        "authors": { "type": "string" },
+        "year": { "type": "string", "pattern": "^[0-9]{4}$" },
+        "url": { "type": "string", "pattern": "^https?://" },
+        "status": {
+          "type": "string",
+          "enum": ["peer-reviewed", "preprint", "workshop", "lab report", "blog", "system card", "software", "industry framework", "agenda / position paper"]
+        },
+        "statusDetail": { "type": "string", "minLength": 1 },
+        "company": { "type": "string", "minLength": 1 },
+        "type": { "type": "string", "enum": ["Paper", "Benchmark", "Report"] },
+        "topic": { "type": "string", "minLength": 1 },
+        "secondaryTopics": {
+          "type": "array",
+          "maxItems": 2,
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "dateAdded": { "type": "string" },
+        "card": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": ["label", "text"],
+            "additionalProperties": false,
+            "properties": {
+              "label": { "type": "string", "minLength": 1 },
+              "text": { "type": "string", "minLength": 1 }
+            }
+          }
+        },
+        "source": {
+          "type": "string",
+          "enum": ["evidence-map", "methods-map", "paper-library"],
+          "description": "Where the entry is documented: this evidence map, llm-safety-eval-methods-map, or Claudia's Paper Library."
+        },
+        "onSite": {
+          "type": "boolean",
+          "default": true,
+          "description": "Set to false for a map entry that is not shown on the site's atlas page."
+        }
+      }
+    }
+  }
+}
