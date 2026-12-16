@@ -2,7 +2,7 @@
 
 [README](../README.md) · ← [Taxonomy](01-taxonomy.md) · [Established vs open](03-established-vs-open.md) →
 
-The map includes 26 papers on situational and evaluation awareness and closely related questions, plus 40 lab reports or system cards. Of the 26 papers, 15 are peer-reviewed at a main or official conference track, 3 are workshop papers, and 8 are arXiv preprints with no peer-reviewed version found as of December 2026. One further item in the reports group is an industry framework cited only as support for a benchmark (see [AgentThreatBench](05-benchmarks.md#agentthreatbench) and [References](07-references.md)).
+The map includes 27 papers on situational and evaluation awareness and closely related questions, plus 40 lab reports or system cards. Of the 27 papers, 15 are peer-reviewed at a main or official conference track, 3 are workshop papers, and 9 are arXiv preprints with no peer-reviewed version found as of December 2026. One further item in the reports group is an industry framework cited only as support for a benchmark (see [AgentThreatBench](05-benchmarks.md#agentthreatbench) and [References](07-references.md)).
 
 The five question groups in this file:
 
@@ -406,6 +406,15 @@ Detection is not the same as a change in behavior. The papers below ask whether 
 - **Finding:** The post summarizes the Network's technical workshops held alongside NeurIPS 2025 in San Diego. Network members highlighted areas of consensus on evaluation best practice: evaluations need clear objectives; transparency and reproducibility, supported by report templates; matching elicitation to the type of evaluation; embedding quality assurance such as transcript analysis; reporting each evaluation separately; headline findings legible to non-specialists; strengthening validity, with uncertainty estimates for statistical validity and realistic scaffolding for external validity; and considering performance and reliability across languages and cultural contexts, because safeguards may work differently depending on where and how a system is used, which may require multilingual and multicultural evaluations. Open questions include whether evaluations should use risk models, how to prioritize with limited resources, what information to share and what to withhold, how flexible report templates should be, and how to evaluate AI systems rather than models. The post is about evaluation methodology and does not present empirical results on evaluation awareness.
 - **Method:** Summary of discussions at the Network's workshops and exchanges with researchers and industry; the Network brings together Australia, Canada, the European Union, France, Japan, Kenya, the Republic of Korea, Singapore, the United Kingdom, and the United States.
 - **Evidence status:** Lab report (UK AISI blog post, for the International Network for Advanced AI Measurement, Evaluation and Science; not peer reviewed)
+
+#### From judge scores to assurance evidence: Correcting and reporting LLM-as-a-judge metrics (Rizzuto et al., 2026)
+
+- **Authors:** Rizzuto, M., Rabe, D., Lam, K., Lange, B., & Brown, S.
+- **Link:** https://arxiv.org/abs/2612.25066
+- **Notes:** [Paper notes](paper-notes/rizzuto2026-judge-metrics.md)
+- **Finding:** The authors argue that when an LLM judge scores an evaluation, its raw pass rate is evidence about the judge as much as about the system under test, and should not support assurance claims unless it is corrected for the judge's own errors. They restate an established correction that uses the judge's true-positive and false-positive rates, estimated on a human-labeled calibration set, and propagates the uncertainty in those rates into the confidence interval. In a worked example with an 85% deployment threshold, a judge-reported 87% (95% CI 0.861–0.879) corrects to 83.9% (95% CI 0.785–0.892), an inconclusive result with an interval about 6 times wider. Reanalyzing JailbreakBench, the judge-reported 34.0% attack success rate for GPT-4 corrects to 27.0% (95% CI 15.1–39.0%). They propose a six-element minimum reporting standard for judge-based metrics. The paper is about evaluation methodology and does not study evaluation awareness.
+- **Method:** Restatement of a bias correction for judge-scored pass rates, a worked numerical example, a review of reporting in a selective sample of seven published LLM-as-a-judge evaluations, and a reanalysis of JailbreakBench.
+- **Evidence status:** Preprint (arXiv; no peer-reviewed version found)
 
 ### 5. Why test validity is at risk: sandbagging, alignment faking, and scheming
 
