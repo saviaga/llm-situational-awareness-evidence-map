@@ -12,6 +12,12 @@
 
 **Author lists.** Author lists follow the published or proceedings version where one exists. Lists of 21 or more authors use the APA 7 form: the first 19, an ellipsis, and the last author. Where a preprint later added authors, the published list is the one cited.
 
+## Atlas data file for the website
+
+`data/atlas.json` is the source for the Safety Evals Atlas page on saviaga.com. It uses the same structure as the site's atlas data, with two extra fields per entry: `source`, which says where the entry is documented (`evidence-map`, `methods-map`, or `paper-library`), and the optional `onSite`, set to `false` for a map entry that is not shown on the site. Its structure is defined in [`data/atlas.schema.json`](../data/atlas.schema.json). The Markdown docs in this repository stay as they are.
+
+To check the file, run `python3 scripts/check_atlas.py`. The script validates `data/atlas.json` against the schema, checks that entry ids are unique and topics are consistent, and compares the entries marked `source: evidence-map` with docs 02, 05, and 07, reporting entries missing on either side and title, link, or status-detail mismatches. Add `--strict` to exit with an error when drift is found.
+
 ## Corrections
 
 Corrections are welcome, especially if a preprint has since been accepted, a venue or status tag is wrong, a link is broken, or a finding is misstated. Please include a source (proceedings page, OpenReview entry, DBLP record, or arXiv comment) with any status change. Suggested additions should be already public papers or benchmarks, with a link and a proposed evidence-status tag.
