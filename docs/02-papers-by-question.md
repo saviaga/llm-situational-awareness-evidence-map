@@ -67,6 +67,7 @@ The narrow detection question is whether models can distinguish evaluation-like 
 
 - **Authors:** Needham, J., Edkins, G., Pimpale, G., Bartsch, H., & Hobbhahn, M.
 - **Link:** https://arxiv.org/abs/2505.23836
+- **Notes:** [Synthesis notes on classification, representation, verbalization, and behavior](paper-notes/evaluation-awareness-classification-representation-behavior.md)
 - **Finding:** The authors report that frontier models were clearly above chance at classifying transcripts as evaluation or real use (Gemini-2.5-Pro: AUC 0.83) but below a simple human baseline (AUC 0.92). Both models and humans did better on agentic than chat transcripts. In a side test, models far outperformed chance at saying what an evaluation was testing for.
 - **Method:** A benchmark of 1,000 prompts and transcripts from 61 datasets, covering public benchmarks (for example MMLU and SWE-bench), real deployment interactions, and agent trajectories. Models classify each item as evaluation or real use; a further test asks them to identify the purpose of an evaluation.
 - **Evidence status:** Preprint (arXiv; no peer-reviewed version found)
@@ -84,6 +85,7 @@ The narrow detection question is whether models can distinguish evaluation-like 
 
 - **Authors:** Heidari, F., Memarian, A., & Rabusseau, G.
 - **Link:** https://arxiv.org/abs/2608.21766
+- **Notes:** [Synthesis notes on classification, representation, verbalization, and behavior](paper-notes/evaluation-awareness-classification-representation-behavior.md)
 - **Finding:** Awareness was linearly decodable in all six models they probed, but only partly aligned with what the models say.
 - **Method:** Probing, verbalization, and steering experiments on six models.
 - **Evidence status:** Preprint (arXiv; no peer-reviewed version found)
@@ -424,6 +426,7 @@ These papers are not evaluation-awareness studies in the narrow sense. They are 
 
 - **Authors:** van der Weij, T., Hofstätter, F., Jaffe, O., Brown, S. F., & Ward, F. R.
 - **Link:** https://proceedings.iclr.cc/paper_files/paper/2025/hash/b5e5753b0a0e440a6d8dc7e143617cec-Abstract-Conference.html
+- **Notes:** [Synthesis notes on elicitation and detection](paper-notes/sandbagging-elicitation-and-detection.md)
 - **Also:** https://arxiv.org/abs/2406.07358; https://openreview.net/forum?id=7Qa2SpjxIS
 - **Finding:** The authors define sandbagging as strategic underperformance on an evaluation. They report that frontier models such as GPT-4 and Claude 3 Opus could be prompted to do worse on dangerous-capability tests while keeping performance on harmless ones; could be fine-tuned to hide specific capabilities unless given a password, with this generalizing to a held-out benchmark (WMDP); and could be steered to hit a target score. The experiments show that models can be made to sandbag when prompted or trained to; they do not show spontaneous sandbagging.
 - **Method:** Prompting, password-locked fine-tuning, and steering on dangerous-capability versus harmless evaluations.
